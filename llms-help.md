@@ -4256,8 +4256,8 @@ The Click2Call iPhone app puts your Click2Call business number on your iPhone. C
 
 Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
 
-iPhone app: coming soon to the App Store
-Android app also coming soon.
+Download on the App Store
+Android app coming soon.
 
 ### What you need
 
