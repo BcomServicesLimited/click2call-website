@@ -1062,7 +1062,7 @@ window.addEventListener('load', function () {
       try {
         if (turnstileWidget === null) {
           var holder = document.createElement('div'); holder.id = 'assist-turnstile'; document.body.appendChild(holder);
-          turnstileWidget = window.turnstile.render('#assist-turnstile', { sitekey: siteKey,
+          turnstileWidget = window.turnstile.render('#assist-turnstile', { sitekey: siteKey, size: 'invisible',
             callback: function (t) { if (turnstileWaiters.length) { flushTokenWaiters(t); } else { turnstileToken = t; } },
             'error-callback': function () { flushTokenWaiters(''); return true; },
             'timeout-callback': function () { flushTokenWaiters(''); },
