@@ -72,7 +72,38 @@
       : /^\/help\//.test(href) || /click2call\.com\.au\/help\//.test(href) ? 'guide'
       : /^\//.test(href) || /click2call\.com\.au/.test(href) ? 'site' : 'external';
     send('help_link_click', { section: sectionOf(a), href: href.replace(/^mailto:([^?]*).*/i, 'mailto:$1').slice(0, 200), kind: kind });
+    if (kind === 'support_email') showAddress(a, href.replace(/^mailto:([^?]*).*/i, '$1'));
   });
+
+  /* A mailto link does nothing on a computer with no email app set up, so the
+     address is also copied and shown under the button. The link still opens
+     the email app where there is one. */
+  function showAddress(a, addr) {
+    if (!addr) return;
+    var box = a.closest('div.rounded-2xl') || a.parentNode;
+    var note = box.querySelector('.help-email-note');
+    if (!note) {
+      note = document.createElement('p');
+      note.className = 'help-email-note text-sm mt-4';
+      note.setAttribute('role', 'status');
+      note.style.color = box.classList.contains('bg-[#111827]') ? '#fff' : '#111827';
+      var row = a.parentNode;
+      row.parentNode.insertBefore(note, row.nextSibling);
+    }
+    function say(copied) {
+      note.textContent = '';
+      note.appendChild(document.createTextNode('If your email app didn’t open, write to '));
+      var b = document.createElement('strong');
+      b.textContent = addr;
+      b.style.userSelect = 'all';
+      note.appendChild(b);
+      note.appendChild(document.createTextNode(copied ? ' (address copied).' : '.'));
+    }
+    say(false);
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(addr).then(function () { say(true); }, function () {});
+    }
+  }
 
   /* ---- Reached the end: the "Still need help?" box from _help_footer.html ---- */
   var still = Array.prototype.filter.call(main.querySelectorAll('h2'), function (h) { return /Still need help\?/i.test(h.textContent); })[0];
