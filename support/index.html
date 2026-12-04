@@ -9,7 +9,7 @@
   <link rel="canonical" href="https://www.click2call.com.au/support/" />
     <meta name="description" content="Get support for your Click2Call VoIP, Cloud PBX or AI voice tools. Access help guides, or contact our Australian support team on 1300 884 879.">
     <link rel="preload" as="image" href="/assets/images/click2call_header_logo_clear.webp">
-<link rel="stylesheet" href="/assets/css/tailwind.css?v=f71ba15ded">
+<link rel="stylesheet" href="/assets/css/tailwind.css?v=df95c1e1be">
     <link rel="stylesheet" href="/assets/css/brand.css?v=3912708188">
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
     <link rel="shortcut icon" href="/favicon.ico" />
@@ -505,6 +505,40 @@
         </div>
     </section>
 
+    <!-- Suggest a guide or feature (suggest-1): shown only while /assist/health says suggest:true.
+         One way — no email field; POST /assist/suggest. The hidden "website" field is a honeypot. -->
+    <section id="suggest" class="hidden scroll-mt-24" aria-labelledby="suggest-heading">
+        <div class="bg-white border border-gray-200 rounded-2xl p-6 sm:p-8">
+            <h2 id="suggest-heading" class="text-2xl font-bold text-gray-900">Suggest a guide or feature</h2>
+            <p class="mt-1 text-sm text-gray-500">Can&rsquo;t find a guide, spotted one that&rsquo;s wrong, or need something we don&rsquo;t offer? Tell us.</p>
+            <form id="suggest-form" class="mt-6 space-y-4" novalidate>
+                <fieldset>
+                    <legend class="sr-only">What are you suggesting?</legend>
+                    <div class="flex flex-wrap gap-2">
+                        <label class="cursor-pointer"><input type="radio" name="kind" value="missing_guide" class="peer sr-only" checked><span class="inline-block rounded-full border border-gray-200 px-4 py-2 text-sm text-gray-700 transition-colors peer-checked:border-[#3B9C49] peer-checked:bg-green-50 peer-checked:text-[#2E7A3A] peer-focus-visible:ring-2 peer-focus-visible:ring-[#3B9C49]">A guide we don&rsquo;t have</span></label>
+                        <label class="cursor-pointer"><input type="radio" name="kind" value="guide_wrong" class="peer sr-only"><span class="inline-block rounded-full border border-gray-200 px-4 py-2 text-sm text-gray-700 transition-colors peer-checked:border-[#3B9C49] peer-checked:bg-green-50 peer-checked:text-[#2E7A3A] peer-focus-visible:ring-2 peer-focus-visible:ring-[#3B9C49]">A guide that&rsquo;s wrong</span></label>
+                        <label class="cursor-pointer"><input type="radio" name="kind" value="feature" class="peer sr-only"><span class="inline-block rounded-full border border-gray-200 px-4 py-2 text-sm text-gray-700 transition-colors peer-checked:border-[#3B9C49] peer-checked:bg-green-50 peer-checked:text-[#2E7A3A] peer-focus-visible:ring-2 peer-focus-visible:ring-[#3B9C49]">A feature we don&rsquo;t offer</span></label>
+                    </div>
+                </fieldset>
+                <div>
+                    <label for="suggest-message" class="sr-only">Your suggestion</label>
+                    <textarea id="suggest-message" name="message" rows="4" maxlength="1000" required class="block w-full rounded-xl border border-gray-200 px-4 py-3 text-sm text-gray-900 placeholder-gray-400 focus:border-[#3B9C49] focus:outline-none focus:ring-2 focus:ring-[#3B9C49]/20" placeholder="What would help? For example: a guide for setting up a Yealink T54W."></textarea>
+                    <div class="mt-1 text-right text-xs text-gray-400"><span id="suggest-count">0</span> / 1000</div>
+                </div>
+                <div class="absolute -left-[9999px] h-px w-px overflow-hidden" aria-hidden="true">
+                    <label for="suggest-website">Leave this empty</label>
+                    <input type="text" id="suggest-website" name="website" tabindex="-1" autocomplete="off">
+                </div>
+                <div class="flex flex-wrap items-center gap-4">
+                    <button type="submit" id="suggest-send" class="rounded-full bg-[#3B9C49] px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#2E7A3A] disabled:opacity-50">Send</button>
+                    <p id="suggest-status" class="text-sm text-gray-500" role="status" aria-live="polite"></p>
+                </div>
+                <p class="text-xs text-gray-500">Please don&rsquo;t include passwords, account numbers or other personal details. For help with your account, email <a href="mailto:support@click2call.com.au" class="text-[#3B9C49] hover:underline">support@click2call.com.au</a>.</p>
+            </form>
+            <p id="suggest-thanks" class="hidden mt-6 text-base font-semibold text-gray-900" role="status">Thanks, we read every suggestion.</p>
+        </div>
+    </section>
+
     <!-- Quick Contact Box -->
     <section class="bg-brand-charcoal rounded-xl p-8">
         <h2 class="text-2xl font-bold text-white text-center">Need Help Right Now?</h2>
@@ -770,8 +804,12 @@ window.addEventListener('load', function () {
     activeIndex = -1;
 
     if (!items.length) {
-      dropdown.innerHTML = '<div class="px-5 py-4 text-sm text-gray-500">No guides found for &ldquo;' + escHtml(q) + '&rdquo;' + ((typeof chatEnabled !== 'undefined' && chatEnabled) ? ' &mdash; <button type="button" id="search-ask-ai-empty" class="text-[#3B9C49] font-semibold hover:underline">ask AI support</button>' : '') + '</div>';
+      var canAsk = typeof chatEnabled !== 'undefined' && chatEnabled, canSuggest = typeof suggestEnabled !== 'undefined' && suggestEnabled;
+      dropdown.innerHTML = '<div class="px-5 py-4 text-sm text-gray-500">No guides found for &ldquo;' + escHtml(q) + '&rdquo;'
+        + (canAsk ? ' &mdash; <button type="button" id="search-ask-ai-empty" class="text-[#3B9C49] font-semibold hover:underline">ask AI support</button>' : '')
+        + (canSuggest ? (canAsk ? ' or ' : ' &mdash; ') + '<button type="button" id="search-suggest-empty" class="text-[#3B9C49] font-semibold hover:underline">suggest a guide</button>' : '') + '</div>';
       var emptyAsk = document.getElementById('search-ask-ai-empty'); if (emptyAsk) emptyAsk.addEventListener('click', function () { var qq = searchInput.value.trim(); closeDropdown(); openChat(qq); });
+      var emptySuggest = document.getElementById('search-suggest-empty'); if (emptySuggest) emptySuggest.addEventListener('click', function () { var qq = searchInput.value.trim(); closeDropdown(); openSuggest(qq); });
       dropdown.style.display = 'block';
       searchInput.setAttribute('aria-expanded', 'true');
       return;
@@ -946,10 +984,58 @@ window.addEventListener('load', function () {
   var convo = [], convoId = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : String(Date.now());
   var msgs = document.getElementById('assist-messages'), input = document.getElementById('assist-input'), sendBtn = document.getElementById('assist-send');
 
-  if (launcher && chatEl && siteKey && !assistDisabled && typeof fetch === 'function') {
+  if (siteKey && typeof fetch === 'function') {
     fetch(API_BASE + '/health').then(function (r) { return r.json(); }).then(function (h) {
-      if (h && h.visible) { chatEnabled = true; launcher.classList.remove('hidden'); }
+      if (h && h.visible && launcher && chatEl && !assistDisabled) { chatEnabled = true; launcher.classList.remove('hidden'); }
+      if (h && h.suggest) showSuggest();
     }).catch(function () {});
+  }
+
+  /* ── Suggest a guide or feature (suggest-1) ──────────────────────────
+     One way, no email field: POST /assist/suggest. Shown only while
+     /assist/health says suggest:true (its switch, no deploy). The page sent
+     is the one the visitor came from on this site (a guide's footer links
+     here), else this one. */
+  var suggestEl = document.getElementById('suggest'), suggestForm = document.getElementById('suggest-form');
+  var suggestEnabled = false, suggestOpenedAt = Date.now(), suggestFrom = location.pathname;
+  try { var sRef = new URL(document.referrer); if (sRef.host === location.host) suggestFrom = sRef.pathname; } catch (e) {}
+  function showSuggest() {
+    if (!suggestEl) return;
+    suggestEnabled = true; suggestEl.classList.remove('hidden');
+    if (location.hash === '#suggest') suggestEl.scrollIntoView();
+  }
+  function openSuggest(q) {
+    if (!suggestForm) return;
+    suggestForm.querySelector('input[value="missing_guide"]').checked = true;
+    var m = document.getElementById('suggest-message');
+    if (q && !m.value) { m.value = 'A guide about: ' + q; m.dispatchEvent(new Event('input')); }
+    suggestEl.scrollIntoView({ behavior: 'smooth' }); m.focus({ preventScroll: true });
+  }
+  if (suggestForm) {
+    var sMsg = document.getElementById('suggest-message'), sSend = document.getElementById('suggest-send'), sStatus = document.getElementById('suggest-status');
+    var sSay = function (text, bad) { sStatus.textContent = text; sStatus.className = 'text-sm ' + (bad ? 'text-red-600' : 'text-gray-500'); };
+    sMsg.addEventListener('input', function () { document.getElementById('suggest-count').textContent = sMsg.value.length; });
+    suggestForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var kind = suggestForm.querySelector('input[name="kind"]:checked'), text = sMsg.value.trim();
+      if (!kind) return sSay('Choose what you are suggesting.', true);
+      if (text.length < 10) return sSay('Please write a little more (at least 10 characters).', true);
+      sSend.disabled = true; sSay('Sending\u2026');
+      getToken(function (token) {
+        fetch(API_BASE + '/suggest', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({
+          kind: kind.value, message: text, page: suggestFrom, website: suggestForm.elements.website.value,
+          elapsed_ms: Date.now() - suggestOpenedAt, token: token }) })
+          .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { status: r.status, error: d.error }; }); })
+          .then(function (res) {
+            if (res.status === 200) { suggestForm.classList.add('hidden'); document.getElementById('suggest-thanks').classList.remove('hidden'); return; }
+            sSend.disabled = false;
+            sSay(res.error === 'links' ? 'Please take out any web addresses and describe the page or feature in words.'
+              : res.status === 429 ? 'You have sent a few already. Please try again later.'
+              : 'Sorry, that didn\u2019t send. Please try again later, or email support@click2call.com.au.', true);
+          })
+          .catch(function () { sSend.disabled = false; sSay('Sorry, that didn\u2019t send. Please try again later.', true); });
+      });
+    });
   }
 
   function getToken(cb) {
