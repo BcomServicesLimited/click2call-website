@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
 sync_partials.py — Sync the canonical header and footer from _header.html
-and _footer.html into every HTML page on the site.
+and _footer.html into every HTML page on the site, and the help-guide footer
+from _help_footer.html into every guide under help/.
 
 Usage:
     python3 scripts/sync_partials.py            # sync header + footer
@@ -18,6 +19,16 @@ Match strategy (per page, per partial):
     3. After a successful replacement, the page will contain the marker
        comments — making future syncs marker-based and unambiguous.
 
+Help footer (help/*.html except the help index and primary-knowledge-base):
+    The "Still need help?" box at the end of every guide, plus the hidden
+    "Suggest it" line. It sits between "===== HELP FOOTER =====" and
+    "=== END HELP FOOTER ===" markers. {{NOTE}} in the partial is the box's
+    one-line note: each guide keeps its own (e.g. "questions about the other
+    product go to its vendor"), the default is used where a guide has none.
+    A guide with no markers yet has its old hand-written "Still need help?"
+    box converted. A guide with neither is reported; add the two marker
+    comments where the box belongs (after Related Guides) and run again.
+
 The script is idempotent: running it twice produces the same result.
 """
 
@@ -31,7 +42,7 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # Files we never modify
 SKIP_BASENAMES = {
-    "_header.html", "_footer.html",
+    "_header.html", "_footer.html", "_help_footer.html",
     "template.html", "article-template.html",
     "email-signature-support.html",
     "primary-knowledge-base.html",
@@ -142,6 +153,40 @@ def strip_legacy_comments(content):
     return new
 
 
+# ── Help-guide footer ────────────────────────────────────────────────
+HELP_FOOTER_REGION_RE = re.compile(
+    r"<!--\s*=+\s*HELP\s+FOOTER\s*=+\s*-->[\s\S]*?<!--\s*=+\s*END\s+HELP\s+FOOTER\s*=+\s*-->",
+    re.IGNORECASE,
+)
+# A hand-written box from before the partial existed: optional comment, the
+# rounded box, its "Still need help?" heading, the note, one inner div of links.
+OLD_HELP_CTA_RE = re.compile(
+    r'(?:<!--\s*Still need help CTA\s*-->\s*)?<div class="[^"]*rounded-2xl[^"]*">\s*'
+    r'<h2[^>]*>\s*Still need help\?\s*</h2>\s*<p[^>]*>([\s\S]*?)</p>\s*<div[^>]*>[\s\S]*?</div>\s*</div>'
+)
+HELP_NOTE_RE = re.compile(r'<h2[^>]*>\s*Still need help\?\s*</h2>\s*<p[^>]*>([\s\S]*?)</p>')
+HELP_DEFAULT_NOTE = "Email our Australian support team with your account number and what you&rsquo;re seeing."
+HELP_SKIP = {"help/index.html", "help/primary-knowledge-base.html"}
+
+
+def is_help_guide(rel):
+    return rel.startswith("help/") and rel.count("/") == 1 and rel not in HELP_SKIP
+
+
+def replace_help_footer(content, partial_text):
+    """Returns (new_content, mode): mode is "replaced", "converted" or None."""
+    m = HELP_FOOTER_REGION_RE.search(content)
+    if m:
+        n = HELP_NOTE_RE.search(m.group(0))
+        note = n.group(1).strip() if n and n.group(1).strip() and n.group(1).strip() != "{{NOTE}}" else HELP_DEFAULT_NOTE
+        return content[:m.start()] + partial_text.replace("{{NOTE}}", note) + content[m.end():], "replaced"
+    m = OLD_HELP_CTA_RE.search(content)
+    if m:
+        note = m.group(1).strip() or HELP_DEFAULT_NOTE
+        return content[:m.start()] + partial_text.replace("{{NOTE}}", note) + content[m.end():], "converted"
+    return content, None
+
+
 def iter_html_files():
     pattern_root = os.path.join(REPO_ROOT, "*.html")
     pattern_nested = os.path.join(REPO_ROOT, "**", "*.html")
@@ -159,7 +204,7 @@ def should_skip(filepath):
     return None
 
 
-def sync_one(filepath, *, do_header, do_footer, header_text, footer_text, dry_run):
+def sync_one(filepath, *, do_header, do_footer, header_text, footer_text, dry_run, help_footer_text=None):
     with open(filepath, "r", encoding="utf-8") as f:
         original = f.read()
     content = strip_legacy_comments(original)
@@ -184,6 +229,10 @@ def sync_one(filepath, *, do_header, do_footer, header_text, footer_text, dry_ru
         modes["footer"] = mode
         content = new_content
 
+    if help_footer_text is not None and is_help_guide(os.path.relpath(filepath, REPO_ROOT)):
+        content, mode = replace_help_footer(content, help_footer_text)
+        modes["help footer"] = mode
+
     if content == original:
         return "unchanged", modes
     if not dry_run:
@@ -204,6 +253,7 @@ def main():
 
     header_text = load_partial(os.path.join(REPO_ROOT, "_header.html")) if do_header else ""
     footer_text = load_partial(os.path.join(REPO_ROOT, "_footer.html")) if do_footer else ""
+    help_footer_text = load_partial(os.path.join(REPO_ROOT, "_help_footer.html")) if do_footer else None
 
     updated, unchanged, skipped, not_found = [], [], [], []
 
@@ -220,6 +270,7 @@ def main():
             header_text=header_text,
             footer_text=footer_text,
             dry_run=args.dry_run,
+            help_footer_text=help_footer_text,
         )
         rel = os.path.relpath(filepath, REPO_ROOT)
         if status == "updated":
@@ -242,7 +293,7 @@ def main():
     missing_js = []
     for filepath in iter_html_files():
         rel = os.path.relpath(filepath, REPO_ROOT)
-        if rel in {"_header.html", "_footer.html"}:
+        if rel in {"_header.html", "_footer.html", "_help_footer.html"}:
             continue
         with open(filepath, "r", encoding="utf-8") as f:
             body = f.read()

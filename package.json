@@ -6,7 +6,9 @@
     "build": "tailwindcss -i assets/css/tailwind.src.css -o assets/css/tailwind.css --minify",
     "watch": "tailwindcss -i assets/css/tailwind.src.css -o assets/css/tailwind.css --watch",
     "sync": "python3 scripts/sync_partials.py",
-    "prepush": "npm run build && npm run sync && npm run stamp && npm run lastmod",
+    "guides": "python3 scripts/build_help_grid.py && python3 scripts/build_support_grid.py && python3 scripts/build_llms_help.py",
+    "check:guides": "python3 scripts/check_help_guides.py",
+    "prepush": "npm run build && npm run sync && npm run guides && npm run stamp && npm run lastmod && npm run check:guides",
     "test": "echo \"Error: no test specified\" && exit 1",
     "stamp": "python3 scripts/stamp_assets.py",
     "lastmod": "python3 scripts/sitemap_lastmod.py"

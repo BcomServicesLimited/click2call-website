@@ -15,7 +15,7 @@ PERSON = {"@type": "Person", "@id": "https://www.click2call.com.au/about/#royce-
           "name": "Royce Clark", "url": "https://www.click2call.com.au/about/"}
 ORG = {"@type": "Organization", "@id": "https://www.click2call.com.au/#organization", "name": "Click2Call"}
 MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"]
-SKIP = {"index", "primary-knowledge-base"}
+SKIP = {"index", "primary-knowledge-base", "_template"}
 
 def line(ym):
     y, m = ym.split("-")

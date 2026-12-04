@@ -17,17 +17,47 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITEMAP = os.path.join(ROOT, 'sitemap.xml')
 HOST = 'https://www.click2call.com.au'
 STAMP = re.compile(r'\?v=[0-9a-f]+')
-# Lines of the shared header/footer partials: a site-wide menu or footer edit isn't a page content change.
-PARTIAL = set()
-for _p in ('_header.html', '_footer.html'):
-    try:
-        PARTIAL |= {STAMP.sub('', l).strip() for l in open(os.path.join(ROOT, _p), encoding='utf-8') if l.strip()}
-    except OSError:
-        pass
 
 
 def git(*args):
     return subprocess.run(['git', *args], cwd=ROOT, capture_output=True, text=True).stdout
+
+
+# Lines of the shared header/footer partials: a site-wide menu or footer edit isn't a page content change.
+# The help-guide footer (_help_footer.html) counts every version it has had, so editing it (e.g. showing
+# the hidden "Suggest it" line) doesn't make all 100 guides look freshly edited. Its {{NOTE}} line differs
+# per guide, so it is matched as a pattern.
+PARTIAL = set()
+PARTIAL_RE = []
+
+
+def _add_partial(text):
+    for l in text.splitlines():
+        l = STAMP.sub('', l).strip()
+        if not l:
+            continue
+        if '{{NOTE}}' in l:
+            PARTIAL_RE.append(re.compile('.*'.join(re.escape(part) for part in l.split('{{NOTE}}'))))
+        else:
+            PARTIAL.add(l)
+
+
+for _p in ('_header.html', '_footer.html', '_help_footer.html'):
+    try:
+        _add_partial(open(os.path.join(ROOT, _p), encoding='utf-8').read())
+    except OSError:
+        pass
+for _sha in git('log', '--format=%H', '--', '_help_footer.html').split():
+    _add_partial(git('show', f'{_sha}:_help_footer.html'))
+
+
+# Hand-written lines the guide footer replaced with identical-looking ones on 4 Dec 2026
+# (bg-gray-900 is #111827), so that swap doesn't date 13 guides as edited that day.
+RETIRED = {'<div class="bg-gray-900 rounded-2xl p-8 text-center">'}
+
+
+def is_partial_line(text):
+    return text in PARTIAL or text in RETIRED or any(r.fullmatch(text) for r in PARTIAL_RE)
 
 
 def file_for(loc):
@@ -58,7 +88,7 @@ def real_change(diff):
             continue
         if line.startswith(('-', '+')):
             text = STAMP.sub('', line[1:])
-            if text.strip() in PARTIAL:
+            if not text.strip() or is_partial_line(text.strip()):  # blank lines: the partial sync tidies them
                 continue
             (minus if line[0] == '-' else plus).append(text)
     if not minus and not plus:

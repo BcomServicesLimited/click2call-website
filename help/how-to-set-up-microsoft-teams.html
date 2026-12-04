@@ -9,7 +9,7 @@
   <link rel="canonical" href="https://www.click2call.com.au/help/how-to-set-up-microsoft-teams" />
   <meta name="description" content="Step-by-step guide to connecting Microsoft Teams to Click2Call Direct Routing — add the SBC domain, verify it, create the trunk user, add Teams numbers, and run the PowerShell commands to enable calling for your users.">
   <link rel="preload" as="image" href="/assets/images/click2call_header_logo_clear.webp">
-  <link rel="stylesheet" href="/assets/css/tailwind.css?v=abd5d136d7">
+  <link rel="stylesheet" href="/assets/css/tailwind.css?v=f71ba15ded">
   <link rel="stylesheet" href="/assets/css/brand.css?v=3912708188">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
   <link rel="shortcut icon" href="/favicon.ico">
@@ -518,9 +518,18 @@ Set-CsOnlineVoicemailUserSettings `
     </div>
   </div>
 
+  <!-- Done-for-you set-up offer -->
+  <div class="bg-[#111827] rounded-2xl p-8 text-center mt-14">
+    <h2 class="text-xl font-bold text-white mb-2">Prefer we handle the setup?</h2>
+    <p class="text-gray-400 text-sm mb-5">Our Australian team can complete the whole Teams Direct Routing configuration end-to-end &mdash; SBC, licences, PowerShell, testing.</p>
+    <div class="flex flex-col sm:flex-row gap-3 justify-center">
+      <a href="/pricing/#managed-setup" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-[#3B9C49] text-white text-sm font-semibold hover:bg-[#2E7A3A] transition-colors duration-150">Done-for-you set-up</a>
+    </div>
+  </div>
+
   <!-- Related articles -->
   <div class="border-t border-gray-200 pt-8 mt-14 mb-10">
-    <h2 class="text-lg font-bold text-gray-900 mb-4">Related guides</h2>
+    <h2 class="text-lg font-bold text-gray-900 mb-4">Related Guides</h2>
     <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
       <a href="/microsoft-teams-calling/" class="group flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-200 hover:border-[#3B9C49] hover:shadow-sm transition-all duration-200">
         <svg class="flex-shrink-0 w-4 h-4 text-gray-300 group-hover:text-[#3B9C49] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
@@ -537,14 +546,17 @@ Set-CsOnlineVoicemailUserSettings `
     </div>
   </div>
 
-  <!-- Still need help CTA -->
-  <div class="bg-[#111827] rounded-2xl p-8 text-center">
-    <h2 class="text-xl font-bold text-white mb-2">Prefer we handle the setup?</h2>
-    <p class="text-gray-400 text-sm mb-5">Our Australian team can complete the whole Teams Direct Routing configuration end-to-end &mdash; SBC, licences, PowerShell, testing.</p>
-    <div class="flex flex-col sm:flex-row gap-3 justify-center">
-      <a href="/pricing/#managed-setup" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-[#3B9C49] text-white text-sm font-semibold hover:bg-[#2E7A3A] transition-colors duration-150">Done-for-you set-up</a>
+<!-- ===================== HELP FOOTER ===================== -->
+    <!-- Still need help CTA -->
+    <div class="bg-[#111827] rounded-2xl p-8 text-center">
+      <h2 class="text-xl font-bold text-white mb-2">Still need help?</h2>
+      <p class="text-gray-400 text-sm mb-5">Email our Australian support team with your account number and what you&rsquo;re seeing.</p>
+      <div class="flex flex-col sm:flex-row gap-3 justify-center">
+        <a href="mailto:support@click2call.com.au" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-[#3B9C49] text-white text-sm font-semibold hover:bg-[#2E7A3A] transition-colors duration-150">Email Support</a>
+      </div>
+      <p class="help-suggest text-gray-400 text-sm mt-5" hidden>Need a guide we don&rsquo;t have yet, or a feature we don&rsquo;t offer? <a href="/support/#suggest" class="font-semibold text-white underline hover:text-[#3B9C49]">Suggest it</a></p>
     </div>
-  </div>
+<!-- =================== END HELP FOOTER =================== -->
 </div>
 </main>
 

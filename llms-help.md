@@ -1154,17 +1154,6 @@ Your new Sydney number **02 7238 0358** is now active. Next steps you might want
 
 **Good to know:** We do not recommend a 1300 number as your outgoing caller ID: some carriers do not support it and show the call as a private number. Use a local number for outgoing calls.
 
-#### Related articles
-
-[How to Port an Existing Number
-Transfer your current number to Click2Call](https://www.click2call.com.au/help/how-to-port-number)
-[How to Set Up a Call Flow
-Route inbound calls to the right destination](https://www.click2call.com.au/help/how-to-set-up-call-flow)
-[How to Add an Extension
-Create a new user extension in the portal](https://www.click2call.com.au/help/how-to-add-extension)
-[How to Create a Ring Group
-Ring multiple extensions at the same time](https://www.click2call.com.au/help/how-to-create-ring-group)
-
 ## Porting an Existing Number
 
 Source: https://www.click2call.com.au/help/how-to-port-number
@@ -4080,7 +4069,7 @@ Turn on **Settings → Set up this computer → Rings when the app is closed** a
 
 - **Forwarding when it's on:** your line always shows as online, so Forward when Offline won't trigger. Use Forward on No Answer instead.
 
-**On a Mac, check notifications are allowed:** open **System Settings → Notifications → Google Chrome** (and Google Chrome Helper (Alerts) if listed), turn on **Allow notifications**, and set the style to **Alerts** so the call stays on screen until you answer. A **Focus** or Do Not Disturb mode also hides them. Without this, Chrome receives the call but macOS doesn't show it. On Windows, check **Settings → System → Notifications** is on for Chrome or Edge.
+**On a Mac, check notifications are allowed:** open **System Settings → Notifications → Google Chrome** (and Google Chrome Helper (Alerts) if listed), turn on **Allow notifications**, and set the style to **Persistent** (called **Alerts** on older macOS) so the call stays on screen until you answer. Then quit and reopen Chrome. With the default Temporary style the notification slides away after a few seconds, and pressing **Answer** on it after that does nothing. A **Focus** or Do Not Disturb mode also hides them. Without notifications allowed, Chrome receives the call but macOS doesn't show it. On Windows, check **Settings → System → Notifications** is on for Chrome or Edge.
 
 **On an iPhone, make sure the alert makes a sound:**
 
@@ -6576,12 +6565,6 @@ We’re moving from Skype for Business to Teams
 
 The Skype for Business Online service was retired by Microsoft in July 2021. If your tenant still has Skype for Business enabled, complete Microsoft’s Teams upgrade before starting this guide — see Microsoft’s Teams upgrade documentation.
 
-### Related guides
-
-[Microsoft Teams Calling overview](https://www.click2call.com.au/microsoft-teams-calling/)
-[Adding a phone number](https://www.click2call.com.au/help/how-to-add-phone-number)
-[Porting a number to Click2Call](https://www.click2call.com.au/help/how-to-port-number)
-
 ### Prefer we handle the setup?
 
 Our Australian team can complete the whole Teams Direct Routing configuration end-to-end — SBC, licences, PowerShell, testing.
@@ -6983,17 +6966,6 @@ A transaction is missing from my history — what should I do?
 
 If you believe a transaction is missing, first try refreshing the page and scrolling to the bottom of the list. If it is still not visible, email our support team at support@click2call.com.au and we will investigate.
 
-#### Related articles
-
-[How to Manage Your Subscription
-Top up your pre-pay balance](https://www.click2call.com.au/help/how-to-add-account-credit)
-[Adding Additional Channels
-Increase simultaneous call capacity](https://www.click2call.com.au/help/plans-numbers-and-channels)
-[Activating Your Account
-First steps after signing up](https://www.click2call.com.au/help/how-to-activate-account)
-[Back to Help Centre
-Browse all guides](https://www.click2call.com.au/help/)
-
 ## Using Reports & Records
 
 Source: https://www.click2call.com.au/help/how-to-use-reports-and-records
@@ -7156,17 +7128,6 @@ Dates in the exported CSV files are in `YYYY-MM-DD` format and times are in 24-h
 Can I see call recordings from the Records page?
 
 The Billing Records page shows call metadata (date, time, numbers, duration, charges) but does not provide access to call recordings. Call recordings, if enabled on your account, are accessible from the **Media** section of the portal.
-
-### Related articles
-
-[Account History & Invoices
-Download PDF receipts and transaction history](https://www.click2call.com.au/help/how-to-view-account-history)
-[How to Manage Your Subscription
-Top up your pre-pay balance](https://www.click2call.com.au/help/how-to-add-account-credit)
-[Setting Up a Call Flow
-Route inbound calls to the right destination](https://www.click2call.com.au/help/how-to-set-up-call-flow)
-[Back to Help Centre
-Browse all guides](https://www.click2call.com.au/help/)
 
 ## Plans, Numbers and Channels: What You Pay For
 
@@ -7520,7 +7481,7 @@ Source: https://www.click2call.com.au/help/how-to-connect-elevenlabs
 
 Click2Call has a built-in Eleven Labs AI connection profile, so pointing an Australian number at an ElevenLabs agent takes one dropdown at our end and a number import at theirs. No code — just your line’s username and password for the calls the agent makes.
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated October 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
 ### At a glance
 
@@ -7528,7 +7489,7 @@ Click2Call sideConnection Type **Eleven Labs AI** on a profile — the route and
 
 Calls in to ElevenLabssip:sip.rtc.elevenlabs.io:5060;transport=tcp, no username or password
 
-Calls out from ElevenLabsTermination URI sip.click2call.com.au, TCP, signed in with the line’s username and password
+Calls out from ElevenLabsAddress sip.click2call.com.au, Transport TCP, Authentication on with the line’s username and password
 
 Number format in ElevenLabs+61355551234 — +61, then the number without its leading 0
 
@@ -7547,33 +7508,46 @@ Provider documentationElevenLabs SIP trunking
 In the Click2Call portal open **Voice → Profiles**.
 
 - **Every number on the account** — stay on the Default profile and edit that.
-- **Only some numbers** — click **New Profile** at the bottom of the page and name it something like ElevenLabs.
+- **Only some numbers** — click **See other profiles**, then **Create New Profile**, and name it something like ElevenLabs AI. Profile names can be up to 15 characters.
 
 2
 
 #### Set the profile to Eleven Labs AI
 
-Set **Connection Type** to **Eleven Labs AI**. The **Inbound SIP URI Route** fills in as sip:sip.rtc.elevenlabs.io:5060;transport=tcp and the number format is set to +E.164 automatically, so there is nothing to type. Tick anything else you want, such as **Recording Enabled**, set the **Time Zone** to where the business operates, then click **Save**.
-For calls the agent makes, this profile behaves like a normal SIP registration: ElevenLabs has to sign in with the line’s username and password, which you enter in step 5.
+Set **Connection Type** to **Eleven Labs AI**. The **Inbound SIP URI Route** fills in as sip:sip.rtc.elevenlabs.io:5060;transport=tcp and the number format is set to +E.164 automatically, so there is nothing to type. Tick **Recording Enabled** if you want calls recorded and transcribed, plus anything else you need, then click **Save New Profile** (or **Save ‘Default’ Profile**).
+For calls the agent makes, this profile behaves like a normal SIP registration: ElevenLabs has to sign in with the line’s username and password, which you enter in step 6.
 
 3
 
 #### Put your numbers on the profile
 
 If you made a new profile, open **Voice → Line Manager**, change the **Profile** column to it next to each number that should go to ElevenLabs, and click **Save Changes** at the bottom of the page.
-While you are there, note the number as it appears in Line Manager (for example 61355551234) and the line’s password. You need both in step 5. If you stayed on Default, skip the profile change — every number without its own profile already uses it.
+While you are there, note the number as it appears in Line Manager (for example 61355551234) and the line’s password (click **View** above the Password column). You need both in step 6. If you stayed on Default, skip the profile change — every number without its own profile already uses it.
 
 4
 
-#### Build the agent in ElevenLabs
+#### Email recordings and transcriptions to yourself (optional)
 
-In the ElevenLabs Agents dashboard, create the agent that should answer the phone — its prompt, voice, knowledge and tools. Everything is configured in their dashboard; there is nothing to deploy. When it is ready, open **Phone Numbers**.
+Recordings, transcriptions and call summaries always appear in the portal under **Recordings**. To have them emailed to you as well, set this on each number that goes to ElevenLabs:
+
+- In **Voice → Line Manager**, click the number.
+- Open **Other Settings → Call Recording**.
+- Tick **Send a copy of all call recordings to my email address**.
+- Enter the address that should receive them in **Alternative Email Address**.
+- Click **Save Settings**.
+This is set per number, not on the profile. Each number you add to ElevenLabs later needs it too.
 
 5
 
+#### Build the agent in ElevenLabs
+
+In the ElevenLabs Agents dashboard, create the agent that should answer the phone — its prompt, voice, knowledge and tools. Everything is configured in their dashboard; there is nothing to deploy. When it is ready, open **More → Channels → Telephony**. This is where ElevenLabs keeps phone numbers.
+
+6
+
 #### Import your number from SIP trunk
 
-Click **+ Import Number**, choose **From SIP Trunk**, and fill in the form:
+Click **+ Import number**, choose **From SIP Trunk**, and fill in the form:
 
 - **Label** — anything that helps you find it later, e.g. Click2Call.
 - **Phone number** — +61 followed by the number without its leading 0. For 03 5555 1234 enter +61355551234.
@@ -7581,30 +7555,38 @@ Inbound Configuration
 
 - **Media Encryption** — leave on Allowed, or set to Disabled.
 - **Allowed Numbers** — add other numbers only if you need to.
-- **Remote Domains** — leave empty.
-- **Authentication** — leave Username and Password blank.
-**Leave the inbound username and password blank.** If they are set, ElevenLabs expects Click2Call to sign in to its platform, which we do not support, and every incoming call fails.
+- **Allowed Source IP Addresses** — leave off.
+- **Remote Domains** — leave off.
+- **Authentication** — leave off.
+**Leave inbound Authentication switched off.** If a username and password are set there, ElevenLabs expects Click2Call to sign in to its platform, which we do not support, and every incoming call fails.
 
 Outbound Configuration
 
-- **Termination URI** — sip.click2call.com.au
-- **Transport** — TCP
+- **Address** — sip.click2call.com.au (just the name, with no sip: in front)
+- **Transport Type** — change it to **TCP**. ElevenLabs starts it on TLS.
 - **Media Encryption** — Disabled
+- **From Header Domain** and **Enabled Codecs** — leave as they are.
+- **Authentication** — switch it on. Two more boxes appear:
 - **SIP Trunk Username** — your Click2Call number exactly as Line Manager shows it, e.g. 61355551234
 - **SIP Trunk Password** — the password for that line
 **The username is not the same as the phone number above.** The phone number field takes the plus (+61355551234); the SIP Trunk Username takes the number as Line Manager shows it, with no plus (61355551234). A plus in the username makes outgoing calls fail.
 
-**Optional:** to use TLS, set Termination URI to sip:sip.click2call.com.au:5061;transport=tls and Transport to TLS. Encrypted media can also work, but only if you force encryption on the line in the Click2Call portal first (Line Settings → Other Settings / Codecs).
+**Optional:** to use TLS, keep the Address as sip.click2call.com.au and set Transport Type to TLS. Encrypted media can also work, but only if you force encryption on the line in the Click2Call portal first (Line Settings → Other Settings / Codecs).
 
-Click **Import**.
+Click **Import**. Open the number afterwards to check the outbound settings came out like this:
 
-6
+7
 
 #### Assign the agent and test
 
-Still in ElevenLabs, attach your agent to the number you just imported — until an agent is assigned, calls reach ElevenLabs and go nowhere. Then ring the number from a mobile. The agent should answer. If it does not, work through the checks below.
+In **Telephony**, click the number you just imported and choose your agent in the **Agent** list. Until an agent is assigned, calls reach ElevenLabs and go nowhere.
+Then test both directions:
 
-7
+- **Calls in** — ring the number from a mobile. The agent should answer.
+- **Calls out** — click **Outbound call** on the number and call your mobile.
+Both calls show in the portal under **Records**. If either fails, work through the checks below.
+
+8
 
 #### Set up call transfers (optional)
 
@@ -7615,14 +7597,21 @@ To have the agent hand a caller straight to a person (a blind transfer using the
 #### Incoming calls fail and never reach the agent
 Check the **Inbound Configuration** on the imported number in ElevenLabs. If a username and password are set there, ElevenLabs is asking Click2Call to sign in, which we cannot do. Clear both fields and save. While this is happening, callers hear “the number you have called is not available from this service”.
 
-#### Calls stopped after our move to the new platform
-Open the imported number in ElevenLabs and check it against step 5: inbound authentication blank, and outbound Termination URI sip.click2call.com.au rather than an old IP address. If it still fails, delete the number and import it again with the settings above.
+#### Calls stopped reaching your agent
+If it used to work, check these in order:
+
+- In **Line Manager**, the number is still on your ElevenLabs profile.
+- In ElevenLabs **Telephony**, the number is still there, written as +61 without the leading 0, with an agent assigned.
+- Inbound **Authentication** on the number is switched off.
+- Outbound **Address** is sip.click2call.com.au, not an old IP address, and **Transport Type** is TCP.
+- If the line’s password was changed in the portal, update it in ElevenLabs too.
+If it still fails, delete the number in ElevenLabs and import it again with the settings in step 6.
 
 #### The call reaches ElevenLabs but no agent answers
-Either the phone number was not imported as +61 followed by the number without its leading 0, or no agent is assigned to it. Check both in the ElevenLabs Phone Numbers screen.
+Either the phone number was not imported as +61 followed by the number without its leading 0, or no agent is assigned to it. Check both in ElevenLabs under **More → Channels → Telephony**.
 
 #### The agent answers, but calls it makes fail
-The outbound sign-in is wrong. The SIP Trunk Username must be the number exactly as Line Manager shows it, with no plus (61355551234, not +61355551234), and the password must be the line’s current password. If the password was changed in the portal, update it in ElevenLabs too.
+Check that outbound **Transport Type** is TCP. New imports start on TLS. Then check the outbound sign-in: **Authentication** must be switched on. The SIP Trunk Username must be the number exactly as Line Manager shows it, with no plus (61355551234, not +61355551234), and the password must be the line’s current password. If the password was changed in the portal, update it in ElevenLabs too.
 
 #### Transfers from the agent fail
 The transfer destination must be a SIP URI in the form sip:NUMBER@sip.click2call.com.au, with Destination Type set to SIP URI.
@@ -7642,7 +7631,7 @@ No. This is one of the no-code providers — the agent is built in the ElevenLab
 E.164 — +61355551234, not 03 5555 1234. Click2Call sends +E.164 automatically, so import it that way. The **SIP Trunk Username** is different: the number as Line Manager shows it, with no plus.
 
 #### Are calls still recorded and transcribed?
-Yes, provided **Recording Enabled** is ticked on the profile. Recording, transcription, summaries and sentiment all work as normal, stored in Australia. See [AI voice tools](https://www.click2call.com.au/ai-voice-tools/).
+Yes, provided **Recording Enabled** is ticked on the profile. Recording, transcription, summaries and sentiment all work as normal, stored in Australia. To get them by email as well, see step 4. See [AI voice tools](https://www.click2call.com.au/ai-voice-tools/).
 
 #### Can I use my existing business number?
 Yes — [port it across](https://www.click2call.com.au/number-porting/) first, then assign it to the profile.
