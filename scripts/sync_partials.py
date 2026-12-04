@@ -21,7 +21,7 @@ Match strategy (per page, per partial):
 
 Help footer (help/*.html except the help index and primary-knowledge-base):
     The "Still need help?" box at the end of every guide, plus the hidden
-    "Suggest it" line. It sits between "===== HELP FOOTER =====" and
+    "Tell us" line. It sits between "===== HELP FOOTER =====" and
     "=== END HELP FOOTER ===" markers. {{NOTE}} in the partial is the box's
     one-line note: each guide keeps its own (e.g. "questions about the other
     product go to its vendor"), the default is used where a guide has none.

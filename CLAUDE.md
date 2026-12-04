@@ -15,7 +15,8 @@ Once per clone, turn on the pre-push check: `git config core.hooksPath .githooks
 - **A new guide starts from `help/_template.html`.** Copy it to `help/<slug>.html` and replace every `[[...]]`. Delete the template's instruction comment and its `noindex` line. Then add the guide to `assets/js/articles.js` (the registry the grids and llms files are built from) and to `sitemap.xml`, and run `npm run prepush`.
 - **Don't hand-write the "Still need help?" box.** It comes from `_help_footer.html` and is synced between the `HELP FOOTER` markers in every guide. To change it on every guide, edit `_help_footer.html` and run `npm run sync`.
   - Each guide keeps its own one-line note inside the box (e.g. the vendor sentence on third-party integration guides). To change one guide's note, edit that `<p>` in the guide; the sync keeps it.
-- **The "Did this guide help?" box** is added by `assets/js/help-guide.js`, just above "Still need help?". Every guide must load that script. A weekly review reads the answers.
+- **Feedback on a guide** goes through the "Tell us" link in the guide footer to the "Suggest a guide or feature" form on `/support/#suggest` (it records which guide the person came from). The old "Did this guide help?" box was removed on 4 Dec 2026; don't bring it back.
+- **`assets/js/help-guide.js`** records how guides are read (sections reached, end reached, copies, link clicks) in PostHog. Every guide must load it. The Wednesday guide review reads these events and the suggestions.
 - **`scripts/check_help_guides.py` refuses a guide** that is missing any of these:
   - title, description, canonical and `og:url`
   - JSON-LD (it must parse)

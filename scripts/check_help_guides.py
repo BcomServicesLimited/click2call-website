@@ -7,8 +7,8 @@ Every guide under help/ (not the help index, primary-knowledge-base or _template
   - JSON-LD that parses, including a BreadcrumbList whose last item is the guide
   - exactly one <h1>, the breadcrumb nav and the "Reviewed by" line (help-reviewed)
   - the synced site header and footer, and the guide footer from _help_footer.html
-    ("Still need help?" box + the "Suggest it" line), between its HELP FOOTER markers
-  - assets/js/analytics.js and assets/js/help-guide.js (the "Did this guide help?" box)
+    ("Still need help?" box + the "Tell us" line), between its HELP FOOTER markers
+  - assets/js/analytics.js and assets/js/help-guide.js (how guides are read, for the weekly review)
   - a "Related Guides" section with at least 2 links to guides that exist
   - no template leftovers: [[...]] placeholders or a noindex robots tag
   - a listing in assets/js/articles.js (the registry), help/index.html, sitemap.xml and llms-help.md
@@ -99,7 +99,7 @@ def check(slug, existing, lists):
     need(region and "Still need help?" in region.group(1) and "help-suggest" in region.group(1),
          "guide footer missing or empty (add the HELP FOOTER markers after Related Guides, then npm run sync)")
     need(re.search(r'src="/assets/js/analytics\.js', html), "assets/js/analytics.js not loaded")
-    need(re.search(r'src="/assets/js/help-guide\.js', html), "assets/js/help-guide.js not loaded (no 'Did this guide help?' box)")
+    need(re.search(r'src="/assets/js/help-guide\.js', html), "assets/js/help-guide.js not loaded (guide reading stats)")
 
     rel = re.search(r'<h2[^>]*>\s*Related Guides\s*</h2>([\s\S]*?)(?:<!--\s*=+\s*HELP\s+FOOTER|</main>)', html)
     if not rel:
