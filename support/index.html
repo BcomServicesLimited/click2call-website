@@ -980,7 +980,7 @@ window.addEventListener('load', function () {
   var chatEl     = document.getElementById('assist-chat');
   var siteKey    = launcher ? (launcher.getAttribute('data-turnstile-sitekey') || '') : '';
   var API_BASE   = ASSIST_ENDPOINT.replace(/\/search$/, '');
-  var chatEnabled = false, turnstileWidget = null, turnstileToken = '', turnstileWaiters = [];
+  var chatEnabled = false, turnstileWidget = null, turnstileToken = '', turnstileWaiters = [], turnstileLoading = false;
   var convo = [], convoId = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : String(Date.now());
   var msgs = document.getElementById('assist-messages'), input = document.getElementById('assist-input'), sendBtn = document.getElementById('assist-send');
 
@@ -1022,36 +1022,61 @@ window.addEventListener('load', function () {
       if (text.length < 10) return sSay('Please write a little more (at least 10 characters).', true);
       sSend.disabled = true; sSay('Sending\u2026');
       getToken(function (token) {
-        fetch(API_BASE + '/suggest', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({
+        if (!token) {
+          sSend.disabled = false;
+          return sSay('Sorry, our spam check didn\u2019t respond. Your message is still here: please press Send again, or email support@click2call.com.au.', true);
+        }
+        var ctl = window.AbortController ? new AbortController() : null;
+        var giveUp = ctl ? setTimeout(function () { ctl.abort(); }, 15000) : null;
+        fetch(API_BASE + '/suggest', { method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: ctl ? ctl.signal : undefined, body: JSON.stringify({
           kind: kind.value, message: text, page: suggestFrom, website: suggestForm.elements.website.value,
           elapsed_ms: Date.now() - suggestOpenedAt, token: token }) })
           .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { status: r.status, error: d.error }; }); })
           .then(function (res) {
+            clearTimeout(giveUp);
             if (res.status === 200) { suggestForm.classList.add('hidden'); document.getElementById('suggest-thanks').classList.remove('hidden'); return; }
             sSend.disabled = false;
             sSay(res.error === 'links' ? 'Please take out any web addresses and describe the page or feature in words.'
               : res.status === 429 ? 'You have sent a few already. Please try again later.'
               : 'Sorry, that didn\u2019t send. Please try again later, or email support@click2call.com.au.', true);
           })
-          .catch(function () { sSend.disabled = false; sSay('Sorry, that didn\u2019t send. Please try again later.', true); });
+          .catch(function () { clearTimeout(giveUp); sSend.disabled = false; sSay('Sorry, that didn\u2019t send. Your message is still here: please press Send again, or email support@click2call.com.au.', true); });
       });
     });
   }
 
+  /* A one-time Turnstile token for cb, or '' if Turnstile fails or gives no
+     answer within 20 seconds (it sometimes never answers), so no caller
+     waits forever. The site key is in invisible mode (no widget is shown). */
+  function flushTokenWaiters(t) { var w = turnstileWaiters.splice(0); w.forEach(function (f) { f(t); }); }
   function getToken(cb) {
     if (turnstileToken) { var t = turnstileToken; turnstileToken = ''; return cb(t); }
-    turnstileWaiters.push(cb);
+    var settled = false, timer;
+    var waiter = function (tok) { if (settled) return; settled = true; clearTimeout(timer); cb(tok); };
+    timer = setTimeout(function () {
+      var i = turnstileWaiters.indexOf(waiter); if (i >= 0) turnstileWaiters.splice(i, 1);
+      waiter('');
+    }, 20000);
+    turnstileWaiters.push(waiter);
     var start = function () {
-      if (turnstileWidget === null) {
-        var holder = document.createElement('div'); holder.id = 'assist-turnstile'; document.body.appendChild(holder);
-        turnstileWidget = window.turnstile.render('#assist-turnstile', { sitekey: siteKey, size: 'invisible',
-          callback: function (t) { var w = turnstileWaiters.splice(0); if (w.length) { w.forEach(function (f) { f(t); }); } else { turnstileToken = t; } },
-          'error-callback': function () { var w = turnstileWaiters.splice(0); w.forEach(function (f) { f(''); }); } });
-      } else { window.turnstile.reset(turnstileWidget); }
+      try {
+        if (turnstileWidget === null) {
+          var holder = document.createElement('div'); holder.id = 'assist-turnstile'; document.body.appendChild(holder);
+          turnstileWidget = window.turnstile.render('#assist-turnstile', { sitekey: siteKey,
+            callback: function (t) { if (turnstileWaiters.length) { flushTokenWaiters(t); } else { turnstileToken = t; } },
+            'error-callback': function () { flushTokenWaiters(''); return true; },
+            'timeout-callback': function () { flushTokenWaiters(''); },
+            'unsupported-callback': function () { flushTokenWaiters(''); },
+            'expired-callback': function () { turnstileToken = ''; } });
+        } else { window.turnstile.reset(turnstileWidget); }
+      } catch (e) { flushTokenWaiters(''); }
     };
     if (window.turnstile) return start();
-    var sc = document.createElement('script'); sc.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit'; sc.async = true; sc.onload = start;
-    sc.onerror = function () { var w = turnstileWaiters.splice(0); w.forEach(function (f) { f(''); }); }; document.head.appendChild(sc);
+    if (turnstileLoading) return; /* the script's onload will start it for every waiter */
+    turnstileLoading = true;
+    var sc = document.createElement('script'); sc.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit'; sc.async = true;
+    sc.onload = function () { turnstileLoading = false; start(); };
+    sc.onerror = function () { turnstileLoading = false; sc.remove(); flushTokenWaiters(''); }; document.head.appendChild(sc);
   }
 
   function addMsg(role, html) {
@@ -1076,6 +1101,7 @@ window.addEventListener('load', function () {
     sendBtn.disabled = true; input.value = '';
     var done = false, timer = setTimeout(function () { if (!done) { done = true; thinking.innerHTML = 'AI support is taking too long. Try the guides above or email <a class="underline" href="mailto:support@click2call.com.au">support@click2call.com.au</a>.'; sendBtn.disabled = false; } }, 15000);
     getToken(function (token) {
+      if (done) return; /* the 15-second message is already showing: don't send the question late */
       if (!token) { done = true; clearTimeout(timer); thinking.innerHTML = 'AI support is not available in this browser right now. Try the guides above or email <a class="underline" href="mailto:support@click2call.com.au">support@click2call.com.au</a>.'; sendBtn.disabled = false; return; }
       fetch(API_BASE + '/answer', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ q: q, token: token, history: convo.slice(0, -1).slice(-8), conversation_id: convoId }) })
         .then(function (r) { if (r.status === 503) throw new Error('off'); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
