@@ -1343,7 +1343,7 @@ function generateQuote() {
     'Phone': phone || 'Not provided',
     'Notes': notes || 'None',
     'Sales Agent Follow-up': contactAgent ? 'YES — please contact' : 'No',
-    'Cloud PBX Users': s.users, // field name read by the PSA quote parser (workers/lib/inbox/quote.js); keep
+    'Business Lines': s.users, // label read by the PSA quote parser (workers/lib/inbox/quote.js, QUOTE_LABELS): change both together, desk first
     'People on extensions': s.extensions,
     'Extra Channels': s.channels,
     'Additional Local Numbers': s.local,
@@ -1354,7 +1354,7 @@ function generateQuote() {
     'Port Local Numbers': s.portLocal,
     'Port 1300/1800 Numbers': s.port1300,
     'New 1300/1800 Allocations': s.alloc,
-    'Setup Type': s.setup === 'managed' ? 'Managed Setup' : 'Self-setup',
+    'Setup Type': s.setup === 'managed' ? 'Done-for-you set-up' : 'Self-setup',
     'Desk Phones (T43U)': s.desk,
     'Cordless Phones (W76P)': s.cordless,
     'Softphones': s.softphone,
