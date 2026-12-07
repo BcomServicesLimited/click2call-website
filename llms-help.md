@@ -6498,7 +6498,7 @@ Example only, not a capture from a real account. The numbers are made up, and th
 
 ### Why a Fast Call Back Matters
 
-In our [study of 7,895 calls to Australian businesses](https://www.click2call.com.au/blog/missed-calls-small-business-australia), 16% went unanswered. 62% of the callers who didn't get through tried again within the hour, but only 20% got a call back from the business within 24 hours. Of first-time callers whose first call wasn't answered, 61% never got through at all. A missed-call alert on your phone turns that hour into a chance to win the job back.
+In our [missed-call study](https://www.click2call.com.au/blog/missed-calls-small-business-australia) of 7,895 incoming calls to 123 Click2Call business accounts between 11 March and 20 November 2026 (mostly businesses of one to ten people, not a random sample of Australian businesses), 16% went unanswered. 62% of the callers who didn't get through tried again within the hour, but only 20% got a call back from the business within 24 hours. Of first-time callers whose first call wasn't answered, 61% never got through at all. A missed-call alert on your phone turns that hour into a chance to win the job back.
 
 ### Which Lines Need Alerts
 
