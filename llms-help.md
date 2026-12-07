@@ -4250,7 +4250,7 @@ On Android? Get it on Google Play
 
 ### What you need
 
-- **An iPhone with iOS 16 or later.** The app is for iPhone only for now. On an iPad or a computer, use the [Web Phone](https://www.click2call.com.au/help/web-phone).
+- **An iPhone with iOS 16 or later.** On an Android phone, get the app from Google Play. On an iPad or a computer, use the [Web Phone](https://www.click2call.com.au/help/web-phone).
 
 - **Your line's QR code, or its SIP username and password.** Both are on the line's page in the portal under **Voice → Line Manager**. The username is your number starting with 61 and no plus (for example 61712345678), or an extension line ID (for example 832800190000). See [account and line passwords](https://www.click2call.com.au/help/account-and-line-passwords) if you need to reset it.
 
