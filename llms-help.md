@@ -4246,7 +4246,7 @@ The Click2Call iPhone app puts your Click2Call business number on your iPhone. C
 Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
 
 Download on the App Store
-Android app coming soon.
+On Android? Get it on Google Play
 
 ### What you need
 
@@ -4348,7 +4348,7 @@ Turn on **Do not disturb** in Settings and this iPhone stops ringing. Your other
 
 - **Not for emergency calls.** Don't use the app for 000. Always call 000 from your iPhone's normal phone.
 
-- **iPhone only for now.** An Android app is coming. Until then, Android users can use the Basic Edition app (see [setting up a softphone](https://www.click2call.com.au/help/how-to-set-up-softphone)), and iPad users the [Web Phone](https://www.click2call.com.au/help/web-phone).
+- **Android phones.** The Click2Call app is also on Google Play and signs in the same way. iPad users can use the [Web Phone](https://www.click2call.com.au/help/web-phone).
 
 - **It needs an internet connection.** With no Wi-Fi or mobile data, calls can't reach the iPhone. Set up [Forward on No Answer](https://www.click2call.com.au/help/how-to-forward-calls-to-mobile) as a backup if you're often out of coverage.
 
