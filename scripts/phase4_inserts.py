@@ -12,7 +12,7 @@ CITY_BANNER = """<!-- ===== PHASE4: REGIONAL HANDOFF ===== -->
 <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-4 text-center text-sm text-gray-700">
 <span class="font-semibold text-gray-900">Also serving:</span>
 Adelaide, Canberra, Hobart, Darwin, Newcastle, Wollongong, Gold Coast and Sunshine Coast &mdash;
-see <a class="text-[#3B9C49] font-semibold hover:underline" href="/voip-australia/">VoIP across Australia</a>.
+see <a class="text-[#2E7A3A] font-semibold hover:underline" href="/voip-australia/">VoIP across Australia</a>.
 </div>
 </div>
 <!-- ===== END PHASE4 REGIONAL HANDOFF ===== -->
@@ -41,7 +41,7 @@ def service_block(self_slug: str) -> str:
     for slug, name, desc in others:
         cards.append(
             '<a href="/' + slug + '/" class="group block bg-white rounded-xl border border-gray-200 p-5 hover:shadow-md hover:border-[#3B9C49] transition-all">'
-            '<div class="text-sm font-bold text-[#3B9C49] mb-1.5">' + name + '</div>'
+            '<div class="text-sm font-bold text-[#2E7A3A] mb-1.5">' + name + '</div>'
             '<p class="text-sm text-gray-600 leading-relaxed">' + desc + '</p>'
             '</a>'
         )
@@ -79,7 +79,7 @@ STICKY_CTA = """<!-- ===== PHASE4: PRICING STICKY CTA ===== -->
 </div>
 <a href="https://portal.click2call.com.au/join/" target="_blank" rel="noopener noreferrer"
    class="inline-flex items-center gap-1 px-5 py-2 rounded-lg text-white font-bold text-sm whitespace-nowrap hover:opacity-90 transition-opacity"
-   style="background-color: #3B9C49;"
+   style="background-color: #2E7A3A;"
    onclick="gtag('event', 'begin_free_trial', {'event_category': 'CTA', 'event_label': 'Sticky Trial Bar'});">
 Start Free Trial
 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M13 7l5 5m0 0l-5 5m5-5H6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg>

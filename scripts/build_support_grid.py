@@ -97,10 +97,10 @@ def build_tiles(articles, icons) -> str:
             'text-center bg-white border border-gray-200 rounded-xl p-5 '
             'hover:border-[#3B9C49] hover:shadow-md transition-all duration-200">'
             '<span class="flex-shrink-0 w-12 h-12 rounded-xl bg-green-50 flex '
-            'items-center justify-center text-[#3B9C49] mb-3 '
+            'items-center justify-center text-[#2E7A3A] mb-3 '
             f'group-hover:bg-green-100 transition-colors">{icon}</span>'
             '<span class="text-sm font-semibold text-gray-900 '
-            'group-hover:text-[#3B9C49] transition-colors leading-snug">'
+            'group-hover:text-[#2E7A3A] transition-colors leading-snug">'
             f'{a["title"]}</span></a>'
         )
     return "".join(out)
@@ -118,7 +118,7 @@ def build_groups(articles, cat_meta) -> str:
         html.append(f'<div class="support-cat-group" data-cat="{cat_key}">')
         html.append('<div class="flex items-center gap-2 mb-3">')
         html.append('<span class="flex-shrink-0 w-8 h-8 rounded-lg bg-green-50 '
-                    f'flex items-center justify-center text-[#3B9C49]">{icon}</span>')
+                    f'flex items-center justify-center text-[#2E7A3A]">{icon}</span>')
         html.append(f'<h3 class="text-base font-bold text-gray-900">{label}</h3>')
         html.append('</div>')
         html.append('<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">')
@@ -130,7 +130,7 @@ def build_groups(articles, cat_meta) -> str:
                 f'duration-200" data-tags="{a["tags"]}" data-category="{cat_key}">'
                 f'{CHEVRON}'
                 '<div><p class="text-sm font-semibold text-gray-900 '
-                'group-hover:text-[#3B9C49] transition-colors leading-snug">'
+                'group-hover:text-[#2E7A3A] transition-colors leading-snug">'
                 f'{a["title"]}</p>'
                 f'<p class="text-xs text-gray-500 mt-0.5">{a["readTime"]}</p>'
                 '</div></a>'

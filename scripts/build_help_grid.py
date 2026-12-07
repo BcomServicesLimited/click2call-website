@@ -67,7 +67,7 @@ def card_html(a: dict, badge_label: str) -> str:
         'hover:shadow-md hover:border-[#3B9C49] transition-all" '
         f'data-category="{a["category"]}" data-tags="{a["tags"]}" href="{a["url"]}">\n'
         '<div class="flex items-center gap-2 mb-2">\n'
-        f'<span class="text-xs font-semibold text-[#3B9C49] uppercase tracking-wider">{badge_label}</span>\n'
+        f'<span class="text-xs font-semibold text-[#2E7A3A] uppercase tracking-wider">{badge_label}</span>\n'
         '<span class="text-xs text-gray-400">·</span>\n'
         f'<span class="text-xs text-gray-500">{a["readTime"]}</span>\n'
         '</div>\n'

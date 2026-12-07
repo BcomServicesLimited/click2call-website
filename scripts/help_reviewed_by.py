@@ -20,8 +20,8 @@ SKIP = {"index", "primary-knowledge-base", "_template"}
 def line(ym):
     y, m = ym.split("-")
     return ('<div class="help-reviewed mt-4 flex items-center gap-3">'
-            '<span class="w-9 h-9 rounded-full flex items-center justify-center text-xs font-bold text-white flex-shrink-0" style="background-color:#3B9C49;" aria-hidden="true">RC</span>'
-            f'<p class="text-sm text-gray-600">Reviewed by <a href="/about/" class="font-semibold text-gray-900 hover:text-[#3B9C49]">Royce Clark</a>, Director &middot; Updated <time datetime="{y}-{m}">{MONTHS[int(m)-1]} {y}</time></p></div>')
+            '<span class="w-9 h-9 rounded-full flex items-center justify-center text-xs font-bold text-white flex-shrink-0" style="background-color:#2E7A3A;" aria-hidden="true">RC</span>'
+            f'<p class="text-sm text-gray-600">Reviewed by <a href="/about/" class="font-semibold text-gray-900 hover:text-[#2E7A3A]">Royce Clark</a>, Director &middot; Updated <time datetime="{y}-{m}">{MONTHS[int(m)-1]} {y}</time></p></div>')
 
 def process(path, force_month=None, today=None):
     s = open(path, encoding="utf-8").read()

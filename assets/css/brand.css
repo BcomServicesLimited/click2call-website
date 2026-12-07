@@ -4,8 +4,8 @@
  * Loaded on every page via: <link rel="stylesheet" href="/assets/css/brand.css" />
  *
  * Canonical palette:
- *   brand-green        #3B9C49   primary brand green (CTAs, links, accents)
- *   brand-green-dark   #3B9C49   alias for primary (kept for backward compatibility)
+ *   brand-green        #3B9C49   primary brand green (accents, borders, icons, large headings)
+ *   brand-green-dark   #2E7A3A   text, links and button backgrounds (5.3:1 with white; #3B9C49 is 3.5:1). 7 Dec 2026
  *   brand-green-light  #4DB860   lighter variant (hover-lighten, soft accents)
  *   brand-green-hover  #2E7A3A   canonical hover-darker (used by primary CTAs)
  *   brand-charcoal     #111827   dark text / footer
@@ -16,16 +16,16 @@ html { scroll-behavior: smooth; }
 *:focus-visible { outline: 2px solid #3B9C49; outline-offset: 2px; }
 
 /* === Text colours === */
-.text-brand-green       { color: #3B9C49; }
-.text-brand-green-dark  { color: #3B9C49; }
+.text-brand-green       { color: #2E7A3A; }
+.text-brand-green-dark  { color: #2E7A3A; }
 .text-brand-green-light { color: #4DB860; }
 .text-brand-charcoal    { color: #111827; }
 .text-brand-gray-100    { color: #F3F4F6; }
 .text-brand-gray-200    { color: #E5E7EB; }
 
 /* === Background colours === */
-.bg-brand-green       { background-color: #3B9C49; }
-.bg-brand-green-dark  { background-color: #3B9C49; }
+.bg-brand-green       { background-color: #2E7A3A; }
+.bg-brand-green-dark  { background-color: #2E7A3A; }
 .bg-brand-green-light { background-color: #4DB860; }
 .bg-brand-charcoal    { background-color: #111827; }
 .bg-brand-gray-50     { background-color: #F9FAFB; }
@@ -33,12 +33,12 @@ html { scroll-behavior: smooth; }
 
 /* === Border colours === */
 .border-brand-green       { border-color: #3B9C49; }
-.border-brand-green-dark  { border-color: #3B9C49; }
+.border-brand-green-dark  { border-color: #2E7A3A; }
 .border-brand-green-light { border-color: #4DB860; }
 
 /* === Hover variants === */
-.hover\:bg-brand-green:hover        { background-color: #2E7A3A; }
-.hover\:bg-brand-green-dark:hover   { background-color: #2E7A3A; }
+.hover\:bg-brand-green:hover        { background-color: #25632F; }
+.hover\:bg-brand-green-dark:hover   { background-color: #25632F; }
 .hover\:bg-brand-green-light:hover  { background-color: #4DB860; }
 .hover\:text-brand-green:hover      { color: #2E7A3A; }
 .hover\:text-brand-green-dark:hover { color: #2E7A3A; }

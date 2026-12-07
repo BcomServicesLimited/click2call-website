@@ -19,7 +19,7 @@ module.exports = {
         brand: {
           green: {
             DEFAULT: "#3B9C49",
-            dark:    "#3B9C49",  // alias for backward compat (see brand.css comment)
+            dark:    "#2E7A3A",  // text, links, buttons: 5.3:1 with white (7 Dec 2026, contrast)
             light:   "#4DB860",
             hover:   "#2E7A3A",  // canonical hover-darker
           },
