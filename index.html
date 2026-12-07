@@ -321,6 +321,32 @@
 </script>
 <link rel="preload" as="image" href="/assets/images/home/plumber-hero-1200.webp" imagesrcset="/assets/images/home/plumber-hero-720.webp 720w, /assets/images/home/plumber-hero-1200.webp 1200w" imagesizes="(max-width: 860px) 100vw, 560px" fetchpriority="high">
 <link rel="stylesheet" href="/assets/css/home-v2.css?v=f2fc3c1957">
+<style>
+/* Homepage only (W7, 7 Dec 2026). home-v2.css is shared with /pricing/ and /compare/, so these stay here. */
+.hv2 .hero h1{font-size:clamp(2.1rem,3.6vw,3.05rem);line-height:1.06}
+.hv2 .hero .from-price{display:inline-flex;align-items:baseline;margin-top:16px;padding:7px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:1rem;font-weight:600;color:var(--ink-2)}
+.hv2 .hero .from-price b{margin-left:.3em;font-size:1.25rem;font-weight:800;color:var(--g-dark);letter-spacing:-.01em}
+.hv2 .hero .summary{margin-top:16px}
+.hv2 .hero .ctas{margin-top:22px}
+@media (min-width:861px){
+  /* Desktop keeps its old order: number types above the buttons. */
+  .hv2 .hero-copy{display:flex;flex-direction:column;align-items:flex-start}
+  .hv2 .hero-copy>*{order:2}
+  .hv2 .hero-copy>.eyebrow,.hv2 .hero-copy>h1,.hv2 .hero-copy>.from-price,.hv2 .hero-copy>.summary{order:0}
+  .hv2 .hero-copy>.num-types{order:1}
+}
+@media (max-width:860px){
+  .hv2 .hero{padding-top:24px}
+  .hv2 .hero .num-types{margin-top:14px}
+}
+.hv2 .choose-note{max-width:760px;margin:24px auto 0;text-align:center;color:var(--ink-2);font-size:.98rem;line-height:1.6}
+.hv2 .shot figcaption b{color:var(--ink-2)}
+.hv2 .widget-note{margin-top:28px;font-size:.95rem;line-height:1.6;color:var(--ink-2);max-width:720px}
+/* Mobile sticky bar: hidden until the hero buttons have scrolled out of view. position:fixed, so no layout shift. */
+#home-sticky{transform:translateY(110%);visibility:hidden;transition:transform .2s ease,visibility 0s linear .2s}
+#home-sticky.is-on{transform:none;visibility:visible;transition:transform .2s ease}
+@media (prefers-reduced-motion:reduce){#home-sticky,#home-sticky.is-on{transition:none}}
+</style>
 </head>
 <body class="bg-gray-50 text-gray-900 font-sans">
 <!-- ===================== HEADER ===================== -->
@@ -431,11 +457,12 @@
 <section class="hero" aria-labelledby="speakable-headline"><div class="wrap"><div class="hero-grid">
     <div class="hero-copy">
       <span class="eyebrow">Australian-owned &amp; operated · Recordings stored in Australia</span>
-      <h1 id="speakable-headline">Australian Business Phone Numbers. <em>Powered&nbsp;by&nbsp;AI.</em></h1>
-      <p class="summary" id="speakable-summary">A local, 04 mobile, 1300 or 1800 number from $10 a month that rings the mobile you already have. Every call can be recorded and summarised by AI, and an AI receptionist answers when you can't. No hardware, no lock-in contract.</p>
-      <ul class="num-types" aria-label="Number types you can get"><li class="lbl" aria-hidden="true">Compare numbers</li><li><a href="/business-phone-numbers/#local" onclick="gtag('event', 'number_type_click', {'event_category': 'CTA', 'event_label': 'local'});">Local</a></li><li><a href="/business-phone-numbers/#mobile" onclick="gtag('event', 'number_type_click', {'event_category': 'CTA', 'event_label': 'mobile'});">04 mobile</a></li><li><a href="/business-phone-numbers/#1300" onclick="gtag('event', 'number_type_click', {'event_category': 'CTA', 'event_label': '1300'});">1300</a></li><li><a href="/business-phone-numbers/#1800" onclick="gtag('event', 'number_type_click', {'event_category': 'CTA', 'event_label': '1800'});">1800</a></li></ul>
-      <div class="ctas"><div><a class="btn btn-primary" href="https://portal.click2call.com.au/join/?src=home-hero" rel="nofollow noopener noreferrer" target="_blank" onclick="gtag('event', 'begin_free_trial', {'event_category': 'CTA', 'event_label': 'Free Trial Signup - home-hero'});">Start Free Trial</a></div><div><a class="btn btn-ghost" href="/pricing/" onclick="gtag('event', 'view_pricing_click', {'event_category': 'CTA', 'event_label': 'See Pricing'});">See Pricing &rarr;</a></div></div>
+      <h1 id="speakable-headline">An Australian business phone number that rings on your&nbsp;mobile.</h1>
+      <p class="from-price">From <b>$10</b>/month ex&nbsp;GST</p>
+      <p class="summary" id="speakable-summary">When a call goes unanswered, the caller can leave a voicemail that is emailed to you, and a missed-call alert tells you who rang.</p>
+      <div class="ctas" id="hero-ctas"><div><a class="btn btn-primary" href="https://portal.click2call.com.au/join/?src=home-hero" rel="nofollow noopener noreferrer" target="_blank" onclick="gtag('event', 'begin_free_trial', {'event_category': 'CTA', 'event_label': 'Free Trial Signup - home-hero'});">Start Free Trial</a></div><div><a class="btn btn-ghost" href="/pricing/" onclick="gtag('event', 'view_pricing_click', {'event_category': 'CTA', 'event_label': 'See Pricing'});">See Pricing &rarr;</a></div></div>
       <ul class="trust"><li>7-day free trial, no credit card</li><li>AI receptionist included</li></ul>
+      <ul class="num-types" aria-label="Number types you can get"><li class="lbl" aria-hidden="true">Compare numbers</li><li><a href="/business-phone-numbers/#local" onclick="gtag('event', 'number_type_click', {'event_category': 'CTA', 'event_label': 'local'});">Local</a></li><li><a href="/business-phone-numbers/#mobile" onclick="gtag('event', 'number_type_click', {'event_category': 'CTA', 'event_label': 'mobile'});">04 mobile</a></li><li><a href="/business-phone-numbers/#1300" onclick="gtag('event', 'number_type_click', {'event_category': 'CTA', 'event_label': '1300'});">1300</a></li><li><a href="/business-phone-numbers/#1800" onclick="gtag('event', 'number_type_click', {'event_category': 'CTA', 'event_label': '1800'});">1800</a></li></ul>
       <p class="hero-review"><span class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> &ldquo;Very happy with the service, I highly recommend to anyone.&rdquo; <cite>Christian Krauter, <a href="https://maps.app.goo.gl/Xuj8WvUK3WXEaddM8" target="_blank" rel="noopener noreferrer">Google review</a></cite></p>
       <p class="price-note">Prices ex GST. Available to businesses in Australia and New Zealand only.</p>
     </div>
@@ -447,7 +474,7 @@
 </div></div>
   </div></div></section>
 <section class="sec" aria-labelledby="paths-h"><div class="wrap">
-  <div class="head"><h2 id="paths-h">Just a number, or a phone system for your team?</h2><p class="lead">A $10 Business Number takes your calls, and on a local or 04 number you pay as you call out. A $25 Business Line includes 300 minutes of calls out. 1300 and 1800 numbers receive calls only. Pick the one that fits; you can add the other any time.</p></div>
+  <div class="head"><h2 id="paths-h">A $10 number, or a $25 line for each person?</h2><p class="lead">A $10 Business Number takes your calls, and on a local or 04 number you pay as you call out. A $25 Business Line includes 300 minutes of calls out. 1300 and 1800 numbers receive calls only. Pick the one that fits; you can add the other any time.</p></div>
   <div class="paths">
     <article class="path">
       <img src="/assets/images/home/tradies-story-720.webp" width="720" height="402" loading="lazy" alt="A tradie sitting in his ute taking a call on his mobile">
@@ -470,6 +497,7 @@
       </div>
     </article>
   </div>
+  <p class="choose-note"><b>Choosing a 1300 or 1800 number?</b> It receives calls only, and incoming calls to it are 20c a minute ex GST. To call out, add a local number or a Business Line to the same account and show that number as your caller ID. <a class="link" href="/1300-numbers/">1300 and 1800 costs</a></p>
   <p class="already">Already a customer? <a class="link" href="https://portal.click2call.com.au/login.php" rel="noopener noreferrer" target="_blank" onclick="gtag('event', 'portal_login', {'event_category': 'CTA', 'event_label': 'Portal Login'});">Login to your portal →</a></p>
 </div></section>
 <section class="kt kt-cards" aria-labelledby="kt-h"><div class="wrap kt-grid">
@@ -482,7 +510,7 @@
     <span class="eyebrow">Still using a mobile as your business number?</span>
     <h2 id="cap-h">Every Call on Your Mobile Disappears. A Business Number Captures Everything.</h2>
     <p>When you take a business call on a personal mobile, there is no recording, no transcript, and no record of what was discussed. Switch to a Click2Call business number instead: a virtual landline that rings your mobile or laptop, so you get a business number without a landline to install. Turn on recording for the line, and every inbound and outbound call on it is recorded, and you can have each recording emailed to you. The AI then writes a searchable transcript and summary of the call. Allow several hours on the included tier; AI Premium gives recorded calls priority processing, usually within minutes. <a class="link" href="/help/ai-settings-free-vs-premium#free-vs-premium">Compare the two tiers</a>.</p>
-    
+    <p>How often do calls go unanswered? In our study of 7,895 incoming calls to 123 Click2Call business accounts between 11 March and 20 November 2026, about 16% did. These are our own customers, mostly businesses of one to ten people, so it is not a national figure. <a class="link" href="/blog/missed-calls-small-business-australia">Read the study</a>.</p>
     <p><a class="link" href="/business-phone-numbers/">Get a Business Number →</a></p>
   </div>
   <div>
@@ -525,9 +553,10 @@
     <figure class="shot">
       <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>portal.click2call.com.au</span></div>
       <img src="/assets/images/home/portal-line-manager-1600.webp" srcset="/assets/images/home/portal-line-manager-900.webp 900w, /assets/images/home/portal-line-manager-1600.webp 1600w" sizes="(max-width: 1180px) 100vw, 1100px" width="1600" height="866" loading="lazy" alt="The Line Manager in the Click2Call portal, showing a business number and four staff extensions with call recording switched on">
-      <figcaption>The Line Manager in the Click2Call portal (example account).</figcaption>
+      <figcaption><b>Line Manager, example account.</b> On this one screen you add numbers and extensions, give each number to a person, set the caller ID name it shows, pick the profile that handles its calls (opening hours, after-hours routing or a connected AI agent) and choose the email address its voicemail goes to.</figcaption>
     </figure>
   </div>
+  <p class="widget-note"><b>Looking for a click-to-call button?</b> Click2Call is a phone service, not a website widget. To add one to your own site or CRM, the <a class="link" href="/help/call-setup-api">call setup API</a> rings your phone first, then dials the customer.</p>
 </div></section>
 <section class="sec" aria-labelledby="ind-h"><div class="wrap">
   <div class="head"><h2 id="ind-h">Built for Australian Businesses Like Yours</h2><p class="lead">Click2Call works across every industry. Here is how businesses like yours use it every day.</p></div>
@@ -698,13 +727,12 @@
 </footer>
 <!-- =================== END FOOTER =================== -->
 <!-- Mobile sticky CTA bar -->
-<div class="fixed bottom-0 left-0 right-0 z-40 lg:hidden flex border-t border-gray-200 shadow-lg" style="background-color:#ffffff;">
+<div class="fixed bottom-0 left-0 right-0 z-40 lg:hidden flex border-t border-gray-200 shadow-lg" id="home-sticky" style="background-color:#ffffff;">
 <a class="flex-1 flex items-center justify-center gap-2 py-3.5 text-sm font-bold border-r border-gray-200 min-w-0" href="/pricing/" style="color:#3B9C49;" onclick="gtag('event', 'view_pricing_click', {'event_category': 'CTA', 'event_label': 'home-sticky-mobile'});">
     See Pricing
   </a>
 <a class="flex-1 flex items-center justify-center gap-2 py-3.5 text-sm font-bold text-white min-w-0" href="https://portal.click2call.com.au/join/?src=home-sticky-mobile" rel="nofollow noopener noreferrer" style="background-color:#3B9C49;" target="_blank" onclick="gtag('event', 'begin_free_trial', {'event_category': 'CTA', 'event_label': 'Free Trial Signup - home-sticky-mobile'});">
-<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M13 7l5 5m0 0l-5 5m5-5H6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-    Get Started
+    Start Free Trial
   </a>
 </div>
 <script>
@@ -785,6 +813,20 @@
       el.classList.remove('text-gray-700');
     }
   });
+
+  /* ── Mobile sticky bar: show once the hero buttons have scrolled up out of view ── */
+  var sticky   = document.getElementById('home-sticky');
+  var heroCtas = document.getElementById('hero-ctas');
+  if (sticky && heroCtas) {
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        var e = entries[0];
+        sticky.classList.toggle('is-on', !e.isIntersecting && e.boundingClientRect.top < 0);
+      }).observe(heroCtas);
+    } else {
+      sticky.classList.add('is-on');
+    }
+  }
 
   /* ── FAQ accordion ── */
   document.querySelectorAll('.faq-btn').forEach(function (btn) {
