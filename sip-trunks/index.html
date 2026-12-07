@@ -208,7 +208,7 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "dateModified": "2026-11-20",
+  "dateModified": "2026-12-08",
   "@id": "https://www.click2call.com.au/sip-trunks",
   "name": "Business SIP Trunks for Australia",
   "url": "https://www.click2call.com.au/sip-trunks",
@@ -608,6 +608,39 @@ $50
 </div>
 </div>
 </div>
+<!-- SECTION 8b: WORKED EXAMPLE -->
+<section aria-labelledby="sip-example-heading" class="py-16 bg-white border-y border-gray-100" id="worked-example">
+<div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+<p class="text-xs font-bold uppercase tracking-widest text-[#2E7A3A]">Example</p>
+<h2 class="mt-2 text-3xl font-extrabold text-brand-charcoal" id="sip-example-heading">Worked Example: an Existing 3CX Office Keeps Its PBX</h2>
+<p class="mt-4 text-lg text-gray-600 leading-relaxed">An office of twelve runs 3CX on its own server. Its old phone lines are being retired, and it wants to keep the PBX, its handsets and its main number. At the busiest moment of the day, six calls are in progress at once. The business and numbers below are made up; the prices are Click2Call&rsquo;s published prices.</p>
+
+<h3 class="mt-10 text-xl font-bold text-brand-charcoal">What it pays each month</h3>
+<div class="mt-4 overflow-x-auto rounded-2xl border border-gray-200">
+<table class="w-full text-sm">
+<tbody>
+<tr><td class="px-4 py-3 text-gray-900 font-medium">SIP Trunk plan: 500 outbound minutes, free incoming calls to local numbers, 2 channels</td><td class="px-4 py-3 text-right text-gray-700 whitespace-nowrap">$50.00</td></tr>
+<tr class="border-t border-gray-100"><td class="px-4 py-3 text-gray-900 font-medium">4 extra channels, to reach 6 calls at once <span class="text-xs font-normal text-gray-500">($3 each)</span></td><td class="px-4 py-3 text-right text-gray-700 whitespace-nowrap">$12.00</td></tr>
+<tr class="border-t border-gray-200 bg-gray-50"><td class="px-4 py-3 text-gray-900 font-bold">Monthly total, ex GST</td><td class="px-4 py-3 text-right text-gray-900 font-bold whitespace-nowrap">$62.00</td></tr>
+</tbody>
+</table>
+</div>
+<p class="mt-3 text-sm text-gray-500">Moving the main number from the old carrier is a one-off. The 3CX licence, the server and the handsets stay as they are and are not billed by Click2Call. Calls beyond the 500 included minutes are charged per minute.</p>
+
+<h3 class="mt-10 text-xl font-bold text-brand-charcoal">How it is connected</h3>
+<ol class="mt-4 space-y-3 text-gray-600 leading-relaxed list-decimal pl-5">
+<li>In the Click2Call portal, on <strong>Voice &rarr; Profiles</strong>, the connection type is set to <strong>Registered SIP Trunk</strong>, with the main number, for example (07) 5550 1234, as the pilot number.</li>
+<li>In <strong>Voice &rarr; Line Manager</strong>, the pilot number gets a line password. That is what 3CX logs in with, not the portal login.</li>
+<li>In 3CX, a SIP trunk is created with the pilot number as the username, that password, and <strong>sip.click2call.com.au</strong> on port 5060 as the registrar.</li>
+<li>In <strong>Account &rarr; Plan &rarr; Line Plans</strong>, the pilot number is moved to the SIP Trunk plan, and 4 channels are added.</li>
+<li>Line Manager shows the pilot number online. One test call in and one out confirms it before the old lines are switched off.</li>
+</ol>
+<p class="mt-4 text-gray-600 leading-relaxed">Every number on the profile now arrives over that one login as a direct-dial number, so 3CX can send each one to the right extension, queue or menu. 3CX can show any number on the account as the caller ID. The full steps are in <a class="text-[#2E7A3A] font-semibold hover:underline" href="/help/3cx-sip-trunk">Connecting 3CX</a> and <a class="text-[#2E7A3A] font-semibold hover:underline" href="/help/sip-trunk-pbx-setup">Connecting your own PBX with a SIP trunk</a>.</p>
+<div class="mt-8 rounded-2xl border border-gray-200 bg-gray-50 p-6">
+<p class="text-sm text-gray-700 leading-relaxed"><strong class="text-gray-900">If the seventh call arrives.</strong> With 6 channels in use, another caller finds every channel busy and goes to voicemail or hears a busy tone. Channels can be added at any time, and there is no upper limit. If the office later wants to retire the server as well, a <a class="text-[#2E7A3A] font-semibold hover:underline" href="/cloud-pbx/">Cloud PBX</a> replaces it at $25 a line a month ex GST.</p>
+</div>
+</div>
+</section>
 <!-- SECTION 9: FAQ -->
 <div class="max-w-3xl mx-auto py-16">
 <h2 class="text-3xl font-extrabold text-center text-brand-charcoal">SIP Trunk FAQs</h2>

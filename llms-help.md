@@ -6475,6 +6475,27 @@ Enter a mobile number in Send me an SMS when I have a missed call to also receiv
 
 **Good to know:** Pair this with [forwarding to your mobile](https://www.click2call.com.au/help/how-to-forward-calls-to-mobile) or a ring group so fewer calls are missed in the first place. You can also see missed calls live on the [Call Dashboard](https://www.click2call.com.au/help/how-to-use-live-call-dashboard).
 
+### One Test Call and the Alert It Sends
+
+Example
+
+Once alerts are on, test them with one call from a phone outside the business. Here is how that test runs, with made-up numbers:
+
+- At 10:42 am, a mobile (0491 570 156) calls the business number, (07) 5550 1234.
+
+- Nobody picks up, and the call goes unanswered.
+
+- An alert goes to each email address on the line, and a text to the mobile number if you added one.
+
+Missed call
+10:42 am
+
+From0491 570 156
+Called(07) 5550 1234
+WhenTuesday, 10:42 am
+
+Example only, not a capture from a real account. The numbers are made up, and the real alert’s wording and layout differ. If your test call sends nothing, see If Alerts Don’t Arrive.
+
 ### Why a Fast Call Back Matters
 
 In our [study of 7,895 calls to Australian businesses](https://www.click2call.com.au/blog/missed-calls-small-business-australia), 16% went unanswered. 62% of the callers who didn't get through tried again within the hour, but only 20% got a call back from the business within 24 hours. Of first-time callers whose first call wasn't answered, 61% never got through at all. A missed-call alert on your phone turns that hour into a chance to win the job back.

@@ -26,7 +26,7 @@
 {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "dateModified": "2026-11-25",
+  "dateModified": "2026-12-08",
   "name": "Setting Up Missed Call Alerts",
   "description": "Turn on Missed Call Notifications so Click2Call emails or texts you whenever an incoming call on your number goes unanswered.",
   "url": "https://www.click2call.com.au/help/how-to-set-up-missed-call-alerts",
@@ -322,8 +322,8 @@
         <span class="text-xs text-gray-400">3 min read</span>
       </div>
       <h1 class="text-2xl sm:text-3xl font-extrabold text-gray-900 mb-3">How to Get an Email or SMS When You Miss a Call</h1>
-      <p class="text-gray-600 leading-relaxed">Never lose a lead to a missed call. Missed Call Notifications send an email, an SMS, or both, every time an incoming call on a line is not answered, so you can call back straight away.</p>
-<div class="help-reviewed mt-4 flex items-center gap-3"><span class="w-9 h-9 rounded-full flex items-center justify-center text-xs font-bold text-white flex-shrink-0" style="background-color:#2E7A3A;" aria-hidden="true">RC</span><p class="text-sm text-gray-600">Reviewed by <a href="/about/" class="font-semibold text-gray-900 hover:text-[#2E7A3A]">Royce Clark</a>, Director &middot; Updated <time datetime="2026-11">November 2026</time></p></div>
+      <p class="text-gray-600 leading-relaxed">Never lose a lead to a missed call. Missed Call Notifications send an email, an SMS, or both, every time an incoming call on a line is not answered, so you can call back.</p>
+<div class="help-reviewed mt-4 flex items-center gap-3"><span class="w-9 h-9 rounded-full flex items-center justify-center text-xs font-bold text-white flex-shrink-0" style="background-color:#2E7A3A;" aria-hidden="true">RC</span><p class="text-sm text-gray-600">Reviewed by <a href="/about/" class="font-semibold text-gray-900 hover:text-[#2E7A3A]">Royce Clark</a>, Director &middot; Updated <time datetime="2026-12">December 2026</time></p></div>
     </div>
   </div>
 
@@ -363,6 +363,28 @@
 
     <div class="bg-green-50 border border-green-200 rounded-xl p-5 mb-10 text-sm text-gray-700 leading-relaxed"><strong>Good to know:</strong> Pair this with <a href="/help/how-to-forward-calls-to-mobile" class="underline">forwarding to your mobile</a> or a ring group so fewer calls are missed in the first place. You can also see missed calls live on the <a href="/help/how-to-use-live-call-dashboard" class="underline">Call Dashboard</a>.</div>
 
+    <h2 class="text-2xl font-bold text-gray-900 mb-2">One Test Call and the Alert It Sends</h2>
+    <p class="text-xs font-bold uppercase tracking-widest text-[#2E7A3A] mb-4">Example</p>
+    <p class="text-gray-600 leading-relaxed mb-5">Once alerts are on, test them with one call from a phone outside the business. Here is how that test runs, with made-up numbers:</p>
+    <ol class="list-decimal pl-5 space-y-2 mb-6 text-gray-600 leading-relaxed">
+      <li>At 10:42 am, a mobile (0491 570 156) calls the business number, (07) 5550 1234.</li>
+      <li>Nobody picks up, and the call goes unanswered.</li>
+      <li>An alert goes to each email address on the line, and a text to the mobile number if you added one.</li>
+    </ol>
+    <figure class="mb-10">
+      <div class="rounded-xl border border-gray-200 bg-white shadow-sm max-w-md">
+        <div class="px-5 py-3 border-b border-gray-100 flex items-center justify-between">
+          <span class="text-sm font-semibold text-gray-900">Missed call</span>
+          <span class="text-xs text-gray-400">10:42 am</span>
+        </div>
+        <dl class="px-5 py-4 text-sm grid grid-cols-3 gap-y-2">
+          <dt class="text-gray-500">From</dt><dd class="col-span-2 text-gray-900 font-medium">0491 570 156</dd>
+          <dt class="text-gray-500">Called</dt><dd class="col-span-2 text-gray-900 font-medium">(07) 5550 1234</dd>
+          <dt class="text-gray-500">When</dt><dd class="col-span-2 text-gray-900 font-medium">Tuesday, 10:42 am</dd>
+        </dl>
+      </div>
+      <figcaption class="mt-3 text-sm text-gray-500">Example only, not a capture from a real account. The numbers are made up, and the real alert&rsquo;s wording and layout differ. If your test call sends nothing, see <a href="#alerts-not-arriving" class="text-[#2E7A3A] underline">If Alerts Don&rsquo;t Arrive</a>.</figcaption>
+    </figure>
     <h2 class="text-2xl font-bold text-gray-900 mb-4">Why a Fast Call Back Matters</h2>
     <p class="text-gray-600 leading-relaxed mb-4">In our <a href="/blog/missed-calls-small-business-australia" class="text-[#2E7A3A] underline hover:text-[#2E7A3A]">study of 7,895 calls to Australian businesses</a>, 16% went unanswered. 62% of the callers who didn't get through tried again within the hour, but only 20% got a call back from the business within 24 hours. Of first-time callers whose first call wasn't answered, 61% never got through at all. A missed-call alert on your phone turns that hour into a chance to win the job back.</p>
 
@@ -378,7 +400,7 @@
     <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">Calling Back</h2>
     <p class="text-gray-600 leading-relaxed mb-4">From a phone on the line, dial <strong>*69</strong> to call back your last caller, or <strong>*51</strong> to hear who last called. Calls you make from your Click2Call phone or app show your business number, so the customer recognises who is calling. For older calls, look in <strong>Account &rarr; Records</strong> for the time and number of each call.</p>
 
-    <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10">If Alerts Don&rsquo;t Arrive</h2>
+    <h2 class="text-2xl font-bold text-gray-900 mb-4 mt-10" id="alerts-not-arriving">If Alerts Don&rsquo;t Arrive</h2>
     <ul class="list-disc list-inside text-gray-600 leading-relaxed mt-2 pl-2 mb-4 space-y-2">
         <li>Alerts are set per line, so check they are turned on for the number the caller actually dialled.</li>
         <li>Check your spam or junk folder, and that the recipient addresses are spelt correctly, one per line.</li>
