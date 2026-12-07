@@ -4515,7 +4515,7 @@ A call stays on hold until you resume it or the caller hangs up, so don't leave 
 
 When a recorded menu asks you to "press 1 for…", tap **Keypad** and press the number. Tap **Hide keypad** to get the call buttons back.
 
-#### Speaker and headsets
+#### Speaker
 
 Tap **Speaker** to switch between the earpiece and the loudspeaker.
 
