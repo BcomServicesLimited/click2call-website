@@ -60,7 +60,7 @@
         "url": "https://www.click2call.com.au/",
         "logo": "https://www.click2call.com.au/assets/images/click2call_header_logo_clear.webp"
       },
-      "description": "A suite of AI-powered tools to analyse business phone calls, including call transcription, sentiment analysis, automated summaries, AI receptionist, AI speech generation, AI voicemail, and AI chat — all optimised for Australian businesses.",
+      "description": "A suite of AI-powered tools to analyse business phone calls, including call transcription, sentiment analysis, automated summaries, AI speech generation, AI voicemail greetings, and three answering tools: the AI Receptionist (routing), the Answer Agent (messages and bookings) and the AI Agent (conversational answers) — all built for Australian businesses.",
       "areaServed": {
         "@type": "Country",
         "name": "Australia"
@@ -108,15 +108,7 @@
           "name": "What AI voice tools does Click2Call offer?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Click2Call offers a full suite of AI tools built into the portal: call transcription, AI-generated call summaries, sentiment analysis, profanity analysis, auto language translation, voicemail transcription, AI Speech (text-to-voice with multiple voice actors), AI Receptionist (automated call answering and routing), AI Agents, AI Chat, AI Voicemail, and Transcription Alerts. A Free tier is included with every Business Number, Business Line and Teams Line, and a Premium tier unlocks additional capabilities."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How does AI call transcription work?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "When a call is recorded, the audio is automatically processed by Click2Call's AI engine. It converts speech to text, identifies speakers, applies punctuation, and generates a searchable transcript. The system also produces an AI summary, tags the call with a category (such as Callback Request or Account Management), and scores the sentiment on a scale of 1 to 10. All of this happens automatically after the call ends."
+            "text": "Built into the portal: call transcription, AI call summaries, sentiment analysis, profanity detection, auto language translation, voicemail transcription, AI Alerts, Custom Queries, AI Reports, AI Speech (text to voice) and AI Voicemail greetings. Three answering tools each do a different job: the AI Receptionist routes callers by what they say, the Answer Agent takes messages and books appointments, and the AI Agent holds a conversation and answers questions. A Free tier is included with every Business Number, Business Line and Teams Line, and AI Premium adds speed, accuracy and more."
           }
         },
         {
@@ -124,7 +116,7 @@
           "name": "What is the difference between the Free and Premium AI tiers?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The Free tier includes call transcriptions, sentiment analysis, transcription summaries, profanity analysis, auto language translation, and voicemail transcriptions — all at no extra cost. The Premium tier adds speaker diarisation (identifying individual speakers by name), the most accurate transcription model, priority processing, and the ability to transcribe historical recordings retroactively."
+            "text": "The Free tier includes call transcriptions, sentiment analysis, transcription summaries, profanity analysis, auto language translation, and voicemail transcriptions — all at no extra cost, with results within several hours. The Premium tier ($10 + GST per billing cycle) adds speaker diarisation (splitting the transcript by who said what), the most accurate transcription model, priority processing (usually within minutes, not guaranteed), and transcription of recordings from the past 12 months."
           }
         },
         {
@@ -132,7 +124,7 @@
           "name": "What is the AI Receptionist?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The AI Receptionist handles incoming calls by greeting the caller, understanding their request using voice recognition, and routing them to the appropriate department or extension. You configure a welcome message, choose an AI voice actor, set timeout and retry behaviour, and define which lines connect directly to the receptionist. It operates at all times and requires no human involvement."
+            "text": "The AI Receptionist routes calls. It greets the caller, listens to what they say they need, and transfers them to the matching department, extension or number, where a person answers. You configure a welcome message, choose an AI voice, set timeout and retry behaviour, and choose which lines it answers. It does not hold a conversation, answer questions or take messages: those are the AI Agent and the Answer Agent."
           }
         },
         {
@@ -145,10 +137,10 @@
         },
         {
           "@type": "Question",
-          "name": "Is call recording and transcription legal in Australia?",
+          "name": "How does AI call transcription work?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Call recording laws vary by state in Australia. Generally, you must notify all parties that the call is being recorded. Click2Call allows you to play an automatic notification message at the start of each call to help with compliance. We strongly recommend seeking independent legal advice to ensure you meet all your obligations."
+            "text": "When a call is recorded, Click2Call's AI turns the recording into a searchable transcript, writes a short summary, tags the call with a category (such as Callback Request or Account Management), and scores the sentiment on a scale of 1 to 10. It starts after the call ends: on the free tier allow several hours, and AI Premium gives priority processing, usually within minutes, plus speaker identification. A call made while recording was off has nothing to analyse."
           }
         },
         {
@@ -157,6 +149,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "No. All AI voice tools are cloud-based software features built into the Click2Call portal. They work with your existing Cloud PBX service and require no additional phones, servers, or on-premise hardware."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is call recording and transcription legal in Australia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call recording laws vary by state in Australia. Generally, you must notify all parties that the call is being recorded. Click2Call allows you to play an automatic notification message at the start of each call to help with compliance. We strongly recommend seeking independent legal advice to ensure you meet all your obligations."
           }
         },
         {
@@ -172,7 +172,7 @@
           "name": "Can I search my call transcripts?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. All transcripts are fully searchable from the Click2Call portal. Search by keyword, date, user, or call category to find specific conversations without listening to recordings."
+            "text": "Yes. Under AI → Recordings you can search by phone number or by words said on the call, then play the recording and read its summary and transcript. AI Reports chart call categories, sentiment by user and call length."
           }
         },
         {
@@ -180,7 +180,7 @@
           "name": "What are Transcription Alerts?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Transcription Alerts send you an email when the AI detects something specific in a call — like a keyword being mentioned, a call scoring below a level you set, or a problem being flagged. You choose the rules and who gets notified."
+            "text": "AI Alerts read each recorded call's transcript and email you when something needs attention: words you choose, a promised call back, swearing, or a caller who sounds unhappy. You choose the triggers and who gets the email. An alert can only arrive once the transcript is done: within several hours on the free tier, usually within minutes on AI Premium."
           }
         },
         {
@@ -188,7 +188,7 @@
           "name": "How secure is my call data?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Click2Call's AI runs on Australian-hosted infrastructure. Your call recordings and transcripts are only accessible to authorised users in your account. We don't sell or share your call data with anyone."
+            "text": "Click2Call's own AI processes call audio in Australia, and your recordings and transcripts are stored on servers in Australia, accessible only to authorised users in your account. We don't sell or share your call data. If you connect a third-party AI agent to a number, calls sent to it are handled by that provider under its own terms and may be processed overseas; see section 5 of the privacy policy."
           }
         },
         {
@@ -245,7 +245,7 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "dateModified": "2026-11-20",
+  "dateModified": "2026-12-07",
   "@id": "https://www.click2call.com.au/ai-voice-tools",
   "name": "AI Voice Tools — Call Intelligence for Australian Businesses",
   "url": "https://www.click2call.com.au/ai-voice-tools",
@@ -467,7 +467,7 @@
             Australian-hosted · Built into your phone system
         </div>
 <h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl" id="speakable-headline">Know Exactly What Happened <br/>on Every Call</h1>
-<p class="mt-6 max-w-3xl mx-auto text-xl text-gray-300" id="speakable-summary">Stop re-listening to recordings. Click2Call automatically transcribes every call, writes you a plain-English summary, and shows you how the conversation went — all inside your portal. Free with every account.</p>
+<p class="mt-6 max-w-3xl mx-auto text-xl text-gray-300" id="speakable-summary">Stop re-listening to recordings. Click2Call automatically transcribes every recorded call, writes you a plain-English summary, and shows you how the conversation went — all inside your portal. Free with every account.</p>
 <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
 <a class="inline-flex items-center justify-center px-8 py-4 text-base font-bold rounded-xl text-white shadow-lg transition-all duration-150 hover:scale-105" href="https://portal.click2call.com.au/join/?src=ai-voice-tools-hero" rel="nofollow noopener noreferrer" style="background-color: #3B9C49;" target="_blank" onclick="gtag('event', 'begin_free_trial', {'event_category': 'CTA', 'event_label': 'Free Trial Signup - ai-voice-tools-hero'});">
           Start Free Trial
@@ -496,7 +496,8 @@
 <li><strong>Free on every account:</strong> Turn on call recording for a line and each recorded call comes with a written transcript, a 2-sentence summary, and a score showing how the conversation went.</li>
 <li><strong>Want more accuracy?</strong> Upgrade to <a class="text-[#3B9C49] hover:underline" href="/help/ai-settings-free-vs-premium">AI Premium</a> ($10 + GST per billing cycle) to get the most accurate transcription, see exactly who said what on each call, and transcribe your past recordings.</li>
 <li><strong>Sound professional instantly:</strong> Type your hold message or voicemail greeting, choose an AI voice to read it, and it's ready in seconds — no recording studio needed.</li>
-<li><strong>Never miss a call:</strong> The AI Receptionist answers your phone, listens to what the caller needs, and transfers them to the right person — even when you're busy or after hours.</li>
+<li><strong>How fast:</strong> on the free tier, allow several hours for each transcript and summary. AI Premium gives recorded calls priority processing, usually within minutes. Neither is a guarantee.</li>
+<li><strong>Three AI answering tools, three jobs:</strong> the AI Receptionist routes callers to the right person by what they say, the Answer Agent takes messages and books appointments, and the AI Agent holds a conversation and answers questions.</li>
 <li><strong>Nothing to install:</strong> It's all built into your existing Click2Call account. No new hardware, no IT setup, no extra cost.</li>
 </ul>
 </div>
@@ -510,10 +511,10 @@
 <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="text-lg max-w-prose mx-auto mb-20">
 <h2 class="text-3xl font-extrabold tracking-tight text-brand-charcoal sm:text-4xl">AI Call Transcription &amp; Sentiment Analysis</h2>
-<p class="mt-3 text-lg text-gray-600">Your calls, automatically recorded, transcribed, and sentiment-scored — included free with every Cloud PBX line.</p>
-<p class="mt-4 text-gray-500">Every time you finish a call, Click2Call's AI goes to work. It reads the recording, writes out everything that was said, and gives you a quick summary so you know exactly what happened — without having to listen back.</p>
+<p class="mt-3 text-lg text-gray-600">Turn on recording and your calls are transcribed and sentiment-scored automatically — included free with every Cloud PBX line.</p>
+<p class="mt-4 text-gray-500">When a recorded call ends, Click2Call's AI goes to work. It reads the recording, writes out everything that was said, and gives you a quick summary so you know what happened without having to listen back. On the free tier that takes several hours; with AI Premium it is usually within minutes. <a class="text-[#3B9C49] hover:underline" href="/help/ai-settings-free-vs-premium#free-vs-premium">Compare the two tiers</a>.</p>
 <p class="mt-4 text-gray-500">Each call gets a <strong>written transcript</strong> you can read and search, a <strong>mood score out of 10</strong> so you can see if the call went well, a <strong>topic tag</strong> like "Callback Request" or "Customer Complaint" added automatically, and a <strong>2-sentence summary</strong> so you can catch up in seconds instead of minutes.</p>
-<p class="mt-4 text-gray-500">There's more too. Set up an <a class="text-[#3B9C49] hover:underline" href="/ai-receptionist/"><strong>AI Receptionist</strong></a> to answer your phone and transfer callers automatically. Use <a class="text-[#3B9C49] hover:underline" href="/help/how-to-use-ai-speech"><strong>AI Speech</strong></a> to create hold messages and greetings by just typing what you want said. And set up <strong>call alerts</strong> so you get an email if a call goes badly or a specific word gets mentioned. All built into your <a class="text-[#3B9C49] hover:underline font-medium" href="/cloud-pbx/">Cloud PBX</a> — no separate signup, no extra cost.</p>
+<p class="mt-4 text-gray-500">There's more too. Set up the <a class="text-[#3B9C49] hover:underline" href="/ai-receptionist/"><strong>AI Receptionist</strong></a> to route callers to the right person by what they say, the <strong>Answer Agent</strong> to take messages and book appointments, or an <strong>AI Agent</strong> to answer callers' questions. Use <a class="text-[#3B9C49] hover:underline" href="/help/how-to-use-ai-speech"><strong>AI Speech</strong></a> to create hold messages and greetings by just typing what you want said. And set up <strong>call alerts</strong> so you get an email when a caller sounds unhappy or a word you chose is said. All built into your <a class="text-[#3B9C49] hover:underline font-medium" href="/cloud-pbx/">Cloud PBX</a> — no separate signup, no extra cost.</p>
 </div>
 </div>
 </section>
@@ -523,7 +524,7 @@
 <div class="mb-20">
 <div class="text-center mb-10">
 <h2 class="text-3xl font-extrabold text-brand-charcoal sm:text-4xl">See It In Action</h2>
-<p class="mt-4 text-lg text-gray-500 max-w-2xl mx-auto">This is a real call record from the Click2Call portal. Every inbound and outbound call is automatically analysed and presented like this.</p>
+<p class="mt-4 text-lg text-gray-500 max-w-2xl mx-auto">A call record in the Click2Call portal. Every recorded call, inbound or outbound, is analysed and presented like this once processing finishes. Speaker names need AI Premium.</p>
 </div>
 <div class="bg-white rounded-2xl shadow-lg border border-gray-200 overflow-hidden lg:grid lg:grid-cols-2 lg:gap-0">
 <!-- Left: annotated screenshot -->
@@ -538,7 +539,7 @@
 </div>
 <div>
 <p class="font-semibold text-brand-charcoal">AI-Generated Summary</p>
-<p class="text-sm text-gray-500 mt-0.5">After every call you get a short plain-English summary — read it in 10 seconds instead of listening to the whole thing.</p>
+<p class="text-sm text-gray-500 mt-0.5">Each recorded call gets a short plain-English summary — read it in seconds instead of listening to the whole thing.</p>
 </div>
 </div>
 <div class="flex items-start gap-4">
@@ -547,7 +548,7 @@
 </div>
 <div>
 <p class="font-semibold text-brand-charcoal">How Did the Call Go? (1–10)</p>
-<p class="text-sm text-gray-500 mt-0.5">The AI scores every call from 1 to 10 based on how it went. Low scores get your attention. High scores show what's working.</p>
+<p class="text-sm text-gray-500 mt-0.5">The AI scores each recorded call from 1 to 10 based on how it went. Low scores get your attention. High scores show what's working.</p>
 </div>
 </div>
 <div class="flex items-start gap-4">
@@ -556,7 +557,7 @@
 </div>
 <div>
 <p class="font-semibold text-brand-charcoal">Speaker Identification</p>
-<p class="text-sm text-gray-500 mt-0.5">See who said what, and which names or businesses came up during the conversation.</p>
+<p class="text-sm text-gray-500 mt-0.5">With AI Premium, see who said what. Names or businesses mentioned on the call are picked out too.</p>
 </div>
 </div>
 <div class="flex items-start gap-4">
@@ -637,13 +638,13 @@
 <div class="lg:grid lg:grid-cols-3 lg:gap-12">
 <div class="lg:col-span-2">
 <h2 class="text-3xl font-extrabold text-brand-charcoal sm:text-4xl">Answer Every Call, Even When You Can't</h2>
-<p class="mt-4 text-gray-500">The AI Receptionist picks up your phone, asks the caller what they need, and transfers them to the right person — automatically. It works 24/7, so customers always get answered even when you're busy, with a client, or after hours.</p>
-<p class="mt-4 text-gray-500">Setup takes about 10 minutes. Write a greeting, pick a voice, and describe your departments — like "Sales", "Support", or "Accounts". When someone calls and says what they need, the AI knows where to send them.</p>
+<p class="mt-4 text-gray-500">The AI Receptionist picks up your phone, asks the caller what they need, and transfers them to the right person — automatically. It routes; it does not answer questions or take messages. For those, the <a class="text-[#3B9C49] hover:underline" href="/help/how-to-set-up-answer-agent">Answer Agent</a> takes a message or books a time when nobody picks up, and the <a class="text-[#3B9C49] hover:underline" href="/help/how-to-set-up-ai-agents">AI Agent</a> holds a conversation and answers questions from a business profile you write.</p>
+<p class="mt-4 text-gray-500">Setup is done in the portal. Write a greeting, pick a voice, and describe your departments — like "Sales", "Support", or "Accounts". When someone calls and says what they need, the AI knows where to send them.</p>
 </div>
 <div class="mt-8 lg:mt-0 space-y-4">
 <div class="bg-gray-50 rounded-xl p-5 border border-gray-100">
 <p class="text-sm font-semibold text-brand-charcoal">Always On</p>
-<p class="text-sm text-gray-500 mt-1">Runs 24/7 by default. Set it to business hours only if you prefer.</p>
+<p class="text-sm text-gray-500 mt-1">Answers whenever calls reach it. Use business-hours rules in the call flow to send calls elsewhere at set times.</p>
 </div>
 <div class="bg-gray-50 rounded-xl p-5 border border-gray-100">
 <p class="text-sm font-semibold text-brand-charcoal">Your Choice of Voice</p>
@@ -681,7 +682,7 @@
 <svg class="w-5 h-5 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </div>
 <h3 class="text-xl font-bold text-brand-charcoal">Transcription Alerts</h3>
-<p class="mt-3 text-gray-500">Get an email alert the moment a call goes wrong. Set it up to notify you when a specific word or phrase is mentioned, when a call scores below a certain level, or when the AI detects a problem. You set the rules — the AI watches every call so you don't have to.</p>
+<p class="mt-3 text-gray-500">Get an email when a call needs attention: a word or phrase you chose is said, a call back is promised, there is swearing, or the caller sounds unhappy. You set the rules, and the AI reads every recorded call's transcript so you don't have to. Alerts arrive once the transcript is done: within several hours on the free tier, usually within minutes on AI Premium.</p>
 <p class="mt-3 text-gray-500">Great for trades businesses, real estate offices, and anyone who can't listen back to every call but still wants to know when something important happens.</p>
 </div>
 <!-- Email Delivery of Recordings and Transcripts -->
@@ -690,8 +691,8 @@
 <svg class="w-5 h-5 text-[#3850ED]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </div>
 <h3 class="text-xl font-bold text-brand-charcoal">Email Delivery of Recordings and Transcripts</h3>
-<p class="mt-3 text-gray-500">Every call recording and AI-generated transcript can be delivered straight to your email inbox the moment a call ends — no portal login required. You receive the audio file, the full text transcript, and the AI call summary in a single email, ready to forward to a colleague, attach to a support ticket, or paste into your CRM.</p>
-<p class="mt-3 text-gray-500">For businesses that use workflow automation tools such as Zapier, Make, or a custom CRM, Click2Call's webhook integration pushes the recording link, transcript text, and sentiment score to your system automatically. Your call data flows into your existing workflows without any manual steps — making it straightforward to log every conversation against a customer record, trigger follow-up tasks, or feed transcripts into an AI pipeline for further analysis.</p>
+<p class="mt-3 text-gray-500">Tick one box on a line and a copy of each call recording is emailed to you — no portal login required. The transcript and summary appear under AI &rarr; Recordings once processing finishes, searchable by number or by words said on the call. Answer Agent messages are emailed with their transcript and summary. <a class="text-[#3B9C49] hover:underline" href="/help/how-to-view-call-recordings">Recording and email settings</a>.</p>
+<p class="mt-3 text-gray-500">For businesses that use workflow automation tools such as Zapier, Make, or a custom CRM, Click2Call's AI Analysis webhook sends the summary and transcript to your system once processing finishes. Your call data flows into your existing workflows without any manual steps — making it straightforward to log every conversation against a customer record, trigger follow-up tasks, or feed transcripts into an AI pipeline for further analysis.</p>
 </div>
 </div>
 </div>
@@ -702,7 +703,7 @@
 <div class="mb-20">
 <div class="text-center mb-10">
 <h2 class="text-3xl font-extrabold text-brand-charcoal sm:text-4xl">Free vs Premium AI</h2>
-<p class="mt-4 text-lg text-gray-500 max-w-2xl mx-auto">The Free tier is built into your account from day one — no setup needed. Upgrade to Premium if you want the sharpest accuracy and the ability to go back through old recordings.</p>
+<p class="mt-4 text-lg text-gray-500 max-w-2xl mx-auto">The Free tier is built into your account from day one: allow several hours for each transcript. Upgrade to Premium for priority processing (usually within minutes, not guaranteed), the sharpest accuracy and the ability to go back through old recordings.</p>
 </div>
 <div class="bg-white rounded-2xl shadow-lg border border-gray-200 overflow-x-auto max-w-3xl mx-auto">
 <table class="w-full text-sm">
@@ -820,19 +821,19 @@
 </div>
 <div class="mt-12 grid gap-y-10 gap-x-6 sm:grid-cols-2 lg:grid-cols-3">
 <div class="text-center">
-<h3 class="text-5xl font-bold text-brand-green-dark">95%</h3>
-<p class="mt-2 text-lg font-medium text-brand-charcoal">Transcription Accuracy</p>
-<p class="mt-1 text-gray-500">Tuned for Australian accents — not just American English.</p>
+<h3 class="text-5xl font-bold text-brand-green-dark">Hours</h3>
+<p class="mt-2 text-lg font-medium text-brand-charcoal">Free tier</p>
+<p class="mt-1 text-gray-500">Allow several hours for each transcript, summary and sentiment score.</p>
 </div>
 <div class="text-center">
-<h3 class="text-5xl font-bold text-brand-green-dark">70%</h3>
-<p class="mt-2 text-lg font-medium text-brand-charcoal">Less Time on Call Reviews</p>
-<p class="mt-1 text-gray-500">Read a 2-sentence AI summary instead of listening to the full recording.</p>
+<h3 class="text-5xl font-bold text-brand-green-dark">Minutes</h3>
+<p class="mt-2 text-lg font-medium text-brand-charcoal">AI Premium</p>
+<p class="mt-1 text-gray-500">Priority processing, usually within minutes. Not a guarantee.</p>
 </div>
 <div class="text-center">
-<h3 class="text-5xl font-bold text-brand-green-dark">100%</h3>
-<p class="mt-2 text-lg font-medium text-brand-charcoal">Call Coverage</p>
-<p class="mt-1 text-gray-500">Every single call — not just the ones you remember to check.</p>
+<h3 class="text-5xl font-bold text-brand-green-dark">Recorded</h3>
+<p class="mt-2 text-lg font-medium text-brand-charcoal">Calls covered</p>
+<p class="mt-1 text-gray-500">Every call on a recorded line. A call made with recording off has nothing to analyse.</p>
 </div>
 </div>
 </div>
@@ -847,27 +848,27 @@
 
 <div>
 <h3 class="text-xl font-bold text-brand-charcoal">Automating inbound calls on a real Australian phone number</h3>
-<p class="mt-3 text-gray-600">Click2Call gives you a local Australian number (02, 03, 07, 08), a mobile number or a 1300/1800 number, and answers it with AI 24/7. The AI Receptionist greets callers in a natural voice, listens to what they actually say — &ldquo;I need to sort out my bill&rdquo; — and routes them to the right person or takes a message. It runs on a $10/month ex GST Business Number, and you configure it yourself in the portal in under an hour. No phone menu, no technician, no hardware.</p>
+<p class="mt-3 text-gray-600">Click2Call gives you a local Australian number (02, 03, 07, 08), a mobile number or a 1300/1800 number, and answers it with AI 24/7. The AI Receptionist greets callers in a natural voice, listens to what they actually say — &ldquo;I need to sort out my bill&rdquo; — and routes them to the right person. If nobody picks up, the Answer Agent takes a message instead. Both run on a $10/month ex GST Business Number, and you configure it yourself in the portal in under an hour. No phone menu, no technician, no hardware.</p>
 <p class="mt-3 text-gray-600">If you have already built an agent elsewhere, Click2Call has nine built-in connection profiles &mdash; OpenAI, ElevenLabs, xAI, Retell, Synthflow, Vapi, LiveKit, Twilio and Cloudonix: choose the platform as the connection type for your number, fill in the one field it needs, and your Australian number rings straight through to your agent. <a href="/help/how-to-connect-ai-voice-agent" class="text-brand-green-dark font-semibold hover:underline">Compare all nine &rarr;</a></p>
 </div>
 
 <div>
 <h3 class="text-xl font-bold text-brand-charcoal">Outbound calling with a local Australian caller ID</h3>
-<p class="mt-3 text-gray-600">Yes — outbound caller ID is set per extension in the portal, so calls display the local number you choose rather than an unknown or overseas one. That matters because Australian mobile users answer local numbers far more often than unrecognised ones. Every outbound call is recorded and transcribed on the same terms as inbound, so an AI agent making calls leaves the same searchable trail your team does.</p>
+<p class="mt-3 text-gray-600">Yes — outbound caller ID is set per extension in the portal, so calls display the local number you choose rather than an unknown or overseas one. That matters because Australian mobile users answer local numbers far more often than unrecognised ones. On a recorded line, outbound calls are recorded and transcribed on the same terms as inbound, so they leave the same searchable trail. Under the fair use policy in section 9 of the <a class="text-[#3B9C49] hover:underline" href="/terms/">terms</a>, telemarketing, call centre operations, automated dialling and bulk outbound calling are not covered by the included minutes and are charged at standard rates (10c a minute to landlines, 20c to mobiles, ex GST).</p>
 <p class="mt-3 text-gray-600">One caveat worth stating plainly: you may only present a number you actually control. Displaying a number you do not own is a breach of Australian telecommunications rules, and Click2Call will not configure it.</p>
 </div>
 
 <div>
-<h3 class="text-xl font-bold text-brand-charcoal">Real-time transcription, and function calling for bookings and payments</h3>
-<p class="mt-3 text-gray-600">Click2Call transcribes calls in real time and generates an AI summary and sentiment score for every one. Those are available in the portal and through the API, and an AI Analysis webhook fires when processing completes — so a booking system or CRM can act on the outcome of a call automatically.</p>
+<h3 class="text-xl font-bold text-brand-charcoal">Is transcription real-time? And function calling for bookings and payments</h3>
+<p class="mt-3 text-gray-600">Click2Call transcribes recorded calls after they end, and generates an AI summary and sentiment score for each one: within several hours on the free tier, usually within minutes on AI Premium. Live transcription during the call is not part of it. Results are in the portal, and an AI Analysis webhook fires when processing completes — so a booking system or CRM can act on the outcome of a call automatically.</p>
 <p class="mt-3 text-gray-600">Function calling during the conversation — taking a booking or a payment mid-call — belongs to the agent, not the phone network. Click2Call is the Australian number, the call routing and the recording underneath it; pair it with an OpenAI, ElevenLabs or other built-in agent (or your own, over generic SIP) when you need the AI to take actions while the caller is still on the line. <a class="text-brand-green-dark font-semibold hover:underline" href="/blog/ai-voice-agent-australian-phone-number">Which platforms need a webhook &rarr;</a></p>
-<p class="mt-3 text-gray-600">Many businesses need less than a custom agent. Take an accounting practice. The AI Receptionist puts existing clients through to their own account manager from the business name they give, a sales-calls department sends cold callers to voicemail, and new enquiries go to the Answer Agent, which takes their details or books a discovery call in its own calendar. After each call, the AI Analysis webhook can save the summary and transcript against the contact in a CRM such as HighLevel or HubSpot. All three AI tools are included at no extra cost.</p>
+<p class="mt-3 text-gray-600">Many businesses need less than a custom agent. Take an accounting practice. The AI Receptionist puts existing clients through to their own account manager from the business name they give, a sales-calls department sends cold callers to voicemail, and new enquiries go to the Answer Agent, which takes their details or books a discovery call in its own calendar. Once processing finishes, the AI Analysis webhook can save the summary and transcript against the contact in a CRM such as HighLevel or HubSpot. The AI Receptionist, Answer Agent and AI Agent are all included at no extra cost.</p>
 <p class="mt-3 text-gray-600">What isn&rsquo;t ready-made: there&rsquo;s no built-in integration with HighLevel, HubSpot, Salesforce or Pipedrive, and no direct Google Drive connection. Your CRM consultant or developer connects the webhooks, and looking up a contact or booking into the CRM&rsquo;s own calendar during a call is custom work on the CRM side. <a class="text-brand-green-dark font-semibold hover:underline" href="/help/webhooks-and-api-during-your-trial">How the webhooks work &rarr;</a></p>
 </div>
 
 <div>
 <h3 class="text-xl font-bold text-brand-charcoal">Where your call data is stored — and why there is no on-premises option</h3>
-<p class="mt-3 text-gray-600">Click2Call does not offer an on-premises deployment. Call recordings, transcripts, AI summaries and sentiment data are stored on servers in Australia, and are not sent offshore. The AI that transcribes your calls and writes the summaries runs in Australia as well. If you connect a third-party AI agent, such as ElevenLabs or Vapi, calls handed to that agent are processed by that provider under its own terms. For most Australian businesses with a data-residency requirement that is the actual obligation being met, and hosting it yourself is not necessary.</p>
+<p class="mt-3 text-gray-600">Click2Call does not offer an on-premises deployment. Call recordings, transcripts, AI summaries and sentiment data are stored on servers in Australia, and are not sent offshore. Click2Call's own AI, which transcribes your calls and writes the summaries, processes the audio in Australia as well. If you connect a third-party AI agent, such as ElevenLabs or Vapi, calls handed to that agent are processed by that provider under its own terms and may be processed overseas; see section 5 of the <a class="text-[#3B9C49] hover:underline" href="/privacy/">privacy policy</a>. For most Australian businesses with a data-residency requirement that is the actual obligation being met, and hosting it yourself is not necessary.</p>
 <p class="mt-3 text-gray-600">If your policy genuinely requires the phone system itself to stay on your own hardware, the honest answer is to keep your existing on-site PBX and buy <a class="text-brand-green-dark font-semibold hover:underline" href="/sip-trunks/">SIP trunks</a> from Click2Call for the carriage. You keep the PBX in your building; we provide the Australian numbers and the calls.</p>
 </div>
 
@@ -885,7 +886,7 @@
 <svg :class="{ 'rotate-180': open }" class="h-6 w-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </button>
 <div class="mt-2 text-gray-600" x-collapse="" x-show="open">
-<p>Click2Call offers a full suite of AI tools built into the portal: call transcription, AI-generated call summaries, sentiment analysis, profanity analysis, auto language translation, voicemail transcription, AI Speech (text-to-voice with multiple voice actors), AI Receptionist (automated call answering and routing), AI Agents, AI Chat, AI Voicemail, and Transcription Alerts. A Free tier is included with every Business Number, Business Line and Teams Line, and a Premium tier unlocks additional capabilities.</p>
+<p>Built into the portal: call transcription, AI call summaries, sentiment analysis, profanity detection, auto language translation, voicemail transcription, AI Alerts, Custom Queries, AI Reports, AI Speech (text to voice) and AI Voicemail greetings. Three answering tools each do a different job: the AI Receptionist routes callers by what they say, the Answer Agent takes messages and books appointments, and the AI Agent holds a conversation and answers questions. A Free tier is included with every Business Number, Business Line and Teams Line, and AI Premium adds speed, accuracy and more.</p>
 </div>
 </div>
 <div class="border-b border-gray-200 pb-4" x-data="{ open: false }">
@@ -894,7 +895,7 @@
 <svg :class="{ 'rotate-180': open }" class="h-6 w-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </button>
 <div class="mt-2 text-gray-600" x-collapse="" x-show="open">
-<p>The Free tier includes call transcriptions, sentiment analysis, transcription summaries, profanity analysis, auto language translation, and voicemail transcriptions — all at no extra cost. The Premium tier adds speaker diarisation (identifying individual speakers by name), the most accurate transcription model, priority processing, and the ability to transcribe historical recordings retroactively.</p>
+<p>The Free tier includes call transcriptions, sentiment analysis, transcription summaries, profanity analysis, auto language translation, and voicemail transcriptions — all at no extra cost, with results within several hours. The Premium tier ($10 + GST per billing cycle) adds speaker diarisation (splitting the transcript by who said what), the most accurate transcription model, priority processing (usually within minutes, not guaranteed), and transcription of recordings from the past 12 months.</p>
 </div>
 </div>
 <div class="border-b border-gray-200 pb-4" x-data="{ open: false }">
@@ -903,7 +904,7 @@
 <svg :class="{ 'rotate-180': open }" class="h-6 w-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </button>
 <div class="mt-2 text-gray-600" x-collapse="" x-show="open">
-<p>The AI Receptionist handles incoming calls by greeting the caller, understanding their request using voice recognition, and routing them to the appropriate department or extension. You configure a welcome message, choose an AI voice actor, set timeout and retry behaviour, and define which lines connect directly to the receptionist. It operates at all times and requires no human involvement.</p>
+<p>The AI Receptionist routes calls. It greets the caller, listens to what they say they need, and transfers them to the matching department, extension or number, where a person answers. You configure a welcome message, choose an AI voice, set timeout and retry behaviour, and choose which lines it answers. It does not hold a conversation, answer questions or take messages: those are the AI Agent and the Answer Agent.</p>
 </div>
 </div>
 <div class="border-b border-gray-200 pb-4" x-data="{ open: false }">
@@ -921,7 +922,7 @@
 <svg :class="{ 'rotate-180': open }" class="h-6 w-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </button>
 <div class="mt-2 text-gray-600" x-collapse="" x-show="open">
-<p>When a call is recorded, the audio is automatically processed by Click2Call's AI engine. It converts speech to text, identifies speakers, applies punctuation, and generates a searchable transcript. The system also produces an AI summary, tags the call with a category (such as Callback Request or Account Management), and scores the sentiment on a scale of 1 to 10. All of this happens automatically after the call ends.</p>
+<p>When a call is recorded, Click2Call's AI turns the recording into a searchable transcript, writes a short summary, tags the call with a category (such as Callback Request or Account Management), and scores the sentiment on a scale of 1 to 10. It starts after the call ends: on the free tier allow several hours, and AI Premium gives priority processing, usually within minutes, plus speaker identification. A call made while recording was off has nothing to analyse.</p>
 </div>
 </div>
 <div class="border-b border-gray-200 pb-4" x-data="{ open: false }">
@@ -957,7 +958,7 @@
 <svg :class="{ 'rotate-180': open }" class="h-6 w-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </button>
 <div class="mt-2 text-gray-600" x-collapse="" x-show="open">
-<p>Yes. All transcripts are fully searchable from the Click2Call portal. Search by keyword, date, user, or call category to find specific conversations without listening to recordings.</p>
+<p>Yes. Under AI → Recordings you can search by phone number or by words said on the call, then play the recording and read its summary and transcript. AI Reports chart call categories, sentiment by user and call length.</p>
 </div>
 </div>
 <div class="border-b border-gray-200 pb-4" x-data="{ open: false }">
@@ -966,7 +967,7 @@
 <svg :class="{ 'rotate-180': open }" class="h-6 w-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </button>
 <div class="mt-2 text-gray-600" x-collapse="" x-show="open">
-<p>Transcription Alerts send you an email when the AI detects something specific in a call — like a keyword being mentioned, a call scoring below a level you set, or a problem being flagged. You choose the rules and who gets notified.</p>
+<p>AI Alerts read each recorded call's transcript and email you when something needs attention: words you choose, a promised call back, swearing, or a caller who sounds unhappy. You choose the triggers and who gets the email. An alert can only arrive once the transcript is done: within several hours on the free tier, usually within minutes on AI Premium.</p>
 </div>
 </div>
 <div class="border-b border-gray-200 pb-4" x-data="{ open: false }">
@@ -975,7 +976,7 @@
 <svg :class="{ 'rotate-180': open }" class="h-6 w-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </button>
 <div class="mt-2 text-gray-600" x-collapse="" x-show="open">
-<p>Click2Call's AI runs on Australian-hosted infrastructure. Your call recordings and transcripts are only accessible to authorised users in your account. We don't sell or share your call data with anyone.</p>
+<p>Click2Call's own AI processes call audio in Australia, and your recordings and transcripts are stored on servers in Australia, accessible only to authorised users in your account. We don't sell or share your call data. If you connect a third-party AI agent to a number, calls sent to it are handled by that provider under its own terms and may be processed overseas; see section 5 of the <a class="text-[#3B9C49] font-semibold hover:underline" href="/privacy/">privacy policy</a>.</p>
 </div>
 </div>
 <div class="border-b border-gray-200 pb-4" x-data="{ open: false }">
@@ -1000,7 +1001,7 @@
 <h2 class="text-3xl font-extrabold text-white sm:text-4xl">
 <span class="block">Try It Free — No Credit Card Needed</span>
 </h2>
-<p class="mt-4 text-lg leading-6 text-gray-300">Sign up, make a call, and see your first transcript and summary appear in your portal. Takes about 5 minutes to get started.</p>
+<p class="mt-4 text-lg leading-6 text-gray-300">Sign up, turn on recording, make a call, and your first transcript and summary appear in your portal once processing finishes: within several hours on the free tier.</p>
 <a class="mt-8 bg-white border border-transparent rounded-md shadow px-5 py-3 inline-flex items-center text-base font-medium text-brand-green-dark hover:bg-gray-50" href="https://portal.click2call.com.au/join/?src=ai-voice-tools-final-cta" rel="nofollow noopener noreferrer" target="_blank" onclick="gtag('event', 'begin_free_trial', {'event_category': 'CTA', 'event_label': 'Free Trial Signup - ai-voice-tools-final-cta'});">Start Free Trial</a>
 </div>
 </div>
