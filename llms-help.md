@@ -1157,23 +1157,23 @@ Your new Sydney number **02 7238 0358** is now active. Next steps you might want
 
 Source: https://www.click2call.com.au/help/how-to-port-number
 
-Number porting allows you to transfer your existing phone number — including [local geographic numbers](https://www.click2call.com.au/business-phone-numbers/#local) and Australian mobile numbers — from your current provider to Click2Call. Your number stays the same; only the carrier changes.
+These are the steps inside the Click2Call portal for moving your existing number, whether a [local number](https://www.click2call.com.au/business-phone-numbers/#local), an 04 mobile, or a 1300 or 1800 number, from your current provider. Your number stays the same; only the carrier changes. Still deciding? The [number porting guide](https://www.click2call.com.au/number-porting/) covers costs and timings by number type, eligibility and what happens at cutover.
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
-### Porting Your Number, Step by Step
+### Lodging a Port in the Portal
 
-**Important Information Before You Start:**
+**Have these ready before you start:**
 
-- **Cost:** Porting any number — landline, mobile, [1300 or 1800](https://www.click2call.com.au/1300-numbers/) — costs a flat $100 including GST per number, charged once the port completes. Your old provider may separately charge contract-exit fees, so check your agreement with them.
+- **A recent bill** from your current provider that shows every number you're moving. Our team asks for a copy after you submit; the carrier needs it as proof the number is yours.
 
-- **Mobile number porting:** Click2Call can port most Australian mobile numbers. Eligibility depends on your current carrier — contact us to confirm before submitting a request.
+- **The account details exactly as the bill shows them:** the carrier's account number, the account-holder name and the service address (step 2 below).
 
-- **Timeframe:** Local and mobile numbers typically take 5–10 business days. 1300 and 1800 numbers can take up to 30 days. It can vary depending on your current provider.
+- **Enough credit for the fee:** $100 including GST per number, any type, taken from your balance when the port completes. See [costs and timings by number type](https://www.click2call.com.au/number-porting/#costs).
 
-- **Don't cancel first:** Keep your old service running until we confirm the port is complete. Cancelling before then can permanently lose the number.
+- **A mobile number?** Eligibility depends on your current carrier, so ask support to confirm before you submit.
 
-- **Required Document:** You MUST supply a copy of your most recent phone bill for the number you wish to port. This is a legal requirement to prove ownership.
+- **Your old service still running.** Don't cancel it until we confirm the port is complete. Cancelling first can permanently lose the number.
 
 1
 
@@ -1203,7 +1203,7 @@ Three details need the most care. The account number is the most common reason a
 
 At the bottom of the form, enter the phone number(s) you wish to port. You can add multiple numbers one by one, enter a list of numbers, or upload a CSV file for bulk porting. Once you have added your numbers, click **Continue** to submit the request. Our team will then contact you to obtain a copy of your phone bill. The bill must show the number being moved. If it doesn't, the carrier can refuse the request.
 
-Numbers that belong together, such as a block of numbers on one account, can go on one request so they move as a group. If you are moving 100 or more numbers, contact us before you lodge: bulk pricing applies and the order is worth planning.
+Numbers that belong together, such as a block of numbers on one account, can go on one request so they move as a group. If you are moving 100 or more numbers, email support before you lodge: the order is worth planning.
 
 **What happens after you submit?**
 
@@ -1213,25 +1213,19 @@ Numbers that belong together, such as a block of numbers on one account, can go 
 
 - Your number keeps ringing on your old service for the whole porting window. Nothing changes for your callers until cutover.
 
+- If the carrier rejects the request, we email you. Reply with the corrected details or a bill that shows the number, and the port can go back in.
+
+- Once the number has arrived, ring it from a mobile to check it reaches your call flow, then cancel the old service. You can then remove the temporary number.
+
 ### Build Your System on a Temporary Number First
 
 The smoothest ports follow the same order. Sign up, [add a temporary Click2Call number](https://www.click2call.com.au/help/how-to-add-phone-number), and set up everything against it: your [call flow or IVR menu](https://www.click2call.com.au/help/how-to-set-up-call-flow), ring groups, users, voicemail, business hours and AI receptionist. Ring the temporary number from your mobile and check each path works, including after hours.
 
 Only lodge the port once the flow behaves the way you want. Because the number is pre-provisioned on your account before cutover, you can point it at the same call flow in advance. On completion day calls start arriving on a system that is already tested. You can then remove the temporary number.
 
-### What Slows a Port Down
+### If Your Port Is Rejected
 
-When the paperwork is right, the losing carrier usually approves a local number within about a week, and you then choose the day it switches over. When a port drags, it is almost always one of these:
-
-- **The account number doesn't match.** This is the most common rejection. Get the carrier account number, not a reseller's.
-
-- **The bill doesn't show the number.** The invoice is the proof the number is yours, so it must list the number being moved.
-
-- **It's a 1300 or 1800 number.** Rejections on these can take weeks to come back, which is why we allow up to 30 days.
-
-- **Nobody replies.** A rejected port waits until corrected details arrive. Reply to our emails promptly and it usually goes through soon after.
-
-Your current provider can't refuse a valid request because they'd rather keep the account. Number portability is regulated in Australia, so every carrier must release the number when the details match.
+A rejected port waits until the corrected details arrive, so reply to our email promptly. Most rejections come down to the account number (use the carrier's, not a reseller's), a trading name in place of the registered name, or a bill that doesn't show the number. The [number porting guide](https://www.click2call.com.au/number-porting/#what-slows-a-port) lists what slows a port down, from the ports we've handled.
 
 ### Porting a Mobile Number
 
@@ -1247,7 +1241,7 @@ The [electrician example setup](https://www.click2call.com.au/case-studies/tradi
 
 ### What It Costs After the Port
 
-The $100 including GST port fee is one-off. After that, a ported number runs on its own plan like any other number: $10 + GST a month as a Business Number, or $25 + GST a month as a Business Line with 300 outbound minutes. For example, a three-person office keeping its existing number pays $85 a month ($75 for three Business Lines plus $10 for the ported number), plus the $100 port fee once. See [plans, numbers and channels](https://www.click2call.com.au/help/plans-numbers-and-channels) for how numbers and lines fit together, or the [number porting overview](https://www.click2call.com.au/number-porting/) for timeframes by number type.
+The $100 including GST port fee is one-off. After that, a ported number runs on its own plan like any other number: $10 + GST a month as a Business Number, or $25 + GST a month as a Business Line with 300 outbound minutes. For example, a three-person office keeping its existing number pays $85 a month ($75 for three Business Lines plus $10 for the ported number), plus the $100 port fee once. See [plans, numbers and channels](https://www.click2call.com.au/help/plans-numbers-and-channels) for how numbers and lines fit together, or the [number porting guide](https://www.click2call.com.au/number-porting/#costs) for costs and timings by number type.
 
 # Extensions & Users
 
