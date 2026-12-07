@@ -1,7 +1,7 @@
 # robots.txt for click2call.com.au
 # Click2Call - Australian Cloud PBX and AI Voice Provider
 # Trading as Bcom Services Pty Ltd (ABN: 92 636 893 108)
-# Last updated: 2026-10-08
+# Last updated: 2026-12-08
 
 # ── Content Signals ────────────────────────────────────────────
 # Expresses how this content may be used, per the Content Signals
@@ -19,11 +19,11 @@ Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /admin/
 Disallow: /private/
-Disallow: /assets/css/
-Disallow: /assets/js/
 Disallow: /blog/article-template.html
 Disallow: /case-studies/template.html
 Disallow: /email-signature-support.html
+# CSS and JS are deliberately NOT disallowed: search engines need them to
+# render the pages.
 # NOTE: /help/primary-knowledge-base and /knowledge/** were internal files
 # served publicly in error. They are no longer deployed and now return 404.
 # Deliberately NOT Disallowed here: a robots block on an already-indexed URL
@@ -130,9 +130,11 @@ Disallow: /
 
 # ── Sitemap & LLM Context ───────────────────────────────────────────
 Sitemap: https://www.click2call.com.au/sitemap.xml
+# LLM context files. "LLMs:" is not a robots.txt directive, so these are
+# listed as comments for people and AI crawlers that read this file:
 # LLM-readable site summary (llms.txt standard)
-LLMs: https://www.click2call.com.au/llms.txt
+#   https://www.click2call.com.au/llms.txt
 # Full text of every help guide in one file
-LLMs-Full: https://www.click2call.com.au/llms-help.md
+#   https://www.click2call.com.au/llms-help.md
 # Developer API machine-readable context for AI systems
-LLMs-Context: https://www.click2call.com.au/api/context/
+#   https://www.click2call.com.au/api/context/
