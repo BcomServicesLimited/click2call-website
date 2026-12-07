@@ -328,55 +328,33 @@
 @font-face{font-family:"Schibsted Fallback";src:local("Arial Bold"),local("Arial-BoldMT"),local("Arial");font-weight:700 800;size-adjust:101.1%;ascent-override:96.5%;descent-override:25.5%;line-gap-override:0%}
 .hv2{--paper:#F5F1E8;--rule:#DAD3C4;--display:"Schibsted Grotesk","Schibsted Fallback",Arial,sans-serif;--ink-btn:#22221F}
 /* Hero: headline, line, two buttons, fine print and one example number. Nothing else. Paper ground, square corners, green on the main button only. */
-.hv2 .hero{background:var(--paper);padding-block:64px 72px;overflow:visible}
-.hv2 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:64px;align-items:center}
-.hv2 .hero h1{font-family:var(--display);font-weight:800;font-size:clamp(2rem,3.5vw,3.125rem);line-height:1.06;letter-spacing:-.022em;color:var(--ink-btn);margin:0;text-wrap:balance}
-.hv2 .hero .summary{margin-top:22px;font-size:1.12rem;line-height:1.6;color:#3A3A36;max-width:36em}
+.hv2 .hero{background:var(--paper);padding-block:56px 64px;overflow:visible}
+/* Sketch A: the example number is the picture. One column, left-aligned, nothing on the right. */
+.hv2 .hero .wrap{display:block}
+.hv2 .hero .hero-copy{max-width:1100px}
+.hv2 .hero .bignum{margin:0;font-family:var(--display);font-weight:700;font-size:clamp(4rem,11vw,9.375rem);line-height:.95;letter-spacing:-.03em;color:var(--ink-btn);white-space:nowrap;font-variant-numeric:tabular-nums}
+.hv2 .hero .bignum-cap{margin:14px 0 0;font-size:.95rem;line-height:1.5;color:#6B6A63}
+.hv2 .hero h1{margin:40px 0 0;font-family:var(--display);font-weight:700;font-size:clamp(1.5rem,2.6vw,2.125rem);line-height:1.18;letter-spacing:-.015em;color:var(--ink-btn);max-width:30em;text-wrap:balance}
+.hv2 .hero .summary{margin-top:14px;font-size:1.1rem;line-height:1.6;color:#3A3A36;max-width:40em}
 .hv2 .hero .summary a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-.hv2 .hero .ctas{margin-top:30px;gap:12px}
+.hv2 .hero .ctas{margin-top:26px;gap:12px}
 .hv2 .hero .btn{border-radius:5px;padding:14px 22px;font-size:1rem;box-shadow:none}
 .hv2 .hero .btn-primary{background:#3D9745;color:#fff}
 .hv2 .hero .btn-primary:hover{background:#2F7C37}
 .hv2 .hero .btn-ghost{background:transparent;color:var(--ink-btn);border:1.5px solid var(--ink-btn)}
 .hv2 .hero .btn-ghost:hover{background:var(--ink-btn);color:#fff}
 .hv2 .hero .fine{margin-top:12px;font-size:.8rem;color:#6B6A63}
-.hv2 .hero .num{margin:0;border-top:1.5px solid var(--ink-btn);border-bottom:1px solid var(--rule);padding:22px 0 20px}
-.hv2 .hero .num .digits{display:block;margin-top:0;font-family:var(--display);font-weight:700;font-size:clamp(2.3rem,4.3vw,3.9rem);line-height:1;letter-spacing:-.02em;color:var(--ink-btn);white-space:nowrap;font-variant-numeric:tabular-nums}
-.hv2 .hero .num figcaption{margin-top:14px;font-size:.98rem;line-height:1.5;color:#3A3A36}
 @media (max-width:860px){
   .hv2 .hero{padding-block:28px 40px}
-  .hv2 .hero .wrap{grid-template-columns:1fr;gap:36px}
-  .hv2 .hero h1{font-size:clamp(1.8rem,7.6vw,2.3rem);line-height:1.06}
-  .hv2 .hero .summary{margin-top:14px;font-size:1rem;line-height:1.55}
+  .hv2 .hero .bignum{font-size:min(4.5rem,calc((100vw - 40px) / 7.3))}
+  .hv2 .hero .bignum-cap{margin-top:10px;font-size:.88rem}
+  .hv2 .hero h1{margin-top:24px;font-size:1.5rem;line-height:1.2}
+  .hv2 .hero .summary{margin-top:12px;font-size:1rem;line-height:1.55}
   .hv2 .hero .ctas{margin-top:20px;flex-wrap:nowrap}
   .hv2 .hero .ctas>div{flex:1 1 0}
   .hv2 .hero .ctas .btn{width:100%;padding:13px 10px}
-  .hv2 .hero .num .digits{font-size:clamp(2.2rem,11vw,3rem)}
 }
-/* $10 / $25 split, straight under the hero: two ruled columns, no photos */
-.hv2 .split-sec{padding-block:72px 64px;background:#fff}
-.hv2 .split-sec h2{font-family:var(--display);font-weight:800;font-size:clamp(1.5rem,2.4vw,2rem);letter-spacing:-.02em;margin:0 0 28px}
-.hv2 .split{display:grid;grid-template-columns:1fr 1fr;border-top:1.5px solid var(--ink-btn)}
-.hv2 .split>article{padding:28px 40px 8px 0;display:flex;flex-direction:column;gap:10px}
-.hv2 .split>article+article{padding:28px 0 8px 40px;border-left:1px solid var(--rule)}
-.hv2 .split .duo-price{font-family:var(--display);font-weight:800;font-size:clamp(2.4rem,4vw,3.2rem);line-height:1;letter-spacing:-.02em;color:var(--ink-btn);margin:0}
-.hv2 .split .duo-price small{font-family:inherit;font-size:.42em;font-weight:700;letter-spacing:0;margin-left:4px;color:#6B6A63}
-.hv2 .split h3{font-size:1.2rem;font-weight:700;margin:6px 0 0;color:var(--ink-btn)}
-.hv2 .split .what{font-size:1.02rem;color:#3A3A36;margin:0}
-.hv2 .split ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:8px;font-size:.93rem;line-height:1.5;color:#4A4A45}
-.hv2 .split ul li{padding-left:16px;position:relative}
-.hv2 .split ul li::before{content:"";position:absolute;left:0;top:.68em;width:7px;height:1.5px;background:var(--ink-btn)}
-.hv2 .split ul a{color:inherit;text-decoration:underline;text-underline-offset:3px}
-.hv2 .split .btn{margin-top:14px;align-self:flex-start;border-radius:5px;padding:12px 20px;font-size:.95rem;background:transparent;color:var(--ink-btn);border:1.5px solid var(--ink-btn);box-shadow:none}
-.hv2 .split .btn:hover{background:var(--ink-btn);color:#fff}
-.hv2 .split-fine{margin-top:28px;padding-top:16px;border-top:1px solid var(--rule);font-size:.85rem;line-height:1.6;color:#6B6A63;max-width:62em}
-.hv2 .split-fine a,.hv2 .split-fine .link{color:#3A3A36;font-weight:600;text-decoration:underline;text-underline-offset:2px}
-@media (max-width:860px){
-  .hv2 .split-sec{padding-block:48px 40px}
-  .hv2 .split{grid-template-columns:1fr}
-  .hv2 .split>article,.hv2 .split>article+article{padding:24px 0 20px;border-left:0}
-  .hv2 .split>article+article{border-top:1px solid var(--rule)}
-}
+.hv2 .path p a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .hv2 .choose-note{max-width:760px;margin:24px auto 0;text-align:center;color:var(--ink-2);font-size:.98rem;line-height:1.6}
 .hv2 .shot figcaption b{color:var(--ink-2)}
 .hv2 .widget-note{margin-top:28px;font-size:.95rem;line-height:1.6;color:var(--ink-2);max-width:720px}
@@ -494,46 +472,40 @@
 <main id="content" class="hv2">
 <section class="hero" aria-labelledby="speakable-headline"><div class="wrap">
     <div class="hero-copy">
+      <div class="bignum" role="group" aria-label="Example business number">(07) 5550 1234</div>
+      <p class="bignum-cap">Your business number. Rings your mobile, desk phone and app. (Example number: keep yours or pick a new&nbsp;one.)</p>
       <h1 id="speakable-headline">Australian business phone numbers and a phone system that work as hard as you&nbsp;do.</h1>
       <p class="summary" id="speakable-summary">Calls reach your mobile, your desk or the right person on your team, and AI answers when no one can. $10 a month for a number, or $25 a line for the full <a href="/cloud-pbx/">phone system</a>.</p>
       <div class="ctas" id="hero-ctas"><div><a class="btn btn-primary" href="https://portal.click2call.com.au/join/?src=home-hero" rel="nofollow noopener noreferrer" target="_blank" onclick="gtag('event', 'begin_free_trial', {'event_category': 'CTA', 'event_label': 'Free Trial Signup - home-hero'});">Start free trial</a></div><div><a class="btn btn-ghost" href="/pricing/" onclick="gtag('event', 'view_pricing_click', {'event_category': 'CTA', 'event_label': 'See Pricing'});">See pricing</a></div></div>
       <p class="fine">7 days free, no card needed. Prices ex GST.</p>
     </div>
-    <figure class="num" aria-label="Example business number">
-      <span class="digits">(07) 5550 1234</span>
-      <figcaption>Example number. Keep yours or pick a new&nbsp;one.</figcaption>
-    </figure>
   </div></section>
-<section class="split-sec" aria-labelledby="paths-h"><div class="wrap">
-  <h2 id="paths-h">Two ways to start</h2>
-  <div class="split">
-    <article>
-      <p class="duo-price">$10<small>/month</small></p>
-      <h3>Business number</h3>
-      <p class="what">Rings the mobile you already have.</p>
-      <ul>
-        <li>A <a href="/business-phone-numbers/#local" onclick="gtag('event', 'number_type_click', {'event_category': 'CTA', 'event_label': 'local'});">Local</a>, <a href="/business-phone-numbers/#mobile" onclick="gtag('event', 'number_type_click', {'event_category': 'CTA', 'event_label': 'mobile'});">04 mobile</a>, <a href="/business-phone-numbers/#1300" onclick="gtag('event', 'number_type_click', {'event_category': 'CTA', 'event_label': '1300'});">1300</a> or <a href="/business-phone-numbers/#1800" onclick="gtag('event', 'number_type_click', {'event_category': 'CTA', 'event_label': '1800'});">1800</a> number</li>
-        <li>Calls out from a local or 04 number: 10c a minute to landlines, 20c to mobiles</li>
-        <li>Answer on your mobile, the app or a laptop; voicemail is emailed to you</li>
-        <li>Set it up yourself in under an hour</li>
-      </ul>
-      <a class="btn" href="https://portal.click2call.com.au/join/?src=home-solo-card" rel="nofollow noopener noreferrer" target="_blank" onclick="gtag('event', 'begin_free_trial', {'event_category': 'CTA', 'event_label': 'Free Trial Signup - home-solo-card'});">Start free trial</a>
+<section class="sec" aria-labelledby="paths-h"><div class="wrap">
+  <div class="head"><h2 id="paths-h">$10 Business Number, or $25 Business Phone System?</h2><p class="lead">A $10 Business Number takes your calls, and on a local or 04 number you pay as you call out. A $25 Business Line includes 300 minutes of calls out. 1300 and 1800 numbers receive calls only. Pick the one that fits; you can add the other any time. Prices ex GST.</p></div>
+  <div class="paths">
+    <article class="path">
+      <img src="/assets/images/home/plumber-hero-720.webp" width="720" height="480" loading="lazy" alt="A plumber standing beside his work van, smiling as he takes a call on his mobile">
+      <div class="path-body">
+        <span class="eyebrow">Just a number</span>
+        <h3>Business Number, $10 a month</h3>
+        <p>A <a href="/business-phone-numbers/#local" onclick="gtag('event', 'number_type_click', {'event_category': 'CTA', 'event_label': 'local'});">local</a>, <a href="/business-phone-numbers/#mobile" onclick="gtag('event', 'number_type_click', {'event_category': 'CTA', 'event_label': 'mobile'});">04 mobile</a>, <a href="/business-phone-numbers/#1300" onclick="gtag('event', 'number_type_click', {'event_category': 'CTA', 'event_label': '1300'});">1300</a> or <a href="/business-phone-numbers/#1800" onclick="gtag('event', 'number_type_click', {'event_category': 'CTA', 'event_label': '1800'});">1800</a> number that rings the mobile you already have. Keep work and personal calls apart, and answer on your mobile, the app or a laptop. Self-serve setup in under an hour, no technician needed.</p>
+        <ul class="checks"><li class="check">$10 a month. Calls out from a local or 04 number: 10c a minute to landlines, 20c to mobiles (ex GST). 1300 and 1800 numbers receive calls only</li><li class="check">Voicemail is emailed to you</li><li class="check">Works on your existing mobile or laptop</li><li class="check">7-day free trial — no credit card required</li></ul>
+        <a class="btn btn-primary" href="https://portal.click2call.com.au/join/?src=home-solo-card" rel="nofollow noopener noreferrer" target="_blank" onclick="gtag('event', 'begin_free_trial', {'event_category': 'CTA', 'event_label': 'Free Trial Signup - home-solo-card'});">Start Free Trial</a>
+      </div>
     </article>
-    <article>
-      <p class="duo-price">$25<small>a line/month</small></p>
-      <h3>Business phone system</h3>
-      <p class="what">Desk phones, apps, routing, AI receptionist.</p>
-      <ul>
-        <li>A Business Line for each person, with 300 minutes of calls out</li>
-        <li>Desk phones, the app and Web Phone, or a Teams Line inside Microsoft Teams</li>
-        <li>Call menus, ring groups and queues, with a live dashboard</li>
-        <li>AI receptionist and Answer Agent included</li>
-        <li>Done-for-you set-up if you want it: a one-off $300, any team size</li>
-      </ul>
-      <a class="btn" href="/pricing/#calculator" onclick="gtag('event', 'team_quote_click', {'event_category': 'CTA', 'event_label': 'Team Quote'});">Build a team quote</a>
+    <article class="path team">
+      <img src="/assets/images/home/medical-story-720.webp" width="720" height="405" loading="lazy" alt="A busy clinic front desk with a receptionist helping a patient">
+      <div class="path-body">
+        <span class="eyebrow">A phone system for your team</span>
+        <h3>Business Phone System, $25 a line a month</h3>
+        <p>A Business Line for each person to make and receive calls, with 300 minutes on every line. On Microsoft Teams? A Teams Line is the same line inside Teams. Replace your old PABX or move from your current provider; your numbers keep working while they move.</p>
+        <ul class="checks"><li class="check">AI receptionist and Answer Agent included</li><li class="check">Call recording, transcripts and summaries, stored in Australia</li><li class="check">Call queues and a live dashboard, no extra licence</li><li class="check">Web Phone and apps, no contract</li><li class="check">Done-for-you set-up: a one-off $300 ex GST, any team size</li></ul>
+        <a class="btn btn-ghost" href="/pricing/#calculator" onclick="gtag('event', 'team_quote_click', {'event_category': 'CTA', 'event_label': 'Team Quote'});">Build a Team Quote</a>
+      </div>
     </article>
   </div>
-  <p class="split-fine">Prices ex GST. 1300 and 1800 numbers receive calls only, and incoming calls to them are 20c a minute. To call out, add a local number or a Business Line to the same account and show that number as your caller ID. <a href="/1300-numbers/">1300 and 1800 costs</a>. Already a customer? <a class="link" href="https://portal.click2call.com.au/login.php" rel="noopener noreferrer" target="_blank" onclick="gtag('event', 'portal_login', {'event_category': 'CTA', 'event_label': 'Portal Login'});">Login to your portal →</a></p>
+  <p class="choose-note"><b>Choosing a 1300 or 1800 number?</b> It receives calls only, and incoming calls to it are 20c a minute ex GST. To call out, add a local number or a Business Line to the same account and show that number as your caller ID. <a class="link" href="/1300-numbers/">1300 and 1800 costs</a></p>
+  <p class="already">Already a customer? <a class="link" href="https://portal.click2call.com.au/login.php" rel="noopener noreferrer" target="_blank" onclick="gtag('event', 'portal_login', {'event_category': 'CTA', 'event_label': 'Portal Login'});">Login to your portal →</a></p>
 </div></section>
 <section class="kt kt-cards" aria-labelledby="kt-h"><div class="wrap kt-grid">
   <h2 id="kt-h">Key Takeaways</h2>
