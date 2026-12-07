@@ -138,6 +138,12 @@
 /help/two-factor-login.html  /help/how-to-add-portal-logins  301
 /help/how-to-add-channels.html  /help/plans-numbers-and-channels  301
 
+# --- Old third-party app guides (Click2Call app and Web Phone replace them, Dec 2026) ---
+/help/how-to-set-up-linphone  /help/which-phones-can-i-use  301
+/help/how-to-set-up-linphone.html  /help/which-phones-can-i-use  301
+/help/secure-voip-windows-tips  /help/web-phone  301
+/help/secure-voip-windows-tips.html  /help/web-phone  301
+
 # --- Old AI Agents page (removed earlier in 2026) ---
 /ai-agents  /ai-receptionist/  301
 /ai-agents/  /ai-receptionist/  301

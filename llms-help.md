@@ -456,7 +456,7 @@ Source: https://www.click2call.com.au/help/understanding-your-free-trial
 
 Everything you need to know about your 7-day free trial, the $11 + GST account credit, and what happens when the trial ends.
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
 Quick Summary
 
@@ -488,7 +488,7 @@ To get the most out of your trial, we recommend following these steps:
 
 - **Add a number:** Go to Account → Numbers and add a local number.
 
-- **Set up a device:** On a Windows PC or Mac, open the [Web Phone](https://www.click2call.com.au/help/web-phone) in your browser and sign in with your number and password from Line Manager; there is nothing to download. On a mobile, install the Basic Edition app, or register a SIP desk phone.
+- **Set up a device:** On a Windows PC or Mac, open the [Web Phone](https://www.click2call.com.au/help/web-phone) in your browser and sign in with your number and password from Line Manager; there is nothing to download. On a mobile, install the [Click2Call app](https://www.click2call.com.au/help/how-to-set-up-softphone), or register a SIP desk phone.
 
 - **Test inbound calls:** Call your new Click2Call number from your mobile to ensure it rings your device.
 
@@ -548,7 +548,7 @@ Getting Started
 
 Before you can make an outbound call with Click2Call, you need two things: a **phone number** on your account (so you have a caller ID to display) and a **registered device** to dial from. This guide walks you through both steps and covers all three ways to make calls — softphone app, SIP desk phone, or diverting to your mobile.
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
 Your 7-day trial includes $11 + GST credit and 10 test calls
 
@@ -586,9 +586,9 @@ Click2Call supports three ways to make and receive calls. Choose the option that
 
 Recommended
 
-A softphone app turns your smartphone or computer into a business phone. Calls go over your internet connection — no extra hardware needed. On a Windows PC or Mac, the quickest start is the [Web Phone](https://www.click2call.com.au/help/web-phone): open phone.click2call.com.au in your browser, sign in with the number and password from **Voice → Line Manager** (or scan the line’s QR code), and make your first call. Nothing to download, no extra charge. On iPhone and Android, Click2Call recommends the **Basic Edition** app.
+A softphone app turns your smartphone or computer into a business phone. Calls go over your internet connection — no extra hardware needed. On a Windows PC or Mac, the quickest start is the [Web Phone](https://www.click2call.com.au/help/web-phone): open phone.click2call.com.au in your browser, sign in with the number and password from **Voice → Line Manager** (or scan the line’s QR code), and make your first call. Nothing to download, no extra charge. On iPhone and Android, use the free [Click2Call app](https://www.click2call.com.au/help/how-to-set-up-softphone).
 
-In the portal, go to **Apps** in the top navigation to find your download links and SIP credentials. For a full setup walkthrough, see the [Setting Up a Softphone App](https://www.click2call.com.au/help/how-to-set-up-softphone) guide.
+Get it from the App Store or Google Play, then sign in by scanning the QR code on the line’s page in **Voice → Line Manager**.
 
 #### Option B — SIP desk phone
 
@@ -833,7 +833,7 @@ Source: https://www.click2call.com.au/help/account-and-line-passwords
 
 Click2Call uses two kinds of password: the one you log in to the portal with, and a separate password for each phone number and extension, which your apps and desk phones use. Changing one can change the other, so read this before you change your portal password.
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
 ### The two kinds of password
 
@@ -853,7 +853,7 @@ If you leave that selected, your phones get the new password too, and every app 
 
 To change only your portal password, choose **Account login only — do not change phone number passwords**.
 
-**An example.** A real estate office with eight staff on the Basic Edition app and two desk phones in reception changes the portal password after a staff member leaves. If the default option is left selected, all ten devices stop working at once and each one has to be updated by hand. Choosing Account login only changes the portal password and leaves the phones working. If the person who left also knew line passwords, change those separately, one line at a time, as below.
+**An example.** A real estate office with eight staff on the [Click2Call app](https://www.click2call.com.au/help/how-to-set-up-softphone) and two desk phones in reception changes the portal password after a staff member leaves. If the default option is left selected, all ten devices stop working at once and each one has to be updated by hand. Choosing Account login only changes the portal password and leaves the phones working. If the person who left also knew line passwords, change those separately, one line at a time, as below.
 
 Passwords need at least 8 characters, with uppercase and lowercase letters and a number. Allowed symbols are `! @ _ - # ? = * + : ; .`.
 
@@ -866,9 +866,8 @@ Then enter the new password in the app or phone that uses that number. The usern
 
 Where to enter the new password depends on the device:
 
-- **Web Phone or Basic Edition app.** Sign in again with the number and the new password, or scan the QR code on the line’s page in Line Manager.
+- **Web Phone or Click2Call app.** Sign in again with the number and the new password, or scan the QR code on the line’s page in Line Manager.
 - **A softphone such as [Zoiper](https://www.click2call.com.au/help/zoiper-setup).** Edit the account in the app and replace the password. See [softphone set-up and troubleshooting](https://www.click2call.com.au/help/softphone-setup-and-troubleshooting).
-- **Secure VoIP Micro Edition on Windows.** Log in again with the new line password. If it won’t go Online, see [Secure VoIP on Windows: tips](https://www.click2call.com.au/help/secure-voip-windows-tips).
 - **A desk phone or analogue adaptor.** On most models, update the password on the SIP account page of the phone’s web settings. Check the manual if your model differs.
 - **A PBX on a SIP trunk.** Update the secret on the trunk that uses the pilot number. Calls stop on every extension behind the PBX until you do.
 
@@ -1810,24 +1809,24 @@ If quality is still poor, contact support with the number, the time of a bad cal
 
 Source: https://www.click2call.com.au/help/which-phones-can-i-use
 
-Click2Call works with IP desk phones, the Web Phone in your computer's browser, the Basic Edition app on your mobile, and ordinary analogue phones through an adaptor. Back-to-base alarm systems are the one thing we don't recommend connecting.
+Click2Call works with the [Click2Call app](https://www.click2call.com.au/help/how-to-set-up-softphone) on your mobile, the Web Phone in your computer's browser, other SIP apps such as Zoiper, IP desk phones, and ordinary analogue phones through an adaptor. Back-to-base alarm systems are the one thing we don't recommend connecting.
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
 ### The quick answer
 
-You don't have to buy any hardware. Every Click2Call number works in the Web Phone on a computer and the Basic Edition app on a mobile, at no extra charge. Add desk phones, cordless phones or adaptors where they suit the way your business works. Most businesses mix them.
+You don't have to buy any hardware. Every Click2Call number works in the Web Phone on a computer and the Click2Call app on a mobile, at no extra charge. Add desk phones, cordless phones or adaptors where they suit the way your business works. Most businesses mix them.
 
 | Option | Best for | Guide |
 | Web Phone | Office staff and home offices on a Windows PC or Mac | Web Phone |
-| Basic Edition app | Tradies, sales staff and owners on the road | Setting up the apps |
+| Click2Call app | Tradies, sales staff and owners on the road | Setting up the app |
 | IP desk phone | Reception and fixed desks, with BLF keys to see who is free | See the brand table below |
 | Cordless (DECT) phone | Workshops, warehouses and shop floors | Yealink, Gigaset or Panasonic below |
 | Analogue adaptor | Keeping an existing phone, cordless base or fax machine | See the adaptor section below |
 | Your own PBX | Businesses keeping 3CX, FreePBX or Asterisk | Connecting your own PBX |
 | Microsoft Teams | Businesses that already work in Teams | Setting up Teams calling |
 
-Example: a plumbing business with an office manager and three tradies might put a desk phone at the office, the Basic Edition app on each tradie's mobile, and a ring group that rings them all. Everyone answers the same business number from wherever they are.
+Example: a plumbing business with an office manager and three tradies might put a desk phone at the office, the Click2Call app on each tradie's mobile, and a ring group that rings them all. Everyone answers the same business number from wherever they are.
 
 ### IP desk phones
 
@@ -1849,11 +1848,11 @@ Auto-provisioning gives you more than a working line. You can program each key f
 
 A phone set up by hand still makes and takes calls, and cloud features such as voicemail, call forwarding and star codes still work. You just won't get keys or a phonebook pushed to it.
 
-### Your mobile or computer
+### Apps for your mobile or computer
 
-On a Windows PC or Mac, the [Web Phone](https://www.click2call.com.au/help/web-phone) turns your computer into a business line in the browser, with nothing to download and no extra charge. It works in Chrome, Edge, Safari or Firefox. On iPhone and Android, the free Basic Edition app does the same, and you set it up by scanning a QR code from the number's line page. See [Setting up a softphone app](https://www.click2call.com.au/help/how-to-set-up-softphone).
+On a Windows PC or Mac, the [Web Phone](https://www.click2call.com.au/help/web-phone) turns your computer into a business line in the browser, with nothing to download and no extra charge. It works in Chrome, Edge, Safari or Firefox. On your mobile, the free Click2Call app does the same. Calls ring like normal phone calls even when the app is closed or the phone is locked, and your business number shows as caller ID. You sign in by scanning the QR code on the line's page in the portal. See the [iPhone app guide](https://www.click2call.com.au/help/iphone-app) or the [Android app guide](https://www.click2call.com.au/help/android-app).
 
-Other SIP apps work too, such as [Zoiper](https://www.click2call.com.au/help/zoiper-setup) and [Linphone](https://www.click2call.com.au/help/how-to-set-up-linphone). If an app won't log in, see [Setting up a softphone and fixing registration problems](https://www.click2call.com.au/help/softphone-setup-and-troubleshooting).
+Other SIP apps work too, such as [Zoiper](https://www.click2call.com.au/help/zoiper-setup), using your SIP username and password. If an app won't log in, see [Setting up a softphone and fixing registration problems](https://www.click2call.com.au/help/softphone-setup-and-troubleshooting).
 
 Each person should have their own number or extension. Two devices logged in with the same details can knock each other offline. A Business Line is $25 + GST a line a month and includes 300 outbound minutes. See [Extension numbers and groups](https://www.click2call.com.au/help/extension-numbers-and-groups).
 
@@ -1940,9 +1939,9 @@ Change every line password, check **Reports** for calls you don't recognise, and
 
 Source: https://www.click2call.com.au/help/zoiper-setup
 
-Zoiper is a free SIP softphone for Windows, Mac, Linux, iPhone and Android. It works with Click2Call as a standard SIP app. Click2Call recommends the Web Phone on a computer and the Basic Edition app on a mobile, but Zoiper is a good alternative if you already use it.
+Zoiper is a free SIP softphone for Windows, Mac, Linux, iPhone and Android. It works with Click2Call as a standard SIP app. Click2Call recommends the Web Phone on a computer and the [Click2Call app](https://www.click2call.com.au/help/how-to-set-up-softphone) on a mobile, but Zoiper is a good alternative if you already use it.
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
 ### What you need
 
@@ -1999,7 +1998,7 @@ Allow the microphone and notifications when Zoiper asks. Without notifications, 
 
 #### Calls when the app is closed
 
-iPhone suspends apps that aren't on screen. A softphone can only ring while closed or locked if push notifications are working for it. If Zoiper rings while open but goes quiet in the background, that's the cause. The [softphone troubleshooting guide](https://www.click2call.com.au/help/softphone-setup-and-troubleshooting) explains the options. Click2Call's own [Basic Edition app](https://www.click2call.com.au/help/how-to-set-up-softphone) is the recommended mobile app, and having your number ring your mobile at the same time is the most reliable backup.
+iPhone suspends apps that aren't on screen. A softphone can only ring while closed or locked if push notifications are working for it. If Zoiper rings while open but goes quiet in the background, that's the cause. The [softphone troubleshooting guide](https://www.click2call.com.au/help/softphone-setup-and-troubleshooting) explains the options. The Click2Call app is the recommended mobile app, and having your number ring your mobile at the same time is the most reliable backup.
 
 ### Making your first calls
 
@@ -2025,7 +2024,7 @@ Source: https://www.click2call.com.au/help/bria-teams-setup
 
 Bria Teams is a paid softphone from CounterPath that lets an administrator set up calling for the whole team from one web dashboard. It connects to Click2Call as a standard SIP service.
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
 ### Before you start
 
@@ -2085,80 +2084,7 @@ Ask one person to sign in to Bria and check their account shows as registered. T
 
 If you change a line password in the portal, update it in Team Members too, or that person stops registering.
 
-Bria Teams is a third-party app, so Click2Call can help with the server settings above but not with Bria's own dashboard or licensing. If your team doesn't need Bria's central management, the free [Web Phone](https://www.click2call.com.au/web-phone/) on computers and the Basic Edition app on mobiles use the same usernames and passwords. See [Setting up a softphone and fixing registration problems](https://www.click2call.com.au/help/softphone-setup-and-troubleshooting) for every app that works with Click2Call.
-
-## Secure VoIP on Windows: Clean Reinstall, Default Calling App and Linux
-
-Source: https://www.click2call.com.au/help/secure-voip-windows-tips
-
-This guide covers three things for the Secure VoIP Micro Edition app on Windows. You can reinstall it cleanly, make it open when you click a phone number, and run it on Linux. If you would rather not install anything, the [Web Phone](https://www.click2call.com.au/help/web-phone) does the same job in Chrome or Edge, including click-to-call.
-
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
-
-### Clean reinstall
-
-Uninstalling the app keeps your settings, so a fresh install picks up where you left off. If the app misbehaves after an update, remove its saved data as well.
-
-Before you start, have your login details ready, because a clean reinstall forgets them. You need the phone number exactly as **Voice → Line Manager** shows it (for example 61370500989, no plus sign and no leading 0) and that number’s line password. The line password is not your portal password. If you don’t know it, set a new one in Line Manager first; see [portal and phone passwords](https://www.click2call.com.au/help/account-and-line-passwords). Deleting the saved data may also remove contacts you added by hand in the app, so note any you need.
-
-- Quit the app. Check Task Manager to make sure it isn't still running.
-- Open **Settings → Apps**, find Secure VoIP and click **Uninstall**.
-- In File Explorer, open **View** and turn on **Hidden items**.
-- Go to C:\Users\your name\AppData. Look in the Local and Roaming folders for the app's folder, usually named after the app (for example SecureVOIP), and delete it.
-- Reinstall from the link in [Setting up the Secure VoIP app](https://www.click2call.com.au/help/how-to-set-up-softphone) and log in again.
-
-When you run the installer, Windows may warn that it is an unrecognised app. Click **More info** and then **Run anyway**. After you log in, check the **Online** indicator in the bottom left corner of the app. Then put back the settings a fresh install resets:
-
-- Untick **Single Call Mode** in **Settings** if you transfer calls or take a second call while on one. Attended transfers need it off. See [parking, picking up and transferring calls](https://www.click2call.com.au/help/call-parking-pickup-transfers).
-- Tick **Directory of Users** in **Settings** so your colleagues and their busy status appear in Contacts.
-- Check the app is using your headset. A USB or Bluetooth headset gives the clearest calls. If callers can’t hear you, check the microphone chosen in the app and in Windows sound settings.
-
-### Make phone links open Secure VoIP
-
-- Open **Settings → Apps → Default apps**.
-- Search for **TEL**, click it and choose Secure VoIP.
-- Do the same for **CALLTO**.
-
-Phone numbers on web pages and in email now open in Secure VoIP when clicked.
-
-The first time you click a number in a browser, the browser usually asks whether to open Secure VoIP. Tick the box to always allow it, so you aren’t asked every time. If a link still opens another app, such as Teams or Skype, that app has claimed TEL or CALLTO again. Repeat the steps above to set Secure VoIP back as the default. Click-to-call works with links written as `tel:` or `callto:`. A number typed as plain text in a document isn’t a link, so copy it into the app’s dialler instead.
-
-### Running it on Linux (not tested by Click2Call)
-
-The Windows app can run on Linux using Wine.
-
-- Install Wine. On Debian or Ubuntu, run the command below. For other systems, see winehq.org.
-- Download the Micro Edition installer from the softphone guide.
-- Open the installer with Wine, then log in with your number and line password.
-
-```
-sudo apt install wine64
-```
-
-Sound and notifications under Wine depend on your Linux set-up, so make a test call both ways before you rely on it.
-
-If you'd rather use a native Linux app, Linphone works too. See [Setting up Linphone](https://www.click2call.com.au/help/how-to-set-up-linphone).
-
-### Settings you control from the portal
-
-Some of the Windows app’s behaviour is set per number in the portal: **Voice → Line Manager**, click the number, then **Other Settings → Micro App Settings**, and save.
-
-| Setting | What it does |
-| Call Mode | Locally selected (the app decides), Single (Basic) Call Mode, or Advanced Call Mode. |
-| Disable Video Calling in App | Hides video calls. |
-| Disable Local Recording Button in App | Removes the record button from the app. |
-| Disable Call Waiting in App | Stops a second call ringing while you are on one. |
-| App Shortcuts 1–12 | Buttons in the app. Each has a type (Call, Video Call, Attended Transfer, Directed Pickup, Group Pickup, Check Voicemail, URL Popup, Conference, Send DTMF or Assistant), a number or extension, and a label. |
-
-**Good to know:** The Windows app also shows whether colleagues are on a call (BLF). Its contacts list comes from the **Directory of Users URL** on **Account → Apps**.
-
-### If the app won’t go Online
-
-- **Check the username.** It must be a phone number, not your account number, in full international format with no plus sign, no leading 0 and no spaces.
-- **Check the password.** Use the line password from Line Manager, not your portal login. Type it rather than paste it, because a pasted password can carry a hidden space. If the portal password was changed recently, the line passwords may have changed with it.
-- **Check the network.** If the app goes Online but calls have one-way audio or drop after a few minutes, the router’s SIP ALG is the usual cause. See [fixing one-way audio and dropped registrations](https://www.click2call.com.au/help/sip-alg-one-way-audio).
-
-For other apps and general registration problems, see [softphone set-up and troubleshooting](https://www.click2call.com.au/help/softphone-setup-and-troubleshooting).
+Bria Teams is a third-party app, so Click2Call can help with the server settings above but not with Bria's own dashboard or licensing. If your team doesn't need Bria's central management, the free [Web Phone](https://www.click2call.com.au/web-phone/) on computers and the [Click2Call app](https://www.click2call.com.au/help/how-to-set-up-softphone) on mobiles use the same usernames and passwords. See [Setting up a softphone and fixing registration problems](https://www.click2call.com.au/help/softphone-setup-and-troubleshooting) for every app that works with Click2Call.
 
 ## Busy Lamp Field (BLF): Watching Lines, Queues and Voicemail
 
@@ -2166,7 +2092,7 @@ Source: https://www.click2call.com.au/help/busy-lamp-field-blf
 
 A BLF key is a button on a desk phone with a light that shows what another line is doing. Green means free, red means on a call, and flashing red means ringing, so you can press it to pick the call up. BLF keys can also watch call queues and voicemail boxes.
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
 | Light | Meaning |
 | Green | Free. Press to call. |
@@ -2175,7 +2101,7 @@ Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Upd
 
 ### Before you start
 
-- **A phone with spare programmable keys.** Most desk phones from the brands supported under **Voice → Phones** have them. The [Windows app](https://www.click2call.com.au/help/secure-voip-windows-tips) also shows whether colleagues are on a call.
+- **A phone with spare programmable keys.** Most desk phones from the brands supported under **Voice → Phones** have them.
 - **BLF turned on for the profile.** The **BLF/Presence** setting in **Voice → Profiles** lets phone keys show whether a colleague is on a call. See [Line profiles and time zone](https://www.click2call.com.au/help/line-profiles-and-time-zone).
 - **Everyone in the same calling group.** Call pickup, parking, intercom and extension dialling only work between lines in the same calling group. Most businesses keep everyone in one group. See [Extension numbers and groups](https://www.click2call.com.au/help/extension-numbers-and-groups).
 
@@ -3634,7 +3560,7 @@ Source: https://www.click2call.com.au/help/softphone-setup-and-troubleshooting
 
 If your softphone won't log in, or calls stop arriving when the app is closed, this guide covers the fix. It lists the apps that work with Click2Call, shows exactly which credentials to use, explains why calls can stop arriving in the background on iPhone and Android, and how to check whether a line is registering. For calls on a computer with nothing to install, see the [Web Phone](https://www.click2call.com.au/web-phone/).
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
 The short version
 
@@ -3645,12 +3571,11 @@ Most registration problems are one of three things: the line has no password set
 | App | Platforms | Status |
 
 | Web Phone | Windows, Mac (in the browser) | Recommended for computers — guide |
-| Basic Edition | iPhone, Android | Recommended for mobiles — setup guide |
-| Secure VoIP Micro Edition | Windows | Supported — setup guide |
+| Click2Call app | iPhone, Android | Recommended for mobiles — iPhone guide, Android guide |
 | Telephone | Mac | Supported — setup guide |
-| Linphone | iPhone, Android, Windows, Mac | Tested by Click2Call — setup guide |
+| Zoiper | iPhone, Android, Windows, Mac | Supported — setup guide |
 | Groundwire | iPhone, Android | Not tested — should work as a standard SIP app |
-| Other SIP softphones (e.g. Zoiper, MicroSIP) | Various | Not tested — standard SIP apps generally work |
+| Other SIP softphones (e.g. MicroSIP) | Various | Not tested — standard SIP apps generally work |
 
 Any standard SIP softphone can usually connect with the same credentials, but Click2Call can only help configure the apps above. If you want someone else to set up a third-party app for you, done-for-you set-up is available — see [Pricing](https://www.click2call.com.au/pricing/). Using simPRO? It has its own guide: [Connecting simPRO](https://www.click2call.com.au/help/how-to-connect-simpro).
 
@@ -3673,25 +3598,25 @@ One set of credentials per device is the safest setup. When two devices log in w
 ### Why do calls stop arriving when the app is closed on iPhone?
 
 iOS suspends apps that are not on screen. A phone app can only ring while it is closed or the iPhone is locked if it uses Apple's VoIP push notifications: a push server wakes the app when a call arrives. If push is not working for an app, it rings while open and goes quiet as soon as it is in the background — the exact symptom most people report.
-The Basic Edition app supports background calls on a best-effort basis: it usually rings when it is closed or the iPhone is locked, but iOS does not guarantee it, so some calls may not ring. If you can't afford to miss calls, use one of the options below.
+The Click2Call app uses Apple’s VoIP push, so calls ring like normal iPhone calls even when the app is closed or the iPhone is locked. If it stops ringing in the background, work through these in order.
 
-#### What you can do now
+#### What to check
 
-- •**Use Linphone on iPhone** — it is the recommended app for receiving calls in the background on iOS. Follow the [Linphone guide](https://www.click2call.com.au/help/how-to-set-up-linphone), allow notifications, and turn on Background App Refresh for it in Settings → General → Background App Refresh.
-- •**Don't swipe the app away** — force-quitting an app on iOS stops it receiving calls until you open it again.
-- •**Ring your mobile as well** — the most reliable option is to have the number ring your mobile at the same time as the app. See [Ring Your Mobile and Still Get Voicemail](https://www.click2call.com.au/help/call-flow-ring-mobile-then-voicemail).
+- •**The app’s own settings** — in the app’s **Settings**, check **Ring when the app is closed** is on, the line’s **Ring on this phone** is on, and **Do not disturb** is off. Then tap **Test ringing** and lock the iPhone: a test call rings within about 10 seconds. The [Click2Call iPhone app guide](https://www.click2call.com.au/help/iphone-app) covers every setting.
+- •**Focus and silent mode** — if it rings with no sound, check the silent switch (or Action button) and volume. If a Focus mode such as Sleep or Work is on, allow calls from Click2Call in Settings → Focus.
+- •**Ring your mobile as well** — if you can’t afford to miss a call while you’re out of coverage, have the number ring your mobile at the same time as the app. See [Ring Your Mobile and Still Get Voicemail](https://www.click2call.com.au/help/call-flow-ring-mobile-then-voicemail).
 
-### Why does the Basic Edition app miss calls on Android? Battery and background settings
+### Why does the app miss calls on Android? Battery and background settings
 
-Android phones save battery by putting apps to sleep. The Basic Edition app is woken by a push notification when a call comes in, but some phones’ battery savers block that. The sign is the same as on iPhone: calls ring when the app is open, but are missed or go to voicemail when the phone is locked or the app has been closed for a while. A few settings fix it.
+Android phones save battery by putting apps to sleep. The Click2Call app is woken by a push notification when a call comes in, but some phones’ battery savers block that. The sign is the same as on iPhone: calls ring when the app is open, but are missed or go to voicemail when the phone is locked or the app has been closed for a while. A few settings fix it.
 
 #### Let the app run in the background
 
-- Open your phone’s **Settings → Apps** and choose the **Basic Edition** app.
+- Open your phone’s **Settings → Apps** and choose **Click2Call**.
 - Open **Battery** and choose **Unrestricted** (on some phones, **Don’t optimise** or **Allow background activity**).
 - Check **Notifications** are allowed for the app.
-- On Samsung, Xiaomi, Oppo and Huawei phones, also remove the app from any “sleeping apps” or battery-saver list. Menu names vary by brand and Android version, so check your phone’s manual if you can’t find them.
-- If the app has its own background or keep-alive setting in its settings, turn it on as well.
+- On a Samsung phone, check Click2Call isn’t in the **Sleeping apps** or **Deep sleeping apps** list. On Xiaomi, Oppo and Huawei phones, remove it from any battery-saver list. Menu names vary by brand and Android version, so check your phone’s manual if you can’t find them.
+- In the app’s **Settings**, check **Ring when the app is closed** is on, then tap **Test ringing**. The [Click2Call Android app guide](https://www.click2call.com.au/help/android-app) has the rest.
 
 #### Test it
 Close the app, lock your phone, and call your number from another phone. If it rings, you’re set. If it doesn’t, check the settings above again. As on iPhone, the most reliable back-up is to have the number ring your mobile directly at the same time, with a [ring group](https://www.click2call.com.au/help/how-to-create-ring-group), or to get a [missed call alert](https://www.click2call.com.au/help/how-to-set-up-missed-call-alerts) so you can call back.
@@ -3739,9 +3664,9 @@ Yes — contact support with the number or extension and the time of a failed at
 - •The username is the number (or extension Login) exactly as Line Manager shows it
 - •The domain is sip.click2call.com.au and the transport matches the port
 - •No other device is using the same credentials
-- •Notifications are allowed for the app. On iPhone, Background App Refresh is on; on Android, the app’s battery setting is Unrestricted
+- •Notifications are allowed for the app, and **Test ringing** in the Click2Call app rings with the phone locked. On Android, the app’s battery use isn’t restricted
 - •You have tried mobile data instead of Wi-Fi, to rule out the office router
-- •You have tried a second app (Linphone) with the same details, to rule out the app
+- •You have tried a second app with the same details (for example the [Web Phone](https://www.click2call.com.au/help/web-phone)), to rule out the app
 - •You have uninstalled the app, reinstalled it, and logged in to your number again
 - •To check that incoming calls reach your number, you have diverted it to your mobile for a moment (see [Forwarding Calls to Your Mobile](https://www.click2call.com.au/help/how-to-forward-calls-to-mobile)) and called it from another phone
 Still stuck? Email support@click2call.com.au with your account number, the number or extension, the app and version, your device and operating system, the time of a failed attempt, and a screenshot of any error. Never send your password.
@@ -3750,7 +3675,7 @@ Still stuck? Email support@click2call.com.au with your account number, the numbe
 
 The **Your Services** card on the portal’s Account Overview shows **Offline** and **No registration recorded** for a number that no phone or app has logged in with yet. The line itself shows **Not Registered** in **Voice → Line Manager**.
 
-- To make and receive calls on it, log in to an app or desk phone with the number and its password: see [Setting Up the Apps](https://www.click2call.com.au/help/how-to-set-up-softphone).
+- To make and receive calls on it, log in to an app or desk phone with the number and its password: see [Setting Up the Click2Call App and Web Phone](https://www.click2call.com.au/help/how-to-set-up-softphone).
 - A number that only forwards calls to a mobile, or is answered by the AI Receptionist or Answer Agent, works without a phone logged in, so “Offline” is normal for it.
 
 ## Registering a Desk Phone
@@ -3956,7 +3881,7 @@ Source: https://www.click2call.com.au/help/web-phone
 
 The Click2Call Web Phone lets you make and take calls on your business number from a web browser, with nothing to download. Open phone.click2call.com.au, sign in with your line's SIP username and password, and you're ready to call. This guide covers every feature, the best setups, and what the Web Phone can't do. For an overview, see the [Web Phone page](https://www.click2call.com.au/web-phone/). Developers building calling into their own web app should see [browser calling with WebRTC](https://www.click2call.com.au/help/webrtc-sip-over-websocket) instead.
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
 Open the Web Phone
 
@@ -3984,7 +3909,7 @@ Go to phone.click2call.com.au in your browser.
 
 #### Enter your SIP username and password, or scan the QR code
 
-Type them exactly as Line Manager shows them. Or tap **Scan QR code** and point your camera at the QR code on the line's page in Line Manager (the same one the Basic Edition app uses). The Web Phone reads it and signs you in, with nothing to type. This is quickest on a mobile while Line Manager is open on your computer. The code is read on your device and the camera image isn't sent anywhere. Scan it from inside the Web Phone: your phone's own camera app opens a different app. The QR code contains your line's password, so don't share a screenshot of it. Leave **Keep me signed in on this computer** ticked on your own computer, so next time it opens straight to the keypad. Untick it on a shared computer.
+Type them exactly as Line Manager shows them. Or tap **Scan QR code** and point your camera at the QR code on the line's page in Line Manager (the same one the [Click2Call app](https://www.click2call.com.au/help/how-to-set-up-softphone) uses). The Web Phone reads it and signs you in, with nothing to type. This is quickest on a mobile while Line Manager is open on your computer. The code is read on your device and the camera image isn't sent anywhere. Scan it from inside the Web Phone: your phone's own camera app opens a different app. The QR code contains your line's password, so don't share a screenshot of it. Leave **Keep me signed in on this computer** ticked on your own computer, so next time it opens straight to the keypad. Untick it on a shared computer.
 
 3
 
@@ -4039,7 +3964,7 @@ Click the gear icon to:
 
 - **Choose your microphone and speaker,** for example a headset rather than the laptop speakers. Choosing a speaker works in Chrome and Edge. Safari and Firefox always use your computer's default output.
 
-- **Turn on Do not disturb.** The Web Phone stops ringing and logs incoming calls as missed. Your other phones on the line, such as a desk phone or the Basic Edition app, keep ringing as normal. If nothing answers, the call goes to your voicemail or forward rules after about a minute. An orange tag shows while it's on.
+- **Turn on Do not disturb.** The Web Phone stops ringing and logs incoming calls as missed. Your other phones on the line, such as a desk phone or the Click2Call app, keep ringing as normal. If nothing answers, the call goes to your voicemail or forward rules after about a minute. An orange tag shows while it's on.
 
 - **Install the app** and see the steps to open it at login (below).
 
@@ -4083,7 +4008,7 @@ Turn on **Settings → Set up this computer → Rings when the app is closed** a
 
 - A phone lying face down may stay quiet, because iPhone quietens alerts when the screen is covered.
 
-It's a notification rather than a full ringing screen. For calls on your mobile that ring like a normal phone, use the [Basic Edition app](https://www.click2call.com.au/help/how-to-set-up-softphone).
+It's a notification rather than a full ringing screen. For calls on your mobile that ring like a normal phone, use the [Click2Call app](https://www.click2call.com.au/help/how-to-set-up-softphone).
 
 ### Install it on your computer and open it at login
 
@@ -4125,7 +4050,7 @@ Firefox can't install web apps. If you use Firefox, keep the Web Phone in a pinn
 
 On Android, open the page in Chrome, tap the **⋮** menu and choose **Add to Home screen** or **Install app**.
 
-**Important for mobiles:** phones pause web apps as soon as you switch away or lock the screen, so the Web Phone on a mobile only rings while it's open on screen. Call audio also plays through the loudspeaker on phones (browsers can't switch to the earpiece), so use earphones for private calls. It's handy for quick calls on the go. To receive calls on your mobile, use the [Basic Edition app](https://www.click2call.com.au/help/how-to-set-up-softphone), which rings even when your phone is locked.
+**Important for mobiles:** phones pause web apps as soon as you switch away or lock the screen, so the Web Phone on a mobile only rings while it's open on screen. Call audio also plays through the loudspeaker on phones (browsers can't switch to the earpiece), so use earphones for private calls. It's handy for quick calls on the go. To receive calls on your mobile, use the [Click2Call app](https://www.click2call.com.au/help/how-to-set-up-softphone), which rings even when your phone is locked.
 
 ### Recommended setups
 
@@ -4133,7 +4058,7 @@ On Android, open the page in Chrome, tap the **⋮** menu and choose **Add to Ho
 
 | Work at a desk most of the day | Install the Web Phone, set it to open at login, and use a headset. Add Forward on No Answer to your mobile as a backup. |
 
-| Split time between the desk and out of the office | Web Phone on your computer and the Basic Edition app on your mobile, both signed in to the same line. Both ring together, so you answer on whichever is handy. |
+| Split time between the desk and out of the office | Web Phone on your computer and the Click2Call app on your mobile, both signed in to the same line. Both ring together, so you answer on whichever is handy. |
 
 | Only use the Web Phone | Turn on Forward when Offline to your mobile (steps below), so calls still reach you when your computer is closed or asleep. |
 
@@ -4155,7 +4080,7 @@ When the Web Phone is closed, your computer is asleep, or you've lost internet, 
 
 - Optional: also set **Forward on No Answer** to your mobile, so calls you don't answer in the Web Phone go on to your mobile.
 
-"Offline" means nothing is signed in to the line. If the Basic Edition app or a desk phone is also signed in, the line isn't offline. In that case, use **Forward on No Answer** instead.
+"Offline" means nothing is signed in to the line. If the Click2Call app or a desk phone is also signed in, the line isn't offline. In that case, use **Forward on No Answer** instead.
 
 The Web Phone signs out about two minutes after you close it, so the forward starts working then. If your computer goes to sleep or loses internet without closing it, it can take up to about seven minutes. With Ring me when the app is closed on, your line stays online, so use **Forward on No Answer** instead.
 
@@ -4165,11 +4090,11 @@ The Web Phone signs out about two minutes after you close it, so the forward sta
 
 Please read these before relying on the Web Phone as your only phone.
 
-- **Calls ring it while it's open, or with Ring me when the app is closed on, as long as the browser is running.** If the computer is asleep, shut down or offline, calls can't reach it. Use Forward on No Answer or the Basic Edition app as a backup.
+- **Calls ring it while it's open, or with Ring me when the app is closed on, as long as the browser is running.** If the computer is asleep, shut down or offline, calls can't reach it. Use Forward on No Answer or the Click2Call app as a backup.
 
-- **On iPhone and Android it only rings while open on screen,** unless Ring me when the app is closed is on. Phones pause web apps in the background and when locked. With the setting on, you get a repeating notification instead of a full ringing screen. For calls that ring like a normal phone, use the Basic Edition app on your mobile. iPhone may also ask for microphone permission again after the app has been closed for a while.
+- **On iPhone and Android it only rings while open on screen,** unless Ring me when the app is closed is on. Phones pause web apps in the background and when locked. With the setting on, you get a repeating notification instead of a full ringing screen. For calls that ring like a normal phone, use the Click2Call app on your mobile. iPhone may also ask for microphone permission again after the app has been closed for a while.
 
-- **On iPhone and Android, call audio plays through the loudspeaker.** Mobile browsers don't let web pages switch between the earpiece and the speaker. For private calls on a mobile, use wired or Bluetooth earphones (the phone switches to them automatically), or the Basic Edition app, which has a normal speaker button.
+- **On iPhone and Android, call audio plays through the loudspeaker.** Mobile browsers don't let web pages switch between the earpiece and the speaker. For private calls on a mobile, use wired or Bluetooth earphones (the phone switches to them automatically), or the Click2Call app, which has a normal speaker button.
 
 - **Not for emergency calls.** Don't use the Web Phone for 000. It can't share your location and depends on your computer and internet. Always call 000 from a mobile or landline.
 
@@ -4615,20 +4540,13 @@ Turn on **Do not disturb** in the app's Settings and this phone stops ringing. Y
 
 - The camera is used only to scan your line's QR code, and the picture isn't kept.
 
-## Setting Up a Softphone or Mobile App
+## Setting Up a Softphone: the Click2Call App and Web Phone
 
 Source: https://www.click2call.com.au/help/how-to-set-up-softphone
 
-Phones & Devices
-5 min read
+On your phone, use the free **Click2Call app** for iPhone and Android: you sign in by scanning a QR code from the portal, with no username or password to type, and calls ring even when the app is closed. On a Windows PC or Mac, use the **Web Phone**: it runs in your browser with nothing to download. Both are free with any Click2Call number, and both can ring at the same time, so you can answer at your desk or on the road. Select your platform below to get started.
 
-## Setting Up a Softphone App
-
-Click2Call recommends the **Web Phone** on a Windows PC or Mac: it runs in your browser with nothing to download. For iPhone and Android, we recommend the **Basic Edition** app (by Voice Services). If you would rather install an app on your computer, **Secure VoIP Micro Edition** (Windows) and the **Telephone App** (Mac) still work. All are free. On iPhone and Android, setup is a QR code scan from the portal, with no username or password to type. Select your platform below to get started.
-
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
-
-To find your app download links, log in to the portal, click the **Account** tab, and select **Apps** from the left-hand menu. From here you can download the app for your device and access the installation instructions for each platform.
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
 Your Click2Call login details
 
@@ -4644,71 +4562,73 @@ You will need the following details to log in to any of the apps below. Your pho
 
 | SIP Domain (Mac only) | sip.click2call.com.au |
 
-iPhone / iPad
+iPhone
 
 Android
 
 Web Phone (PC & Mac)
 
-Windows
-
 Mac
 
-### Setting Up Basic Edition on iPhone or iPad
+### Setting Up the Click2Call App on iPhone
 
-App: **Basic Edition** by Voice Services — Download from the App Store
-
-1
-
-#### Download the Basic Edition app
-
-On your iPhone or iPad, open the App Store and search for **Basic Edition** by Voice Services, or tap the link above. Install the app and open it.
-
-2
-
-#### Allow permissions
-
-When the app opens for the first time, you will be prompted to allow access to notifications, photo library, camera, and contacts. Select **Allow** for each of these. Granting all permissions is important to ensure all features of the app work correctly.
-
-3
-
-#### Scan the QR code from the portal
-
-In the portal, go to **Voice → Line Manager** and open your number’s line page. Scan the QR code shown there with the app. The app sets itself up with your number, with no username or password to type. If you can’t scan it, log in with your number and password from the table above instead.
-
-4
-
-#### Allow microphone access
-
-On the main dialler screen, tap the button in the bottom right corner with the three dots. In the pop-up that follows, tap the button with the phone icon on the left. This will place a test call to your voicemail to simulate a phone call. When prompted, select **Allow** for microphone access. All permissions are now granted and the app is ready to use.
-
-### Setting Up Basic Edition on Android
-
-App: **Basic Edition** by Voice Services — Download from the Play Store
+App: **Click2Call** — Download on the App Store. Free with any Click2Call number.
 
 1
 
-#### Download the Basic Edition app
+#### Install Click2Call from the App Store
 
-On your Android device, open the Play Store and search for **Basic Edition** by Voice Services, or tap the link above. If the Play Store says the app was made for an older version of Android, install it anyway: it works with Click2Call. Open the app once it is installed.
+On your iPhone, open the App Store, search for **Click2Call** and install it, or tap the link above. The app is published by Bcom Services Pty Ltd, the company behind Click2Call. It needs iOS 16 or later.
 
 2
 
-#### Allow notifications
+#### Tap Scan QR code
 
-When the app opens for the first time, select **Allow** for notifications. This is essential — without notification permission, the app will not be able to wake up to alert you of incoming calls.
+On your computer, open the portal, go to **Voice → Line Manager** and open your number’s line page. In the app, tap **Scan QR code** and point the iPhone at the QR code. The app signs in with nothing to type. Scan it from inside the app: the iPhone’s own Camera app won’t sign you in. If you can’t scan it, sign in with your number and password from the table above instead.
 
 3
 
-#### Scan the QR code from the portal
+#### Allow the microphone and notifications
 
-In the portal, go to **Voice → Line Manager** and open your number’s line page. Scan the QR code shown there with the app. The app sets itself up with your number, with no username or password to type. If you can’t scan it, log in with your number and password from the table above instead.
+The app asks to use the microphone (for calls) and to send notifications (so it can tell you about calls you missed). Choose **Allow** for both.
 
 4
 
-#### Make a test call and grant remaining permissions
+#### Check it rings with the app closed
 
-On the main screen, tap the button in the bottom right corner with the three dots. In the pop-up that follows, tap the button with the phone icon on the left to place a test call to your voicemail. Microphone access may be requested at this point depending on your device — select **Allow**. As you navigate to other parts of the app for the first time (such as the Contacts screen), you will be prompted for additional permissions. Always select **Allow** to ensure all features work correctly.
+Open **Settings** in the app and check **Ring when the app is closed** is on. Then tap **Test ringing**, lock the iPhone or swipe the app away, and wait: a test call rings within about 10 seconds. If it rings, you’re set up.
+
+Calls ring like normal iPhone calls, even when the app is closed or the phone is locked, and your business number shows as the caller ID. The [Click2Call iPhone app guide](https://www.click2call.com.au/help/iphone-app) covers transfers, call waiting, several lines, Do not disturb and what to check if calls don’t ring. On an iPad, use the Web Phone.
+
+### Setting Up the Click2Call App on Android
+
+App: **Click2Call** — Get it on Google Play. Free with any Click2Call number.
+
+1
+
+#### Install Click2Call from Google Play
+
+On your Android phone, open Google Play, search for **Click2Call** and tap **Install**, or tap the link above.
+
+2
+
+#### Tap Scan QR code
+
+On your computer, open the portal, go to **Voice → Line Manager** and open your number’s line page. In the app, tap **Scan QR code**, allow the camera when Android asks, and point the phone at the QR code. The app signs in with nothing to type. Scan it from inside the app: the phone’s own camera app won’t sign you in. If you can’t scan it, sign in with your number and password from the table above instead.
+
+3
+
+#### Allow notifications, the microphone and full-screen calls
+
+Android asks to let Click2Call send notifications (so calls can ring) and use the microphone (for calls). Choose **Allow** for both; the microphone question may not appear until your first call. On newer versions of Android, the app also opens a settings page for full-screen notifications: turn it on for Click2Call, so an incoming call fills the screen on a locked phone.
+
+4
+
+#### Check it rings with the app closed
+
+Open **Settings** in the app and check **Ring when the app is closed** is on. Then tap **Test ringing**, lock the phone or swipe the app away, and wait: a test call rings within about 10 seconds. If it rings, you’re set up.
+
+Calls ring like normal phone calls, even when the app is closed, and your business number shows as the caller ID. The [Click2Call Android app guide](https://www.click2call.com.au/help/android-app) covers transfers, call waiting, several lines, Do not disturb, and the battery and notification settings to check if calls don’t ring.
 
 ### Using the Web Phone on a Windows PC or Mac (recommended)
 
@@ -4732,45 +4652,7 @@ Sign in with your number and password exactly as shown under **Voice → Line Ma
 
 In Chrome or Edge, install it as an app so it has its own window and opens when you log in. Then open **Settings → Set up this computer** and turn on **Rings when the app is closed**, so calls reach you even when the Web Phone isn’t open.
 
-The Web Phone has call waiting, hold, transfer, do not disturb and click-to-call from your CRM or email. The [Web Phone guide](https://www.click2call.com.au/help/web-phone) covers every setting, and the [Web Phone page](https://www.click2call.com.au/web-phone/) explains what it can and can’t do. Prefer an installed app? Use the Windows or Mac tab.
-
-### Setting Up Secure VoIP Micro Edition on Windows
-
-**Easier option:** the [Web Phone](https://www.click2call.com.au/help/web-phone) runs in your browser on Windows, with nothing to install. The installed app below still works if you prefer it.
-
-App: **Secure VoIP Micro Edition** — Download the Windows installer (.exe)
-
-1
-
-#### Download and install the app
-
-Click the download link above to download the installer. Once downloaded, double-click the .exe file to begin installation. If Windows shows a warning about running an unrecognised app, click **More Info** and then **Run anyway** to continue. Select your installer language and click **OK**, then click **Next** and follow the prompts to complete the installation. Click **Finish** to launch the app.
-
-2
-
-#### Log in with your Click2Call details
-
-When the app opens, you will be prompted to enter your username and password. Enter your Click2Call phone number exactly as shown under **Voice → Line Manager** (e.g. 61370500989, no + and no leading 0) as the username and your line password. Do not enter your account number — it must be a phone number. Click **Save** to log in.
-
-3
-
-#### Confirm you are online
-
-If your details are correct, the dialler screen will appear and you will see an **Online** indicator in the bottom left corner of the app. You are now ready to make and receive calls.
-
-4
-
-#### Add contacts (optional)
-
-Switch to the Contacts screen to add contacts to your address book. Right-click in the contacts area to add, edit, or import contacts. To synchronise contacts from your Click2Call account automatically, click the three horizontal lines in the top right corner of the app, select **Settings**, and check the **Directory of Users** setting. Internal contacts on your account will show online/offline and busy status in real time.
-
-5
-
-#### Enable multiple calls and transfers (optional)
-
-To handle attended and blind transfers or take multiple incoming calls simultaneously, go to **Settings** and untick **Single Call Mode**. The app will then be able to manage multiple calls at the same time.
-
-To reinstall the app cleanly, make phone number links open it, or fix a login that won't go Online, see [Secure VoIP on Windows: tips](https://www.click2call.com.au/help/secure-voip-windows-tips).
+The Web Phone has call waiting, hold, transfer, do not disturb and click-to-call from your CRM or email. The [Web Phone guide](https://www.click2call.com.au/help/web-phone) covers every setting, and the [Web Phone page](https://www.click2call.com.au/web-phone/) explains what it can and can’t do. Prefer an installed app on a Mac? Use the Mac tab.
 
 ### Setting Up the Telephone App on Mac
 
@@ -4837,20 +4719,18 @@ A $25 Business Line for each person, with their own number and 300 minutes (ex G
 
 Done for you: $300 ex GST one-off, any team size, done in 1–2 business days](https://www.click2call.com.au/contact/)
 
-### Basic apps and the contacts list
+### Other apps on a computer
 
-- **Basic apps.** **Account → Apps** also lists an Alternative iPhone Basic App and an Alternative Android Basic App. Try one if the main app does not suit your phone; you log in with the same number and password.
-- **Mac and Windows.** The [Web Phone](https://www.click2call.com.au/help/web-phone) is recommended on a computer, with nothing to install. Of the installed apps, Secure VoIP Micro Edition suits Windows and the Telephone app suits a Mac; a legacy Mac app is also listed, but may not work on some Macs. Third-party apps work too, such as [Bria Teams](https://www.click2call.com.au/help/bria-teams-setup) for a team managed from one dashboard.
-- **Show only logged-in users.** Under **App Settings** on the same page, tick this to hide colleagues who are not logged in from the contacts list inside the apps.
+On a Windows PC or Mac, the [Web Phone](https://www.click2call.com.au/help/web-phone) is the one we recommend, with nothing to install. On a Mac, the Telephone app (see the Mac tab) also works. Standard SIP apps work too with the login details above, such as [Bria Teams](https://www.click2call.com.au/help/bria-teams-setup) for a team managed from one dashboard or [Zoiper](https://www.click2call.com.au/help/zoiper-setup).
 
 To see whether there is a wider problem before troubleshooting an app, see [Network Status](https://www.click2call.com.au/help/calls-during-power-or-internet-outage).
 
 ### Using the apps from overseas
 
-The apps work anywhere with an internet connection, so staff working overseas, for example a remote team in the Philippines, can make and receive calls on their extension as if they were in Australia.
+The Click2Call app and the Web Phone work anywhere with an internet connection, so staff working overseas, for example a remote team in the Philippines, can make and receive calls on their extension as if they were in Australia.
 
 - **Caller ID:** outbound calls show the number you choose, such as your Australian business number. See [Setting Outbound Caller ID](https://www.click2call.com.au/help/how-to-set-outbound-caller-id).
-- **Charges:** calls are charged by the number dialled, at the same rates as from Australia. There are no location restrictions and no extra charge for using the apps overseas.
+- **Charges:** calls are charged by the number dialled, at the same rates as from Australia. There are no location restrictions and no extra charge for using the app or Web Phone overseas.
 - **Internet:** a call uses about 100 kbps. A stable connection matters more than a fast one; see [Call Quality](https://www.click2call.com.au/help/call-quality-and-starlink).
 
 ## Connecting simPRO to Click2Call
@@ -4969,272 +4849,6 @@ The simPRO softphone runs in a browser on a computer. For mobile, register [our 
 #### Do I need a SIP trunk instead of numbers?
 No. simPRO registers as a device against each phone number, exactly like a desk phone or a softphone, so ordinary Click2Call numbers are what you want. A SIP trunk is for connecting a physical PBX, which simPRO is not.
 
-## Setting Up Linphone (Free Third-Party Softphone)
-
-Source: https://www.click2call.com.au/help/how-to-set-up-linphone
-
-Phones & Devices
-10 min read
-
-## Setting Up Linphone with Click2Call
-
-**Linphone** is a free, open-source SIP softphone available for iPhone, Android, Windows, and Mac. It is more configurable than the standard Click2Call app, which makes it a useful option for users who prefer a different interface, or for testing and troubleshooting SIP connectivity. This guide explains how to download Linphone and connect it to your Click2Call account using your SIP credentials.
-
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
-
-When to use Linphone
-
-Linphone is a good choice if you want a highly configurable SIP client, if you are troubleshooting a connection issue and want to rule out the standard app, or if you simply prefer Linphone's interface. It works on all four major platforms and connects to Click2Call using the same SIP credentials as any other softphone. Other third-party apps with their own guides are [Zoiper](https://www.click2call.com.au/help/zoiper-setup) and, for a team managed from one dashboard, [Bria Teams](https://www.click2call.com.au/help/bria-teams-setup).
-
-Before you begin: find your SIP credentials
-
-You will need your phone number and line password from the Click2Call portal. Log in to portal.click2call.com.au, click the **Voice** tab, then select **Line Manager** from the left-hand menu. Your number is listed exactly as you must enter it. If the **Password** box on its row is empty (new numbers have no password by default), type any password and click **Save Changes**; the eye icon under the Password heading shows or hides it.
-
-| Field in Linphone | What to enter |
-
-| Username | Your phone number in E.164 format without the + prefix — e.g. 61287654321 |
-
-| Password | Your line password from Voice → Line Manager in the portal |
-
-| Domain | sip.click2call.com.au |
-
-| Registrar URI | sip:sip.click2call.com.au |
-
-| Transport | TLS |
-
-| Authentication ID | Leave blank |
-
-| Outbound SIP Proxy URI | Leave blank |
-
-iPhone / iPad
-Android
-Windows
-Mac
-
-### Setting Up Linphone on iPhone or iPad
-
-App: **Linphone** — Download from the App Store
-
-1
-
-#### Download and open Linphone
-
-Open the App Store, search for **Linphone**, and install it. Once installed, open the app. You will be taken to the **Connection** screen, which shows a Username field, a Password field, and an orange **Connection** button.
-
-2
-
-#### Tap "Third-party SIP account"
-
-Do **not** enter your details into the Username and Password fields on this screen, and do not tap the orange **Connection** button at the top. Those fields are for a Linphone account, not a SIP account. Scroll down and tap the **Third-party SIP account** button, which appears below the main login form.
-
-3
-
-#### Tap "I understand"
-
-Linphone will display a notice explaining that some of its own features — such as group chat and video conferencing — require a Linphone account and will not be available when using a third-party SIP account. This is expected and does not affect calling. Tap **I understand** to continue to the SIP account setup form.
-
-4
-
-#### Fill in your SIP account details
-
-You will now see the **Third-party SIP account** form. The form has two sections — the main fields on the left and **Advanced parameters** on the right. Fill in the fields as follows:
-
-| Field | Value |
-
-| Username | e.g. 61287654321 |
-
-| Password | Your line password from the portal |
-
-| Domain | sip.click2call.com.au |
-
-| Display name | Any name you choose |
-
-| Transport | TLS |
-
-| Registrar URI (Advanced) | sip:sip.click2call.com.au |
-
-| Auth ID & Outbound Proxy (Advanced) | Leave blank |
-
-The Advanced parameters section is on the right-hand side of the form. Scroll right or expand it to find the Registrar URI field.
-
-5
-
-#### Tap "Connection" to register
-
-Scroll to the bottom of the form and tap the orange **Connection** button. Linphone will attempt to register with the Click2Call SIP server using TLS. If your credentials are correct, the app will return to the main screen and display a green registered status indicator. You are now ready to make and receive calls.
-
-6
-
-#### Allow microphone and notification permissions
-
-When you make or receive your first call, iOS will prompt you to allow microphone access — select **Allow**. Also ensure notifications are enabled for Linphone in your iPhone Settings so that incoming calls can wake the app when it is running in the background.
-
-### Setting Up Linphone on Android
-
-App: **Linphone** — Download from the Play Store
-
-1
-
-#### Download and open Linphone
-
-Open the Play Store, search for **Linphone**, and install it. Once installed, open the app. When prompted, allow notifications — this is essential for receiving incoming calls when the app is running in the background.
-
-2
-
-#### Tap "Third-party SIP account"
-
-On the Connection screen, do **not** use the Username and Password fields at the top — those are for a Linphone account. Scroll down and tap **Third-party SIP account** instead.
-
-3
-
-#### Tap "I understand"
-
-Linphone will show a notice about Linphone-specific features being unavailable with a third-party SIP account. This does not affect calling. Tap **I understand** to proceed to the SIP configuration form.
-
-4
-
-#### Fill in your SIP account details
-
-Complete the form using the values from the credentials table above:
-
-| Field | Value |
-
-| Username | e.g. 61287654321 |
-
-| Password | Your line password from the portal |
-
-| Domain | sip.click2call.com.au |
-
-| Display name | Any name you choose |
-
-| Transport | TLS |
-
-| Registrar URI (Advanced) | sip:sip.click2call.com.au |
-
-5
-
-#### Tap "Connection" to register
-
-Scroll to the bottom of the form and tap the orange **Connection** button. If your credentials are correct, Linphone will register and return to the main screen with a green status indicator. You are now ready to make and receive calls.
-
-### Setting Up Linphone on Windows
-
-App: **Linphone** — Download from linphone.org
-
-1
-
-#### Download and install Linphone
-
-Visit linphone.org/en/download and download the Windows installer. Double-click the .exe file to install. If Windows shows a security warning, click **More info** then **Run anyway**. Follow the prompts to complete installation, then open Linphone.
-
-2
-
-#### Click "Third-party SIP account"
-
-When Linphone opens, you will see the **Connection** screen. Do **not** enter your details into the Username and Password fields at the top. Click the **Third-party SIP account** button below the main login form instead.
-
-3
-
-#### Click "I understand"
-
-Linphone will display a notice about Linphone-only features being unavailable with a third-party SIP account. Click **I understand** to proceed to the SIP configuration form.
-
-4
-
-#### Fill in your SIP account details
-
-Complete the **Third-party SIP account** form. The form has two columns — required fields on the left and Advanced parameters on the right.
-
-| Field | Value |
-
-| Username | e.g. 61287654321 |
-
-| Password | Your line password from the portal |
-
-| Domain | sip.click2call.com.au |
-
-| Display name | Any name you choose |
-
-| Transport | TLS |
-
-| Registrar URI (right column) | sip:sip.click2call.com.au |
-
-| Auth ID & Outbound Proxy (right column) | Leave blank |
-
-5
-
-#### Click "Connection" to register
-
-Click the orange **Connection** button at the bottom of the form. Linphone will register with the Click2Call SIP server. Once connected, a green status indicator will appear in the app. You are now ready to make and receive calls.
-
-### Setting Up Linphone on Mac
-
-App: **Linphone** — Download from linphone.org
-
-1
-
-#### Download and open Linphone
-
-Visit linphone.org/en/download and download the Mac version. Open the downloaded .dmg file, drag Linphone to your Applications folder, and launch it.
-
-2
-
-#### Click "Third-party SIP account"
-
-When Linphone opens, you will see the **Connection** screen. Do **not** use the Username and Password fields at the top. Click the **Third-party SIP account** button below the main login form.
-
-3
-
-#### Click "I understand"
-
-Linphone will display a notice about Linphone-only features being unavailable. Click **I understand** to proceed to the SIP configuration form.
-
-4
-
-#### Fill in your SIP account details
-
-Complete the **Third-party SIP account** form. The form has two columns — required fields on the left and Advanced parameters on the right.
-
-| Field | Value |
-
-| Username | e.g. 61287654321 |
-
-| Password | Your line password from the portal |
-
-| Domain | sip.click2call.com.au |
-
-| Display name | Any name you choose |
-
-| Transport | TLS |
-
-| Registrar URI (right column) | sip:sip.click2call.com.au |
-
-| Auth ID & Outbound Proxy (right column) | Leave blank |
-
-5
-
-#### Click "Connection" to register
-
-Click the orange **Connection** button at the bottom of the form. Linphone will register with the Click2Call SIP server. Once connected, a green status indicator will appear. You are now ready to make and receive calls.
-
-### Troubleshooting
-
-Linphone shows "Registration failed" or "Forbidden"
-
-Double-check your username and password. Your username must be the full E.164 number without a + prefix (e.g. 61287654321, not +61287654321 or 0287654321). Set or view your password in Voice → Line Manager: type it into the Password box on the number’s row and click Save Changes.
-
-Linphone registered but calls are not connecting
-
-Ensure the **Transport** is set to **TLS** and the **Registrar URI** is set to sip:sip.click2call.com.au. UDP connections may be blocked by some firewalls or mobile networks. TLS is the recommended transport for Click2Call.
-
-I accidentally used the wrong login screen
-
-If you entered your details on the main Connection screen (the one with the Username and Password fields at the top), go to Linphone's settings, remove the account that was created, and start again from the **Third-party SIP account** button.
-
-Incoming calls are not ringing on my mobile
-
-Ensure notifications are enabled for Linphone in your device settings. Without notification permission, the app cannot wake up to alert you of an incoming call. On iOS, also check that Background App Refresh is enabled for Linphone in Settings → General → Background App Refresh.
-
 # Call Flows
 
 ## Outages: Checking Network Status, Offline Alerts and Keeping Calls Coming In
@@ -5243,7 +4857,7 @@ Source: https://www.click2call.com.au/help/calls-during-power-or-internet-outage
 
 Your phones need power and internet to work. Your phone system itself runs in the cloud, not in your office, so if either goes down Click2Call can still answer your calls and send them to a mobile or another number. Here’s how to check for a wider outage, get an alert when a phone drops off, and keep calls coming in.
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
 ### Is there an outage? Check network status first
 
@@ -5264,7 +4878,7 @@ If nothing is listed, the problem is more likely at your end: the power, the int
 
 Now, if your phones lose power or internet, callers are sent to your mobile instead of hearing nothing. For example, if a storm cuts power to your office, the desk phones drop off, the line shows as Offline and calls to your business number go to your mobile until the power is back. Set it up before you need it: it takes two minutes and costs nothing until a call is forwarded.
 
-**What “offline” means.** Offline means nothing is signed in to the line. If the Basic Edition app on a mobile, or a desk phone somewhere else, is also signed in, the line isn’t offline and this forward won’t trigger. In that case, also set **Forward on No Answer** to your mobile so calls nobody answers still reach you. The same applies if you use the [Web Phone](https://www.click2call.com.au/help/web-phone) with **Ring me when the app is closed** turned on, because that keeps your line online.
+**What “offline” means.** Offline means nothing is signed in to the line. If the [Click2Call app](https://www.click2call.com.au/help/how-to-set-up-softphone) on a mobile, or a desk phone somewhere else, is also signed in, the line isn’t offline and this forward won’t trigger. In that case, also set **Forward on No Answer** to your mobile so calls nobody answers still reach you. The same applies if you use the [Web Phone](https://www.click2call.com.au/help/web-phone) with **Ring me when the app is closed** turned on, because that keeps your line online.
 
 **Knowing a call was forwarded.** A forwarded call shows the caller’s number on your mobile, so it can look like a personal call. On the Call Forwarding page, tick **Play a notification to the callee at the start of the call when the call has been forwarded** to hear an announcement before you are put through.
 
@@ -5272,7 +4886,7 @@ Now, if your phones lose power or internet, callers are sent to your mobile inst
 
 ### Ring a mobile at the same time
 
-Another option is a [ring group](https://www.click2call.com.au/help/how-to-create-ring-group) that rings your mobile along with your desk phones. Calls reach you wherever you are, whether or not the office is online. Staff out of the office can also use the Basic Edition app on mobile data and still call out on the business number.
+Another option is a [ring group](https://www.click2call.com.au/help/how-to-create-ring-group) that rings your mobile along with your desk phones. Calls reach you wherever you are, whether or not the office is online. Staff out of the office can also use the Click2Call app on mobile data and still call out on the business number.
 
 ### Phone offline alerts: get told when a phone goes offline
 
@@ -5313,9 +4927,9 @@ Then ring your number from another phone and note what you hear: ringing, an eng
 
 Source: https://www.click2call.com.au/help/call-parking-pickup-transfers
 
-Park a call and pick it up on another phone, answer a colleague's ringing phone, and transfer calls from desk phones, the Basic Edition app or Windows. These features work between phones on the same account and in the same calling group.
+Park a call and pick it up on another phone, answer a colleague's ringing phone, and transfer calls from desk phones, the Click2Call app or the Web Phone. These features work between phones on the same account and in the same calling group.
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
 ### Parking a call
 
@@ -5364,28 +4978,24 @@ These keypad transfers work on incoming calls. To allow them on outgoing calls t
 
 To send an unanswered blind transfer back to you, go to **Outgoing Calls → Transfer Options** and tick **Recall enabled for blind transfers**.
 
-### Transferring calls in the Basic Edition (Secure VoIP) app and Windows Micro Edition
+### Transferring calls in the Click2Call app and the Web Phone
 
-The apps can do both kinds of transfer from their own buttons. A blind transfer sends the call straight through. An attended transfer lets you speak to your colleague first, so you can check they’re free before handing over.
+Both can do two kinds of transfer from their own buttons. One sends the call straight through. The other lets you speak to your colleague first, so you can check they’re free before handing over.
 
 #### On iPhone or Android
 
-The Basic Edition mobile app (by Voice Services, also known as Secure VoIP) supports both blind and attended transfers from the in-call screen. During a call, open the in-call options and choose transfer. Then pick the number or the other call you want to hand over to. If you can’t find the option, use the keypad codes in the table above: they work in any app or phone. To set the app up, see [Setting Up the Apps](https://www.click2call.com.au/help/how-to-set-up-softphone).
+During a call in the [Click2Call app](https://www.click2call.com.au/help/how-to-set-up-softphone), tap **Transfer**, type the number or extension to send the caller to, then choose one of two ways:
 
-#### On Windows (Secure VoIP Micro Edition)
+- **Transfer now:** the caller goes straight to the other number and your call ends.
+- **Talk first:** your caller is put on hold and the app rings the other person. Tell them who is calling, then tap the green **Complete transfer** button to hand the caller over.
 
-**Blind transfer:**
+If the other person can’t take the call, hang up on them and you are back with your caller. If a second call comes in while you’re talking, tap **Answer** and the first caller is put on hold. Tap **Swap** to move between the two callers.
 
-- During the call, click the **Call Transfer** icon.
-- Enter the number and click **OK**.
+#### On a Windows PC or Mac
 
-**Attended transfer:** first make sure **Single Call Mode** is turned off in **Settings**. With it on, the app can only handle one call at a time, so it can’t hold one caller while you ring another.
+In the [Web Phone](https://www.click2call.com.au/help/web-phone), type a number in Transfer to…, then choose **Transfer** to hand the call straight over, or **Talk first** to put your caller on hold and ring the other person. Press **Complete transfer** to connect them, or **Cancel** to go back to your caller. **Swap** moves between two calls when a second one comes in.
 
-- Click **Hold** to put the first call on hold.
-- Call your colleague.
-- When you’re ready, click **Transfer → Attended Transfer** and choose the other call.
-
-The [Web Phone](https://www.click2call.com.au/help/web-phone) in your browser also has hold and transfer. Whichever app you use, the `#0` and `##` keypad codes still work during incoming calls, because Click2Call handles them, not the app.
+Whichever app you use, the `#0` and `##` keypad codes still work during incoming calls, because Click2Call handles them, not the app.
 
 ## Hunt Groups: Ringing Phones One After Another
 
@@ -5670,7 +5280,7 @@ Source: https://www.click2call.com.au/help/remote-call-back-and-dial-tone
 
 Remote dial tone and remote call back let you make calls through your Click2Call number from another phone, such as your mobile. The person you call sees your business number, and the call is charged to your Click2Call account at its normal rates instead of your mobile plan.
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
 ### Remote dial tone
 
@@ -5693,7 +5303,7 @@ The call you make into your business number is an ordinary call on your mobile p
 
 #### Is it the right tool?
 
-If you have mobile data, the Basic Edition app is usually simpler. It makes calls that show your business number with no PIN or second dial. See [Setting up the apps](https://www.click2call.com.au/help/how-to-set-up-softphone). Remote dial tone earns its place when data is poor, such as on a rural job site, or when you're using a phone that doesn't have the app.
+If you have mobile data, the [Click2Call app](https://www.click2call.com.au/help/how-to-set-up-softphone) is usually simpler. It makes calls that show your business number with no PIN or second dial. Remote dial tone earns its place when data is poor, such as on a rural job site, or when you're using a phone that doesn't have the app.
 
 ### Remote call back
 
@@ -6830,7 +6440,7 @@ Dial ***58** from any phone on your account to record your unavailable greeting,
 
 **Good to know:** During work hours, a diverted call that rings out is answered by your mobile’s own voicemail, not Click2Call’s. If you would rather always use Click2Call voicemail, use [Simultaneous Ring](https://www.click2call.com.au/help/how-to-create-ring-group) instead of Forward Always.
 
-**What forwarding costs:** a forwarded call leaves our platform, so the leg out to your mobile is billed as an outbound call from the number that forwards it. On a Business Line number it uses that number’s 300 included minutes first, then 20c a minute to mobiles; a Business Number has no included minutes, so it is charged per minute from the start. Calls you answer in the [Basic Edition app](https://www.click2call.com.au/help/how-to-set-up-softphone) or the [Web Phone](https://www.click2call.com.au/help/web-phone) instead don’t use minutes at all. See [why your included minutes may not be used](https://www.click2call.com.au/help/why-included-minutes-are-not-being-used).
+**What forwarding costs:** a forwarded call leaves our platform, so the leg out to your mobile is billed as an outbound call from the number that forwards it. On a Business Line number it uses that number’s 300 included minutes first, then 20c a minute to mobiles; a Business Number has no included minutes, so it is charged per minute from the start. Calls you answer in the [Click2Call app](https://www.click2call.com.au/help/how-to-set-up-softphone) or the [Web Phone](https://www.click2call.com.au/help/web-phone) instead don’t use minutes at all. See [why your included minutes may not be used](https://www.click2call.com.au/help/why-included-minutes-are-not-being-used).
 
 ### Knowing a call was forwarded from your business number
 
@@ -7022,7 +6632,7 @@ Source: https://www.click2call.com.au/help/why-included-minutes-are-not-being-us
 
 A common surprise on the first bill: your plan includes minutes, but calls are still being charged while the allowance sits barely touched. Almost always this is one thing, and it is easy to check.
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
 ### Minutes belong to a number, not to your account
 
@@ -7056,7 +6666,7 @@ When an incoming call is diverted out to another number such as a mobile, the ou
 
 The fix is to set the divert on the number that holds the minutes, so the leg is billed there and draws on the allowance.
 
-Keep in mind that a forward always costs something. The call leaves our platform, so the leg out to the mobile is billed as an outbound call from the line that forwards it. On a Business Line it comes out of the 300 minutes first, then costs 20c a minute. Calls you answer on Click2Call itself, in the Basic Edition app, the Web Phone, a softphone or a desk phone, don't use minutes or credit at all. If most of your calls are answered away from the office, answering them in the app instead of forwarding is usually the cheaper fix. See [forwarding calls to your mobile](https://www.click2call.com.au/help/how-to-forward-calls-to-mobile) for both set-ups.
+Keep in mind that a forward always costs something. The call leaves our platform, so the leg out to the mobile is billed as an outbound call from the line that forwards it. On a Business Line it comes out of the 300 minutes first, then costs 20c a minute. Calls you answer on Click2Call itself, in the [Click2Call app](https://www.click2call.com.au/help/how-to-set-up-softphone), the Web Phone, a softphone or a desk phone, don't use minutes or credit at all. If most of your calls are answered away from the office, answering them in the app instead of forwarding is usually the cheaper fix. See [forwarding calls to your mobile](https://www.click2call.com.au/help/how-to-forward-calls-to-mobile) for both set-ups.
 
 ### Other ways to fix it
 

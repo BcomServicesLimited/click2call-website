@@ -103,7 +103,7 @@ var HELP_ARTICLES = [
   {
     url:      "/help/which-phones-can-i-use",
     title:    "Which Phones Can I Use? (And Alarm Systems)",
-    desc:     "Click2Call works with IP desk phones, the Web Phone in your computer's browser, the Basic Edition app on your mobile, and ordinary analogue phones through an adaptor. Back-to-base alarm.",
+    desc:     "Click2Call works with IP desk phones, the Web Phone in your computer's browser, the Click2Call app on your mobile, and ordinary analogue phones through an adaptor. Back-to-base alarm.",
     tags:     "which phones compatible desk phone existing phone analogue ata alarm system",
     category: "devices",
     readTime: "2 min read",
@@ -144,22 +144,12 @@ var HELP_ARTICLES = [
     pinned:   false
   },
 
-  {
-    url:      "/help/secure-voip-windows-tips",
-    title:    "Secure VoIP on Windows: Clean Reinstall, Default Calling App and Linux",
-    desc:     "This guide covers three things for the Secure VoIP Micro Edition app on Windows. You can reinstall it cleanly, make it open when you click a phone number.",
-    tags:     "secure voip windows reinstall uninstall appdata default calling app tel callto linux wine",
-    category: "devices",
-    readTime: "2 min read",
-    featured: true,
-    pinned:   false
-  },
 
   {
     url:      "/help/call-parking-pickup-transfers",
     title:    "Parking, Picking Up and Transferring Calls",
-    desc:     "Park a call and pick it up on another phone, answer a colleague's ringing phone, and transfer calls from desk phones, the Basic Edition app or Windows.",
-    tags:     "call park parking *07 *17 pickup *88 *89 transfer attended blind #0 ## recall secure voip app micro edition iphone android windows",
+    desc:     "Park a call and pick it up on another phone, answer a colleague's ringing phone, and transfer calls from desk phones, the Click2Call app or the Web Phone.",
+    tags:     "call park parking *07 *17 pickup *88 *89 transfer attended blind #0 ## recall click2call app transfer now talk first iphone android web phone",
     category: "call-flows",
     readTime: "4 min read",
     featured: true,
@@ -521,8 +511,8 @@ var HELP_ARTICLES = [
   {
     url:      "/help/softphone-setup-and-troubleshooting",
     title:    "Setting Up a Softphone and Fixing Registration Problems",
-    desc:     "Softphones that work with Click2Call, where your SIP credentials are, why iPhone and Android apps miss calls when closed, and how to check registration.",
-    tags:     "softphone registration registered not registering sip credentials line password line manager tls tcp udp iphone ios background push notifications app closed groundwire linphone zoiper microsip troubleshooting offline no registration recorded your services not registered dashboard secure voip android battery optimisation missed calls notification",
+    desc:     "Softphones that work with Click2Call, where your SIP credentials are, what to check when the app misses calls when closed, and how to check registration.",
+    tags:     "softphone registration registered not registering sip credentials line password line manager tls tcp udp iphone ios background push notifications app closed groundwire zoiper microsip troubleshooting offline no registration recorded your services not registered dashboard click2call app ring when the app is closed test ringing android battery optimisation missed calls notification",
     category: "devices",
     readTime: "8 min read",
     featured: true,
@@ -701,9 +691,9 @@ var HELP_ARTICLES = [
 
   {
     url:      "/help/how-to-set-up-softphone",
-    title:    "Setting Up a Softphone or Mobile App",
-    desc:     "How to install and configure the softphone app on your PC or mobile device.",
-    tags:     "softphone mobile app ios android pc desktop download install app iphone android securevoip mobile phone qr code login sip overseas remote staff philippines offshore abroad travelling",
+    title:    "Setting Up a Softphone: the Click2Call App and Web Phone",
+    desc:     "Set up the Click2Call app on iPhone or Android with a QR code, or the Web Phone on a Windows PC or Mac with nothing to install.",
+    tags:     "softphone mobile app ios android pc desktop download install app iphone android click2call app web phone mobile phone qr code login sip overseas remote staff philippines offshore abroad travelling",
     category: "devices",
     readTime: "3 min read",
     featured: true,
@@ -720,16 +710,6 @@ var HELP_ARTICLES = [
     pinned:   false
   },
 
-  {
-    url:      "/help/how-to-set-up-linphone",
-    title:    "Setting Up Linphone (Free Third-Party Softphone)",
-    desc:     "How to download and configure Linphone on iPhone, Android, Windows, or Mac as a free SIP softphone with Click2Call.",
-    tags:     "linphone softphone sip third party free ios android windows mac troubleshooting testing",
-    category: "devices",
-    readTime: "10 min read",
-    featured: true,
-    pinned:   false
-  },
 
   /* ── Call Flows & Routing ── */
   {
