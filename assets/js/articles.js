@@ -681,10 +681,20 @@ var HELP_ARTICLES = [
   {
     url:      "/help/iphone-app",
     title:    "Click2Call iPhone App: Your Business Number on Your iPhone",
-    desc:     "Set up the Click2Call iPhone app: sign in with a QR code, calls that ring when the app is closed, several lines, transfers, Do not disturb, limitations and troubleshooting.",
-    tags:     "iphone app ios app mobile app app store download install click2call app business number on mobile second number softphone callkit ring when closed locked push notifications qr code sign in several lines extension transfer call waiting do not disturb test ringing bluetooth carplay airpods missed call android app",
+    desc:     "Set up the Click2Call iPhone app: sign in with a QR code, calls that ring when the app is closed, several lines, hold, transfer and call waiting, Do not disturb, limitations and troubleshooting.",
+    tags:     "iphone app ios app mobile app app store download install click2call app business number on mobile second number softphone callkit ring when closed locked push notifications qr code sign in several lines extension hold resume mute speaker keypad transfer talk first call waiting swap do not disturb test ringing bluetooth carplay airpods missed call android app",
     category: "devices",
     readTime: "7 min read",
+    featured: true,
+    pinned:   false
+  },
+  {
+    url:      "/help/android-app",
+    title:    "Click2Call Android App: Your Business Number on Your Android Phone",
+    desc:     "Set up the Click2Call Android app: sign in with a QR code, calls that ring when the app is closed, hold, transfer and call waiting, several lines, Do not disturb and troubleshooting.",
+    tags:     "android app google play mobile app samsung pixel download install click2call app business number on mobile second number softphone ring when closed locked full screen notifications qr code sign in several lines extension hold resume mute speaker keypad transfer talk first call waiting swap do not disturb test ringing battery sleeping apps missed call iphone app",
+    category: "devices",
+    readTime: "8 min read",
     featured: true,
     pinned:   false
   },

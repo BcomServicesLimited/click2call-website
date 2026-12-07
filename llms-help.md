@@ -4241,16 +4241,16 @@ The Web Phone also looks after itself. It reconnects as soon as your internet co
 
 Source: https://www.click2call.com.au/help/iphone-app
 
-The Click2Call iPhone app puts your Click2Call business number on your iPhone. Calls ring like normal phone calls, even when the app is closed or the phone is locked, and they show in your iPhone's Recents. Your personal mobile number stays private. The app is free with any Click2Call number. This guide covers signing in, every feature, several lines on one iPhone, and what to check if calls don't ring. On a computer, use the [Click2Call Web Phone](https://www.click2call.com.au/help/web-phone) instead.
+The Click2Call iPhone app puts your Click2Call business number on your iPhone. Calls ring like normal phone calls, even when the app is closed or the phone is locked, and they show in your iPhone's Recents. Your personal mobile number stays private. The app is free with any Click2Call number. This guide covers signing in, how to hold and transfer calls, several lines on one iPhone, and what to check if calls don't ring. On a computer, use the [Click2Call Web Phone](https://www.click2call.com.au/help/web-phone) instead.
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
 Download on the App Store
-On Android? Get it on Google Play
+[On Android? See the Android app guide](https://www.click2call.com.au/help/android-app)
 
 ### What you need
 
-- **An iPhone with iOS 16 or later.** On an Android phone, get the app from Google Play. On an iPad or a computer, use the [Web Phone](https://www.click2call.com.au/help/web-phone).
+- **An iPhone with iOS 16 or later.** On an Android phone, use the [Click2Call Android app](https://www.click2call.com.au/help/android-app). On an iPad or a computer, use the [Web Phone](https://www.click2call.com.au/help/web-phone).
 
 - **Your line's QR code, or its SIP username and password.** Both are on the line's page in the portal under **Voice → Line Manager**. The username is your number starting with 61 and no plus (for example 61712345678), or an extension line ID (for example 832800190000). See [account and line passwords](https://www.click2call.com.au/help/account-and-line-passwords) if you need to reset it.
 
@@ -4310,15 +4310,49 @@ Open **Settings** in the app and check **Ring when the app is closed** is on. Th
 
 - **The app's own Recents tab** lists the calls made and received in the app on this iPhone.
 
-### During a call
+### Using the app on a call
 
-- **Mute, hold and keypad tones** for phone menus (press 1 for…).
+While you are on a call the app shows five round buttons: **Mute**, **Keypad**, **Speaker**, **Hold** and **Transfer**, with the red button underneath to hang up.
 
-- **Earpiece, speaker, AirPods, Bluetooth and CarPlay,** switched the same way as any iPhone call.
+#### Mute
 
-- **Call waiting:** answer a second call and tap **Swap** to move between them.
+Tap **Mute** and the other person can't hear you. You can still hear them. Tap it again to speak.
 
-- **Transfer:** tap **Transfer now** to send the caller straight to another number, or **Talk first** to speak to the other person before you hand the caller over.
+#### Put a call on hold
+
+- Tap **Hold**. The caller is put on hold and neither of you can hear the other.
+
+- The button changes to **Resume**. Tap it to go back to the caller.
+
+A call stays on hold until you resume it or the caller hangs up, so don't leave a caller holding for long.
+
+#### Press keys for a phone menu
+
+When a recorded menu asks you to "press 1 for…", tap **Keypad** and press the number. Tap **Hide keypad** to get the call buttons back.
+
+#### Speaker and headsets
+
+Tap **Speaker** to switch between the earpiece and the loudspeaker. AirPods, Bluetooth headsets and CarPlay work the same way as on any iPhone call.
+
+#### Transfer a call
+
+Tap **Transfer**, type the number or extension to send the caller to, then choose one of two ways:
+
+- **Transfer now:** the caller goes straight to the other number and your call ends. Use it when you don't need to speak to the other person first.
+
+- **Talk first:** your caller is put on hold and the app rings the other person. Tell them who is calling, then tap the green **Complete transfer** button to hand the caller over. Your part of the call ends and the two of them are connected.
+
+If the other person can't take the call, hang up on them and you are back with your caller. If a transfer can't be completed the app shows "Transfer failed — still connected" and you keep the caller. For more on transfers from any phone, see [call parking, pickup and transfers](https://www.click2call.com.au/help/call-parking-pickup-transfers).
+
+#### Answer a second call (call waiting)
+
+- When another call comes in while you are talking, tap **Answer**. The first caller is put on hold automatically. Tap **Decline** instead and the new caller goes to voicemail.
+
+- The call on hold shows in a strip near the top of the screen. Tap **Swap** to move between the two callers.
+
+- Tap the red button on the strip to end the held call, or the large red button to end the call you are on.
+
+You can have two calls at a time on the iPhone: one you are talking to and one on hold.
 
 - **Calls stay connected when you change networks,** for example when you walk out of the office and the iPhone moves from Wi-Fi to mobile data.
 
@@ -4348,7 +4382,7 @@ Turn on **Do not disturb** in Settings and this iPhone stops ringing. Your other
 
 - **Not for emergency calls.** Don't use the app for 000. Always call 000 from your iPhone's normal phone.
 
-- **Android phones.** The Click2Call app is also on Google Play and signs in the same way. iPad users can use the [Web Phone](https://www.click2call.com.au/help/web-phone).
+- **This guide is for iPhone.** On an Android phone, follow the [Android app guide](https://www.click2call.com.au/help/android-app). iPad users can use the [Web Phone](https://www.click2call.com.au/help/web-phone).
 
 - **It needs an internet connection.** With no Wi-Fi or mobile data, calls can't reach the iPhone. Set up [Forward on No Answer](https://www.click2call.com.au/help/how-to-forward-calls-to-mobile) as a backup if you're often out of coverage.
 
@@ -4389,6 +4423,193 @@ Turn on **Do not disturb** in Settings and this iPhone stops ringing. Your other
 - Your line's password is kept in the iPhone Keychain on this iPhone. Our servers never store the password itself, only an encrypted one-way fingerprint of it, used to keep your line signed in.
 
 - Call audio is encrypted between your iPhone and our call servers in Sydney.
+
+- The app doesn't record calls, has no advertising, and contains no third-party analytics or tracking.
+
+- The camera is used only to scan your line's QR code, and the picture isn't kept.
+
+## Click2Call Android App: Your Business Number on Your Android Phone
+
+Source: https://www.click2call.com.au/help/android-app
+
+The Click2Call Android app puts your Click2Call business number on your Android phone. Calls ring on a full-screen call display, even when the app is closed or the phone is locked. Your personal mobile number stays private. The app is free with any Click2Call number. This guide covers signing in, how to hold and transfer calls, several lines on one phone, and what to check if calls don't ring. On an iPhone, see the [iPhone app guide](https://www.click2call.com.au/help/iphone-app). On a computer, use the [Click2Call Web Phone](https://www.click2call.com.au/help/web-phone) instead.
+
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
+
+Get it on Google Play
+[On iPhone? See the iPhone app guide](https://www.click2call.com.au/help/iphone-app)
+
+### What you need
+
+- **An Android phone with Google Play.** On an iPhone, use the [Click2Call iPhone app](https://www.click2call.com.au/help/iphone-app). On a tablet or a computer, use the [Web Phone](https://www.click2call.com.au/help/web-phone).
+
+- **Your line's QR code, or its SIP username and password.** Both are on the line's page in the portal under **Voice → Line Manager**. The username is your number starting with 61 and no plus (for example 61712345678), or an extension line ID (for example 832800190000). See [account and line passwords](https://www.click2call.com.au/help/account-and-line-passwords) if you need to reset it.
+
+- **Wi-Fi or mobile data.** NBN, office Wi-Fi or a good 4G/5G signal all work.
+
+**Cost:** the app is free. Calls are billed exactly like calls from any other device on your line, and incoming calls are free. The app uses a small amount of mobile data on calls when you're not on Wi-Fi.
+
+### Signing in
+
+1
+
+#### Install Click2Call from Google Play
+
+Open Click2Call on Google Play, or search Google Play for **Click2Call**, and tap Install.
+
+2
+
+#### Tap Scan QR code
+
+On your computer, open the portal, go to **Voice → Line Manager** and open the line's page. In the app, tap **Scan QR code**, allow the camera when Android asks, and point the phone at the QR code. The app reads your login and signs in, with nothing to type. Scan it from inside the app: the phone's own camera app won't sign you in. Or tap **or sign in with your SIP login** and type the username and password exactly as Line Manager shows them. The QR code contains your line's password, so don't share a screenshot of it.
+
+3
+
+#### Allow notifications, the microphone and full-screen calls
+
+Android asks to let Click2Call send notifications (so calls can ring) and use the microphone (for calls). Choose **Allow** for both. The microphone question may not appear until your first call. On newer versions of Android, the app also opens a settings page for full-screen notifications: turn it on for Click2Call, so an incoming call fills the screen on a locked phone.
+
+4
+
+#### Check it rings with the app closed
+
+Open **Settings** in the app and check **Ring when the app is closed** is on. Then tap **Test ringing**, lock the phone or swipe the app away, and wait: a test call rings within about 10 seconds. If it rings, you're set up.
+
+### Taking calls
+
+- **Calls ring on a full-screen call display** with Answer and Decline, including on a locked phone. This works when the app is open, in the background, or closed.
+
+- **Decline sends the caller straight to voicemail** (or to your forward rules).
+
+- **Answering on another phone stops this phone ringing.** If someone answers on a desk phone or the [Web Phone](https://www.click2call.com.au/help/web-phone) first, your Android phone stops ringing.
+
+- **A missed call leaves a notification,** so you can see who rang.
+
+### Making calls
+
+- **Keypad:** type the number and press the green call button. Your business number shows as the caller ID, not your mobile.
+
+- **Pick a contact:** opens your phone's own contact list. Only the number you choose is passed to the app. Your contacts are never copied or uploaded.
+
+- **Choose the line:** with several lines, tap **Call from** to pick which number the call comes from.
+
+- **Recents:** the app's Recents tab lists the calls made and received in the app on this phone. Tap one to call back.
+
+### Using the app on a call
+
+While you are on a call the app shows five round buttons: **Mute**, **Keypad**, **Speaker**, **Hold** and **Transfer**, with the red button underneath to hang up.
+
+#### Mute
+
+Tap **Mute** and the other person can't hear you. You can still hear them. Tap it again to speak.
+
+#### Put a call on hold
+
+- Tap **Hold**. The caller is put on hold and neither of you can hear the other.
+
+- The button changes to **Resume**. Tap it to go back to the caller.
+
+A call stays on hold until you resume it or the caller hangs up, so don't leave a caller holding for long.
+
+#### Press keys for a phone menu
+
+When a recorded menu asks you to "press 1 for…", tap **Keypad** and press the number. Tap **Hide keypad** to get the call buttons back.
+
+#### Speaker and headsets
+
+Tap **Speaker** to switch between the earpiece and the loudspeaker.
+
+#### Transfer a call
+
+Tap **Transfer**, type the number or extension to send the caller to, then choose one of two ways:
+
+- **Transfer now:** the caller goes straight to the other number and your call ends. Use it when you don't need to speak to the other person first.
+
+- **Talk first:** your caller is put on hold and the app rings the other person. Tell them who is calling, then tap the green **Complete transfer** button to hand the caller over. Your part of the call ends and the two of them are connected.
+
+If the other person can't take the call, hang up on them and you are back with your caller. If a transfer can't be completed the app shows "Transfer failed — still connected" and you keep the caller. For more on transfers from any phone, see [call parking, pickup and transfers](https://www.click2call.com.au/help/call-parking-pickup-transfers).
+
+#### Answer a second call (call waiting)
+
+- When another call comes in while you are talking, tap **Answer**. The first caller is put on hold automatically. Tap **Decline** instead and the new caller goes to voicemail.
+
+- The call on hold shows in a strip near the top of the screen. Tap **Swap** to move between the two callers.
+
+- Tap the red button on the strip to end the held call, or the large red button to end the call you are on.
+
+You can have two calls at a time on the phone: one you are talking to and one on hold.
+
+### Several lines on one phone
+
+You can add each of your Click2Call lines or extensions to the same app, for example your main number and your 1300 line. Open **Settings**, tap **Add a line** and scan that line's QR code. All your lines ring the same phone. Tap a line in Settings to:
+
+- **Call from this line:** make it the number your calls go out from.
+
+- **Ring on this phone:** turn a line off on this phone without removing it.
+
+- **Update password:** after you change the line's password in Line Manager, enter the new one here (or scan the new QR code).
+
+- **Remove line:** signs the line out of this phone and removes its saved login.
+
+### Do not disturb
+
+Turn on **Do not disturb** in the app's Settings and this phone stops ringing. Your other phones on the line, such as a desk phone or the Web Phone, keep ringing. If nobody answers, the caller goes to your voicemail or forward rules as usual. To stop calls on every device after hours, set up [business hours](https://www.click2call.com.au/help/how-to-configure-business-hours) on your number instead.
+
+### Recommended setups
+
+- **On the road:** the Android app on your phone, and the [Web Phone](https://www.click2call.com.au/help/web-phone) on your computer at your desk. Both ring together, and answering on one stops the other.
+
+- **Solo operator:** the Android app on your phone, with [voicemail to email](https://www.click2call.com.au/help/how-to-set-up-voicemail) for calls you can't take.
+
+- **Team:** give each person their own [extension](https://www.click2call.com.au/help/how-to-add-extension), and add it to their phone with its QR code.
+
+### Limitations
+
+- **Not for emergency calls.** Don't use the app for 000. Always call 000 from your mobile's normal phone.
+
+- **This guide is for Android.** On an iPhone, follow the [iPhone app guide](https://www.click2call.com.au/help/iphone-app). On a tablet or computer, use the [Web Phone](https://www.click2call.com.au/help/web-phone).
+
+- **It needs an internet connection.** With no Wi-Fi or mobile data, calls can't reach the phone. Set up [Forward on No Answer](https://www.click2call.com.au/help/how-to-forward-calls-to-mobile) as a backup if you're often out of coverage.
+
+- **Call quality depends on your connection.** On a very weak mobile signal, audio can break up. Good Wi-Fi or 4G/5G gives the clearest calls, and our [call quality guide](https://www.click2call.com.au/help/call-quality-and-starlink) has more tips.
+
+- **No voicemail, SMS or video in the app.** Voicemail still works as normal on your line and is emailed to you if you've set up [voicemail to email](https://www.click2call.com.au/help/how-to-set-up-voicemail).
+
+- **Recents is per device.** The app's Recents tab shows calls on this phone only. Your full call history is in the portal.
+
+### Help and diagnostics
+
+- **Check microphone** in Settings tests your microphone before a call.
+
+- **Test ringing** rings the phone with a test call, so you can check it rings when locked or closed.
+
+- **Report a problem** sends your message and this phone's recent call and connection events straight to Click2Call support. We reply by email.
+
+- **Send diagnostics to support** (on by default) sends the app's call and connection events to our support team as they happen, so we can fix a problem without asking you to repeat it. Other people's numbers are cut to their last three digits. It never includes call audio or passwords, and it's deleted after 30 days. You can turn it off in Settings at any time. See our [privacy policy](https://www.click2call.com.au/privacy/#phone-apps).
+
+### Troubleshooting
+
+| What you see | What to do |
+
+| The login isn't accepted | Scan the QR code again from Line Manager, or check the username is digits only with no plus or spaces. The password is the line's SIP password, not your portal login. If you changed it recently, tap the line in Settings and choose Update password. |
+
+| Calls don't ring when the app is closed | In the app, check Ring when the app is closed is on, the line's Ring on this phone is on, and Do not disturb is off. Then tap Test ringing. If the test doesn't ring, open your phone's Settings → Apps → Click2Call and check notifications are allowed and battery use isn't restricted. On a Samsung phone, also check Click2Call isn't in the Sleeping or Deep sleeping apps list. Also check no Forward Always rule is active on your line. |
+
+| A call rings but doesn't fill the screen on a locked phone | Open your phone's Settings → Apps → Click2Call → Notifications and allow full-screen notifications. |
+
+| It rings with no sound | Check the phone's ring volume and that it isn't on silent or vibrate. If your phone's own Do Not Disturb mode is on, allow calls from Click2Call or turn it off. |
+
+| "Missed call: couldn't connect" | The call rang but the phone couldn't reach our servers in time, usually because of a weak signal or Wi-Fi that needs a sign-in page. Move to a better connection. If it keeps happening, use Report a problem. |
+
+| "Missed call from … They hung up before you answered" | Nothing is wrong. The caller hung up just as the call reached your phone, so there was nothing left to answer. |
+
+| You can't hear the caller, or they can't hear you | Check you're not on mute and whether Speaker is on. Tap Check microphone in the app's Settings, and make sure the microphone is allowed in your phone's Settings → Apps → Click2Call → Permissions. |
+
+### Privacy and security
+
+- Your line's password is kept encrypted on this phone. Our servers never store the password itself, only an encrypted one-way fingerprint of it, used to keep your line signed in.
+
+- Call audio is encrypted between your phone and our call servers in Sydney.
 
 - The app doesn't record calls, has no advertising, and contains no third-party analytics or tracking.
 
