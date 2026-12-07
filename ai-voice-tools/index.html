@@ -9,7 +9,6 @@
 <title>Best AI Voice Tools for Business Australia | Click2Call</title>
 <meta content="Every call transcribed, summarised and scored for sentiment, automatically. Included with every Click2Call plan at $25 a line a month ex GST." name="description"/>
 <link as="image" href="/assets/images/click2call_header_logo_clear.webp" rel="preload"/>
-<link as="image" href="/assets/images/ai_voice_tools_hero.webp" rel="preload"/>
 <link rel="canonical" href="https://www.click2call.com.au/ai-voice-tools/" />
 <link rel="stylesheet" href="/assets/css/tailwind.css?v=ebca40cd3e">
 <link href="/assets/css/brand.css?v=231a2ff785" rel="stylesheet"/>
@@ -456,27 +455,69 @@
 }());
 </script>
 <!-- =================== END HEADER =================== -->
-<!-- =================== HERO =================== -->
-<div class="relative bg-gray-900">
-<div class="absolute inset-0">
-<img alt="AI call analytics dashboard on a laptop screen" class="w-full h-full object-cover" fetchpriority="high" src="/assets/images/ai_voice_tools_hero.webp" width="1920" height="1071">
-<div aria-hidden="true" class="absolute inset-0" style="background: linear-gradient(135deg, rgba(17,24,39,0.80) 0%, rgba(17,24,39,0.55) 100%);"></div>
+<!-- =================== HERO + WHICH AI =================== -->
+<div class="bg-white border-b border-gray-100">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-12">
+<h1 class="text-3xl font-extrabold tracking-tight text-brand-charcoal sm:text-4xl lg:text-5xl" id="speakable-headline">Know Exactly What Happened on Every Call</h1>
+<p class="mt-4 max-w-3xl text-lg text-gray-600" id="speakable-summary">Click2Call transcribes every recorded call, writes a plain-English summary and shows how the conversation went, free with every account. Three AI tools also answer calls, each with its own job.</p>
+<div class="mt-6 flex flex-col sm:flex-row sm:items-center gap-3">
+<a class="inline-flex items-center justify-center px-6 py-3 text-base font-bold rounded-xl text-white" href="https://portal.click2call.com.au/join/?src=ai-voice-tools-hero" rel="nofollow noopener noreferrer" style="background-color: #2E7A3A;" target="_blank" onclick="gtag('event', 'begin_free_trial', {'event_category': 'CTA', 'event_label': 'Free Trial Signup - ai-voice-tools-hero'});">Start free trial</a>
+<a class="inline-flex items-center justify-center px-6 py-3 text-base font-bold rounded-xl border border-gray-300 text-brand-charcoal hover:bg-gray-50" href="/pricing/" onclick="gtag('event', 'view_pricing_click', {'event_category': 'CTA', 'event_label': 'See Pricing'});">See pricing</a>
+<p class="text-sm text-gray-500">7 days free, no card needed. Prices ex GST.</p>
 </div>
-<div class="relative max-w-7xl mx-auto py-24 px-4 sm:py-32 sm:px-6 lg:px-8 text-center">
-<div class="bg-green-600/10 backdrop-blur-sm inline-block rounded-full px-3 py-1 text-sm font-semibold text-green-300 leading-6 mb-4">
-            Australian-hosted · Built into your phone system
-        </div>
-<h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl" id="speakable-headline">Know Exactly What Happened <br/>on Every Call</h1>
-<p class="mt-6 max-w-3xl mx-auto text-xl text-gray-300" id="speakable-summary">Stop re-listening to recordings. Click2Call automatically transcribes every recorded call, writes you a plain-English summary, and shows you how the conversation went — all inside your portal. Free with every account.</p>
-<div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
-<a class="inline-flex items-center justify-center px-8 py-4 text-base font-bold rounded-xl text-white shadow-lg transition-all duration-150 hover:scale-105" href="https://portal.click2call.com.au/join/?src=ai-voice-tools-hero" rel="nofollow noopener noreferrer" style="background-color: #2E7A3A;" target="_blank" onclick="gtag('event', 'begin_free_trial', {'event_category': 'CTA', 'event_label': 'Free Trial Signup - ai-voice-tools-hero'});">
-          Start Free Trial
-          <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M13 7l5 5m0 0l-5 5m5-5H6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-</a>
-<a class="inline-flex items-center justify-center px-8 py-4 text-base font-bold rounded-xl border-2 border-white/50 text-white hover:bg-white/10 transition-all duration-150" href="/pricing/" onclick="gtag('event', 'view_pricing_click', {'event_category': 'CTA', 'event_label': 'See Pricing'});">
-          See Pricing
-        </a>
+<h2 class="mt-8 text-xl font-bold text-brand-charcoal">Three AI tools answer calls. Which one do you need?</h2>
+<style>
+.ai-pick{width:100%;border-collapse:collapse;text-align:left;font-size:.875rem;line-height:1.45}
+.ai-pick th{font-size:.75rem;font-weight:600;color:#4b5563;padding:.6rem .75rem;border-bottom:2px solid #e5e7eb;vertical-align:bottom}
+.ai-pick td{padding:.85rem .75rem;border-bottom:1px solid #e5e7eb;vertical-align:top;color:#4b5563}
+.ai-pick tbody tr:last-child td{border-bottom:0}
+.ai-pick .job{color:#1f2937;font-weight:600;font-size:.95rem}
+.ai-pick .tool{display:block;margin-top:.15rem;color:#2E7A3A;font-weight:700}
+.ai-pick .tag{font-weight:400;color:#6b7280}
+.ai-pick .lbl{display:none}
+.ai-pick q{quotes:"\201C" "\201D"}
+@media (max-width:767px){
+.ai-pick thead{display:none}
+.ai-pick,.ai-pick tbody,.ai-pick tr,.ai-pick td{display:block;width:100%}
+.ai-pick tr{border-bottom:1px solid #e5e7eb;padding:.9rem 0}
+.ai-pick tbody tr:last-child{border-bottom:0}
+.ai-pick td{border:0;padding:.3rem 0}
+.ai-pick .lbl{display:block;font-size:.75rem;font-weight:600;color:#6b7280}
+}
+</style>
+<div class="mt-4 rounded-xl border border-gray-200 bg-white px-4 sm:px-6 py-2" id="which-ai">
+<table class="ai-pick">
+<caption class="sr-only">Which Click2Call AI tool does which job, with an example of each</caption>
+<thead><tr>
+<th scope="col" style="width:19%">If you want to&hellip;</th>
+<th scope="col" style="width:27%">What the caller hears <span class="tag">&middot; Example</span></th>
+<th scope="col" style="width:27%">What you receive <span class="tag">&middot; Example</span></th>
+<th scope="col" style="width:27%">Plan and timing</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><span class="job">Put callers through to the right person</span><span class="tool">AI Receptionist</span><a class="text-[#2E7A3A] hover:underline text-xs" href="/help/how-to-set-up-ai-receptionist">Set-up guide &rarr;</a></td>
+<td><span class="lbl">What the caller hears &middot; Example</span><q>Thanks for calling. Please say the name of the department you need, such as Sales, Support or Accounts.</q> The caller says <q>It&rsquo;s about my invoice</q> and is put through to Accounts.</td>
+<td><span class="lbl">What you receive &middot; Example</span>The live call, at the extension, number or ring group you chose for Accounts. A person answers it. If nothing matches, the call goes to the default route you set.</td>
+<td><span class="lbl">Plan and timing</span>Included at no extra cost on every plan. It routes during the call; you set how long it waits if the caller says nothing.</td>
+</tr>
+<tr>
+<td><span class="job">Take a message or book a time when nobody answers</span><span class="tool">Answer Agent</span><a class="text-[#2E7A3A] hover:underline text-xs" href="/help/how-to-set-up-answer-agent">Set-up guide &rarr;</a></td>
+<td><span class="lbl">What the caller hears &middot; Example</span>Your phone rings first. Then: <q>Hi, you&rsquo;ve reached [your business]. No one can get to the phone just now. Can I take your name, best number and what you need?</q> It waits for each answer and can read them back. With booking on, it offers a time.</td>
+<td><span class="lbl">What you receive &middot; Example</span>An email with the caller&rsquo;s name, number and message, a summary and the transcript. The call is also listed under AI &rarr; Recordings, and <a class="text-[#2E7A3A] hover:underline" href="/help/ai-appointment-booking">bookings</a> go in its calendar.</td>
+<td><span class="lbl">Plan and timing</span>Included at no extra cost on every plan. Your phone rings for 20 seconds first (the default; you set it). The email follows the call; no delivery time is promised.</td>
+</tr>
+<tr>
+<td><span class="job">Answer callers&rsquo; questions in a conversation</span><span class="tool">AI Agent</span><a class="text-[#2E7A3A] hover:underline text-xs" href="/help/how-to-set-up-ai-agents">Set-up guide &rarr;</a></td>
+<td><span class="lbl">What the caller hears &middot; Example</span><q>Hi, thanks for calling. How can I help you today?</q> The caller asks <q>Are you open Saturday?</q> and is told the Saturday hours from your business profile. If they ask for a person, it can put them through.</td>
+<td><span class="lbl">What you receive &middot; Example</span>A call only when a caller asks for a person and you have set where to send them. If the line is recorded, the transcript and summary are under AI &rarr; Recordings.</td>
+<td><span class="lbl">Plan and timing</span>Included at no extra cost on every plan. On at all times or only the hours you set. Transcripts take several hours on the included tier and usually minutes with <a class="text-[#2E7A3A] hover:underline" href="/help/ai-settings-free-vs-premium#free-vs-premium">AI Premium</a> ($10 + GST per billing cycle); neither is a guarantee.</td>
+</tr>
+</tbody>
+</table>
 </div>
+<p class="mt-3 text-sm text-gray-500">The examples are written from the set-up guides to show how each tool behaves. They are not recordings of real calls, and the wording is whatever you set in the portal. All three are Click2Call&rsquo;s own AI. Separate from them, you can connect an AI agent built on another platform, such as OpenAI, ElevenLabs or Vapi, to your number: that provider runs the conversation under its own terms and may process it overseas (see section 5 of the <a class="text-[#2E7A3A] hover:underline" href="/privacy/">privacy policy</a>). <a class="text-[#2E7A3A] hover:underline" href="/help/how-to-connect-ai-voice-agent">Connect your own agent &rarr;</a></p>
+
 </div>
 </div>
 <!-- =================== MAIN CONTENT =================== -->
