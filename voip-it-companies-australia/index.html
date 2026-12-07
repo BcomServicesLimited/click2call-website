@@ -17,7 +17,7 @@
 <meta content="Teams Direct Routing, SIP trunks and Cloud PBX for Australian IT companies and MSPs, with call recording and webhooks for your PSA. $25 a line a month ex GST." name="description"/>
 <!-- Brand CSS -->
 <link href="/assets/css/brand.css?v=231a2ff785" rel="stylesheet"/>
-<link rel="stylesheet" href="/assets/css/tailwind.css?v=ebca40cd3e">
+<link rel="stylesheet" href="/assets/css/tailwind.css?v=0ddab85b06">
 <!-- Google Analytics 4 -->
 <link href="https://www.googletagmanager.com" rel="preconnect"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
@@ -81,14 +81,14 @@
     },
     {
       "@type": "FAQPage",
-      "dateModified": "2026-12-07",
+      "dateModified": "2026-12-08",
       "mainEntity": [
         {
           "@type": "Question",
           "name": "What should clients on Telstra Calling for Office 365 do?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Move to another Teams calling provider before the service is withdrawn from 30 November 2026. Click2Call offers Direct Routing, so users keep calling in Teams. Lodge number ports early: local numbers take 5–10 business days and 1300 or 1800 numbers up to 30 days."
+            "text": "Telstra's customer terms withdrew the service on and from 30 November 2026, unless Telstra told a customer otherwise, so move to another Teams calling provider now and ask Telstra in writing how the numbers are handled until they are ported. Click2Call offers Direct Routing, so users keep calling in Teams. Lodge number ports early: local numbers take 5–10 business days and 1300 or 1800 numbers up to 30 days."
           }
         },
         {
@@ -192,7 +192,7 @@
   "name": "VoIP & Teams Calling for IT Companies | Click2Call",
   "description": "Teams Direct Routing, SIP trunks and Cloud PBX for Australian IT companies and MSPs, with call recording and webhooks for your PSA. $25 a line a month ex GST.",
   "inLanguage": "en-AU",
-  "dateModified": "2026-12-07"
+  "dateModified": "2026-12-08"
 }
 </script>
 </head>
@@ -414,7 +414,7 @@
 <div class="key-takeaways bg-white rounded-2xl border border-gray-200 shadow-sm p-8">
 <h2 class="text-base font-bold uppercase tracking-wide mb-4" style="color:#2E7A3A;">Key Takeaways</h2>
 <ul class="space-y-3 text-gray-700">
-<li class="flex items-start gap-2"><span class="text-[#2E7A3A] font-bold mt-0.5">✓</span><span><strong class="text-gray-900">Telstra Calling for Office 365 ends on 30 November 2026.</strong> Clients still using it need a new Teams calling provider, and number ports take time.</span></li>
+<li class="flex items-start gap-2"><span class="text-[#2E7A3A] font-bold mt-0.5">✓</span><span><strong class="text-gray-900">Telstra Calling for Office 365 was withdrawn on 30 November 2026.</strong> Clients still on it need a new Teams calling provider, and number ports take time.</span></li>
 <li class="flex items-start gap-2"><span class="text-[#2E7A3A] font-bold mt-0.5">✓</span><span><strong class="text-gray-900">Teams calling on real Australian numbers.</strong> Direct Routing connects Teams to Click2Call. You pay Microsoft for Teams Phone Standard and us $25 a line.</span></li>
 <li class="flex items-start gap-2"><span class="text-[#2E7A3A] font-bold mt-0.5">✓</span><span><strong class="text-gray-900">Recording without a Microsoft recording licence.</strong> Calls are recorded on the Click2Call side, with transcripts and summaries.</span></li>
 <li class="flex items-start gap-2"><span class="text-[#2E7A3A] font-bold mt-0.5">✓</span><span><strong class="text-gray-900">SIP trunks for existing PBXs.</strong> 3CX, FreePBX, Asterisk and Yeastar each have a setup guide. A trunk is $50 a month with 500 outbound minutes.</span></li>
@@ -425,9 +425,9 @@
 </section>
 <section aria-label="Telstra Calling" class="bg-white py-16">
 <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-<h2 class="text-3xl font-extrabold text-gray-900 mb-6">Telstra Calling for Office 365 is being withdrawn</h2>
+<h2 class="text-3xl font-extrabold text-gray-900 mb-6">Telstra Calling for Office 365 has been withdrawn</h2>
 <div class="text-gray-600 leading-relaxed space-y-4 max-w-3xl">
-<p>Telstra stopped selling Telstra Calling for Office 365 to new customers on 1 November 2024, and the service is withdrawn from 30 November 2026. If any of your clients still make Teams calls through it, they need a new route to the phone network, and the runway is short.</p>
+<p>Telstra stopped selling Telstra Calling for Office 365 to new customers on 1 November 2024, and under Telstra&rsquo;s customer terms the service was withdrawn on and from 30 November 2026, unless Telstra told a customer otherwise. If any of your clients still make Teams calls through it, they need a new route to the phone network now, and should ask Telstra in writing how their numbers are handled until they are ported.</p>
 <p>Click2Call offers Teams Direct Routing, which keeps calling inside the Teams app your client already uses. Users still make and answer calls in Teams, on desktop and mobile, using an Australian number supplied by Click2Call.</p>
 <p>The slowest part is moving the numbers. <a class="text-[#2E7A3A] hover:underline" href="/business-phone-numbers/#local">Local numbers</a> usually port in 5–10 business days, and <a class="text-[#2E7A3A] hover:underline" href="/1300-numbers/">1300 or 1800 numbers</a> can take up to 30 days. Lodge ports early, keep the existing service active until the numbers arrive, and cut over once the new routing has been tested.</p>
 </div>
@@ -484,6 +484,41 @@
 </ul>
 <div class="text-gray-600 leading-relaxed space-y-4 max-w-3xl mt-6">
 <p>The call setup API can also start calls from your own tools: one web request rings the first number and, when it's answered, dials the second, which is all click-to-dial needs. There are no one-click apps for PSA platforms. Integrations are a small piece of code or a workflow in Zapier or n8n, and they're self-service, which is familiar territory for most IT teams.</p>
+</div>
+<p class="mt-8"><span class="inline-block bg-white border border-gray-200 text-gray-700 text-xs font-bold uppercase tracking-wide px-3 py-1 rounded-full">Example</span></p>
+<p class="mt-3 text-gray-600 leading-relaxed">Here is one support call passing through a small webhook receiver that you write. The client, names, numbers and ticket are made up to show the steps; this isn&rsquo;t a customer&rsquo;s integration.</p>
+<ol class="mt-4 space-y-4">
+<li class="bg-white rounded-2xl border border-gray-200 shadow-sm p-6">
+<p class="text-sm font-bold uppercase tracking-wide mb-2" style="color:#2E7A3A;">1. Ringing</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2">Your receiver looks up the caller</h3>
+<p class="text-gray-600 text-sm leading-relaxed">A client&rsquo;s office manager rings your helpdesk on (07) 5550 8890 from (07) 5550 4417. The ringing event carries both numbers, so your receiver matches the caller to the client, opens a ticket and keeps the call&rsquo;s id on it.</p>
+</li>
+<li class="bg-white rounded-2xl border border-gray-200 shadow-sm p-6">
+<p class="text-sm font-bold uppercase tracking-wide mb-2" style="color:#2E7A3A;">2. Answered</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2">A level 1 tech takes the call</h3>
+<p class="text-gray-600 text-sm leading-relaxed">Recording is on for the helpdesk line, with the recording notice playing to the caller first, and AI transcription is turned on, so the call is transcribed after it ends.</p>
+</li>
+<li class="bg-white rounded-2xl border border-gray-200 shadow-sm p-6">
+<p class="text-sm font-bold uppercase tracking-wide mb-2" style="color:#2E7A3A;">3. A little after the call ends</p>
+<h3 class="text-lg font-bold text-gray-900 mb-2">The summary lands on the ticket</h3>
+<p class="text-gray-600 text-sm leading-relaxed">The aianalysis event arrives with the transcript and call summary. Your receiver finds the ticket by the call&rsquo;s id and attaches both, so the next tech can read what was agreed without asking the client again.</p>
+<div class="mt-4 rounded-xl border border-gray-200 bg-gray-50 p-4 text-sm text-gray-700">
+<p class="text-xs font-bold uppercase tracking-wide text-gray-500 mb-2">Example payload, trimmed</p>
+<pre class="text-xs leading-relaxed whitespace-pre-wrap break-words text-gray-800"><code>{
+  "id": "&hellip;",
+  "type": "received",
+  "state": "aianalysis",
+  "from": "(07) 5550 4417",
+  "to": "(07) 5550 8890",
+  "callsummary": "Printer on level 2 offline since this morning. Client asks for a visit today.",
+  "transcript": "&hellip;"
+}</code></pre>
+<p class="mt-2 text-xs text-gray-500">Field names are from our webhook guide. The exact format of each value is in the webhook documentation in the portal.</p>
+</div>
+</li>
+</ol>
+<div class="text-gray-600 leading-relaxed space-y-4 max-w-3xl mt-6">
+<p>Build it the way the <a class="text-[#2E7A3A] hover:underline" href="/help/webhooks-and-api-during-your-trial">webhook guide</a> describes: answer each request with a 2xx status quickly, skip any id and state pair you have already handled, and test with a real call to your own number.</p>
 </div>
 </div>
 </section>
@@ -596,7 +631,7 @@
 <h2 class="text-3xl font-extrabold text-center text-gray-900 mb-10">IT company phone system FAQs</h2>
 <div class="bg-gray-50 rounded-xl border border-gray-200 mb-3 overflow-hidden">
 <button aria-expanded="false" class="faq-btn w-full text-left px-6 py-4 font-semibold text-gray-900 flex justify-between items-center gap-4" type="button"><span>What should clients on Telstra Calling for Office 365 do?</span><svg aria-hidden="true" class="faq-chevron w-5 h-5 text-gray-400 flex-shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></button>
-<div class="faq-body faq-answer hidden px-6 pb-5 text-gray-600 text-sm leading-relaxed"><p>Move to another Teams calling provider before the service is withdrawn from 30 November 2026. Click2Call offers Direct Routing, so users keep calling in Teams. Lodge number ports early: local numbers take 5–10 business days and 1300 or 1800 numbers up to 30 days.</p></div>
+<div class="faq-body faq-answer hidden px-6 pb-5 text-gray-600 text-sm leading-relaxed"><p>Telstra's customer terms withdrew the service on and from 30 November 2026, unless Telstra told a customer otherwise, so move to another Teams calling provider now and ask Telstra in writing how the numbers are handled until they are ported. Click2Call offers Direct Routing, so users keep calling in Teams. Lodge number ports early: local numbers take 5–10 business days and 1300 or 1800 numbers up to 30 days.</p></div>
 </div>
 <div class="bg-gray-50 rounded-xl border border-gray-200 mb-3 overflow-hidden">
 <button aria-expanded="false" class="faq-btn w-full text-left px-6 py-4 font-semibold text-gray-900 flex justify-between items-center gap-4" type="button"><span>What does Teams calling cost per user?</span><svg aria-hidden="true" class="faq-chevron w-5 h-5 text-gray-400 flex-shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></button>
