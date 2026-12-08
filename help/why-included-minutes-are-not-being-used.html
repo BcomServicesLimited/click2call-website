@@ -30,7 +30,7 @@
   "description": "Included minutes belong to one specific number on your account, not the account as a whole. If calls are being charged while your allowance sits untouched, here is why.",
   "url": "https://www.click2call.com.au/help/why-included-minutes-are-not-being-used",
   "datePublished": "2026-09-12",
-  "dateModified": "2026-12-07",
+  "dateModified": "2026-12-08",
   "publisher": {
     "@type": "Organization",
     "name": "Click2Call",
@@ -307,6 +307,14 @@
 
   <!-- Article body -->
 <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pb-10">
+<h2 class="text-xl font-bold text-gray-900 mt-8 mb-3">Check first: which line is the app signed in to?</h2>
+<p class="text-gray-700 leading-relaxed my-4">Most often, the app or Web Phone making the calls is signed in to an internal extension instead of the Business Line. Calls from an extension are charged per minute, even when they show your main number as the caller ID. To see which line your calls came from:</p>
+<ol class="list-decimal pl-6 space-y-2 text-gray-700 my-4">
+<li>Log in to the portal and go to <strong>Account</strong> then <strong>Records</strong>.</li>
+<li>Search the current bill period and look at the calls being charged.</li>
+<li>The <strong>Billed Number</strong> column shows which number or extension each call came from and was billed to. That is the line the phone was signed in to.</li>
+</ol>
+<p class="text-gray-700 leading-relaxed my-4">If the charged calls show an extension, for example extension 11 instead of your Business Line (07) 5550 1234, sign that app or Web Phone in to the Business Line with its QR code or SIP details from <strong>Voice &rarr; Line Manager</strong>. Calls made after that use its 300 minutes. You don&rsquo;t need to delete the extension, and assigning someone as the user on a number in Line Manager won&rsquo;t change which line their app uses. See <a class="text-[#2E7A3A] underline hover:text-[#2E7A3A]" href="/help/plans-numbers-and-channels#three-logins">your three logins</a>.</p>
 <h2 class="text-xl font-bold text-gray-900 mt-8 mb-3">Minutes belong to a number, not to your account</h2>
 <p class="text-gray-700 leading-relaxed my-4">An included-minutes allowance is attached to <strong>one specific phone number</strong> on your account. It is not a shared pool that every line draws from.</p>
 <p class="text-gray-700 leading-relaxed my-4">So if you have more than one number, or a number plus an internal extension, only the line carrying the allowance gets the included minutes. Calls made from any other line are charged per minute, even though it is the same account and the same bill.</p>
@@ -314,15 +322,13 @@
 <h2 class="text-xl font-bold text-gray-900 mt-8 mb-3">A worked example</h2>
 <p class="text-gray-700 leading-relaxed my-4">A Brisbane accounting practice has one 07 number on a Business Line, so it carries 300 minutes. Three staff each have a free internal extension, and their phones call out showing the 07 number. At the end of the month the Business Line shows almost no minutes used, yet the account has paid for hundreds of minutes of calls.</p>
 <p class="text-gray-700 leading-relaxed my-4">Nothing is wrong. The staff calls were made from their extensions, not from the Business Line, so each one was charged per minute. Showing the 07 number as the caller ID doesn't change which line the call is billed to.</p>
-<h2 class="text-xl font-bold text-gray-900 mt-8 mb-3">How to check which line has them</h2>
+<h2 class="text-xl font-bold text-gray-900 mt-8 mb-3">How to check which line has the minutes</h2>
 <ol class="list-decimal pl-6 space-y-2 text-gray-700 my-4">
 <li>Log in to the portal and go to <strong>Account</strong> then <strong>Plan</strong>.</li>
 <li>Look for a line described as your number followed by <strong>minutes</strong>, for example <code class="px-1.5 py-0.5 rounded bg-gray-100 text-gray-800 text-[0.9em]">61XXXXXXXXX - minutes</code>. That is the number the allowance sits on.</li>
-<li>Now go to <strong>Account</strong> then <strong>Records</strong> and look at the calls being charged. The <strong>Billed Number</strong> column tells you which line each call was billed to.</li>
 </ol>
-<p class="text-gray-700 leading-relaxed my-4">If the charged calls show a different number or an extension, that is your answer.</p>
 <p class="text-gray-700 leading-relaxed my-4">You can also check from two other places. <strong>Account &rarr; Numbers</strong> lists every number and extension with its line plan and minutes used. <strong>Account &rarr; Reports</strong>, with the <strong>Call Report by Line</strong> report, shows the minutes and voice charges for each line over a bill period, so you can see at a glance which line is running up charges. See <a class="text-[#2E7A3A] underline hover:text-[#2E7A3A]" href="/help/how-to-use-reports-and-records">using Reports and Records</a> for every filter.</p>
-<h2 class="text-xl font-bold text-gray-900 mt-8 mb-3">The most common cause: a divert</h2>
+<h2 class="text-xl font-bold text-gray-900 mt-8 mb-3">Another common cause: a divert</h2>
 <p class="text-gray-700 leading-relaxed my-4">When an incoming call is diverted out to another number such as a mobile, the outbound leg is billed to <strong>whichever line performs the divert</strong>. If your call flow hands the call to an internal extension and the extension dials the mobile, the call is billed to the extension, which does not carry your allowance.</p>
 <p class="text-gray-700 leading-relaxed my-4">The fix is to set the divert on the number that holds the minutes, so the leg is billed there and draws on the allowance.</p>
 <p class="text-gray-700 leading-relaxed my-4">Keep in mind that a forward always costs something. The call leaves our platform, so the leg out to the mobile is billed as an outbound call from the line that forwards it. On a Business Line it comes out of the 300 minutes first, then costs 20c a minute. Calls you answer on Click2Call itself, in the <a href="/help/how-to-set-up-softphone" class="text-[#2E7A3A] underline hover:text-[#2E7A3A]">Click2Call app</a>, the Web Phone, a softphone or a desk phone, don't use minutes or credit at all. If most of your calls are answered away from the office, answering them in the app instead of forwarding is usually the cheaper fix. See <a class="text-[#2E7A3A] underline hover:text-[#2E7A3A]" href="/help/how-to-forward-calls-to-mobile">forwarding calls to your mobile</a> for both set-ups.</p>

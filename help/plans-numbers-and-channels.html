@@ -26,7 +26,7 @@
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "dateModified": "2026-11-25",
+  "dateModified": "2026-12-08",
   "headline": "Plans, Numbers and Channels: What You Pay For",
   "description": "Each phone number has its own plan. Extensions are free. Channels set how many calls can happen at once. Here is what each costs and how to change a plan.",
   "url": "https://www.click2call.com.au/help/plans-numbers-and-channels",
@@ -81,6 +81,17 @@
   </script>
 <script defer src="/assets/js/analytics.js?v=1c8d215c75"></script>
 <script defer src="/assets/js/help-guide.js?v=4a6998330b"></script>
+<style>
+/* "Your three logins" table: one card per login on phones */
+@media (max-width: 639px) {
+  .logins-table thead { display: none; }
+  .logins-table table, .logins-table tbody, .logins-table tr, .logins-table td { display: block; width: 100%; }
+  .logins-table tr { padding: 0.5rem 0; }
+  .logins-table td { padding: 0.25rem 1rem; }
+  .logins-table td:first-child { font-weight: 700; color: #111827; padding-top: 0.5rem; }
+  .logins-table td[data-label]::before { content: attr(data-label) ": "; font-weight: 600; color: #1f2937; }
+}
+</style>
 </head>
 <body class="bg-gray-50 text-gray-900 antialiased">
 
@@ -299,7 +310,7 @@
       </div>
       <h1 class="text-2xl sm:text-3xl font-extrabold text-gray-900 mb-3">Plans, Numbers and Channels: What You Pay For</h1>
       <p class="text-gray-600 leading-relaxed">You pay for <a class="text-[#2E7A3A] hover:underline" href="/business-phone-numbers/">each phone number</a> on its own plan, and extensions are free. Your account also has a number of channels: how many calls can be in progress at once. This guide explains each charge and how to change a number&rsquo;s plan.</p>
-<div class="help-reviewed mt-4 flex items-center gap-3"><span class="w-9 h-9 rounded-full flex items-center justify-center text-xs font-bold text-white flex-shrink-0" style="background-color:#2E7A3A;" aria-hidden="true">RC</span><p class="text-sm text-gray-600">Reviewed by <a href="/about/" class="font-semibold text-gray-900 hover:text-[#2E7A3A]">Royce Clark</a>, Director &middot; Updated <time datetime="2026-11">November 2026</time></p></div>
+<div class="help-reviewed mt-4 flex items-center gap-3"><span class="w-9 h-9 rounded-full flex items-center justify-center text-xs font-bold text-white flex-shrink-0" style="background-color:#2E7A3A;" aria-hidden="true">RC</span><p class="text-sm text-gray-600">Reviewed by <a href="/about/" class="font-semibold text-gray-900 hover:text-[#2E7A3A]">Royce Clark</a>, Director &middot; Updated <time datetime="2026-12">December 2026</time></p></div>
     </div>
   </div>
 
@@ -312,6 +323,11 @@
     <p class="text-gray-600 leading-relaxed mb-4">When you add a number partway through a month, you first pay for the part of the month that is left. After that it is charged in full each month.</p>
     <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-4">Included minutes belong to one number</h2>
     <p class="text-gray-600 leading-relaxed mb-4">The 300 minutes on a Business Line are used only by calls made from that number. Calls made from your other numbers or extensions are charged per minute, even though they are on the same account and the same bill. If your minutes seem unused, check which number the calls were made from.</p>
+<h2 id="three-logins" class="text-2xl font-bold text-gray-900 mt-12 mb-4">Your three logins</h2>
+<p class="text-gray-600 leading-relaxed mb-4">Three different logins are easy to mix up. Only the SIP login decides which line a phone&rsquo;s calls use.</p>
+<div class="logins-table mb-8 overflow-x-auto rounded-lg border border-gray-200"><table class="w-full text-sm"><thead class="bg-gray-100 border-b border-gray-200"><tr><th class="text-left px-4 py-2.5 font-semibold text-gray-700">Login</th><th class="text-left px-4 py-2.5 font-semibold text-gray-700">What it is</th><th class="text-left px-4 py-2.5 font-semibold text-gray-700">Where it&rsquo;s set</th><th class="text-left px-4 py-2.5 font-semibold text-gray-700">What it changes</th></tr></thead><tbody class="divide-y divide-gray-100 bg-white"><tr><td class="px-4 py-2.5 font-medium text-gray-800 align-top">Portal login</td><td class="px-4 py-2.5 text-gray-600 align-top" data-label="What it is">Your email and password for portal.click2call.com.au. Staff can have their own.</td><td class="px-4 py-2.5 text-gray-600 align-top" data-label="Where it&rsquo;s set"><strong>Account &rarr; Logins</strong> (your own password: <strong>Account &rarr; Details</strong>)</td><td class="px-4 py-2.5 text-gray-600 align-top" data-label="What it changes">What you can see and change in the portal, such as settings, billing and recordings. It doesn&rsquo;t make or take calls.</td></tr><tr><td class="px-4 py-2.5 font-medium text-gray-800 align-top">Line Manager &ldquo;user on a number&rdquo;</td><td class="px-4 py-2.5 text-gray-600 align-top" data-label="What it is">The portal user a number or extension is assigned to.</td><td class="px-4 py-2.5 text-gray-600 align-top" data-label="Where it&rsquo;s set"><strong>Voice &rarr; Line Manager</strong></td><td class="px-4 py-2.5 text-gray-600 align-top" data-label="What it changes">Which portal user the line belongs to, so that user can see and manage it. It doesn&rsquo;t sign in any phone or change which line a phone uses.</td></tr><tr><td class="px-4 py-2.5 font-medium text-gray-800 align-top">App or Web Phone SIP login</td><td class="px-4 py-2.5 text-gray-600 align-top" data-label="What it is">The line&rsquo;s SIP username and password, or its QR code. The username is the number (for example 61755501234 for (07) 5550 1234) or an extension line ID.</td><td class="px-4 py-2.5 text-gray-600 align-top" data-label="Where it&rsquo;s set">The line&rsquo;s page in <strong>Voice &rarr; Line Manager</strong></td><td class="px-4 py-2.5 text-gray-600 align-top" data-label="What it changes">Which line the phone uses, and so which line each call out is billed to. Signed in to the Business Line, calls use its 300 minutes. Signed in to an extension, calls are charged per minute.</td></tr></tbody></table></div>
+<p class="text-gray-600 leading-relaxed mb-4">For example, a salesperson has their own portal login and an app signed in to extension 11. Assigning them as the user on the Business Line (07) 5550 1234 in Line Manager doesn&rsquo;t move their calls. Signing their app in to (07) 5550 1234 with its QR code does, and their calls then use its 300 minutes. They keep their portal login, and you don&rsquo;t need to delete the extension.</p>
+<p class="text-gray-600 leading-relaxed mb-4"><strong>Credit</strong> means your prepaid balance: monthly fees and call charges come out of it. <strong>Included minutes</strong> belong to a Business Line and cover only calls out from that line. If your credit runs out, a $5 IOU allowance keeps calls out working until the balance goes below &minus;$5, and a top-up of $10 or more clears it. See <a class="text-[#2E7A3A] underline hover:text-[#2E7A3A]" href="/help/how-to-add-account-credit">adding credit</a>.</p>
     <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-4">See what you are paying for</h2>
     <ul class="list-disc pl-6 space-y-2 text-gray-600 leading-relaxed mb-6"><li><strong>Account &rarr; Numbers</strong> lists every number and extension with its line type, line plan, minutes used and monthly cost including GST.</li><li><strong>Account &rarr; Plan &rarr; Line Plans</strong> shows the plan on each number. The portal uses the same names: Business Number, Business Line and Teams Line. Numbers added before November 2026 may still show Inbound Business Number, which is the same plan as a Business Number.</li><li><strong>Current Account Details</strong>, at the bottom of the Plan page, lists every monthly charge on the account.</li></ul>
     <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-4">Change a number&rsquo;s plan</h2>

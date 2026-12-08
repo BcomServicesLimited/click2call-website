@@ -26,7 +26,7 @@
 {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "dateModified": "2026-11-23",
+  "dateModified": "2026-12-08",
   "name": "Adding a New User",
   "description": "Step-by-step guide to adding a new user to your Click2Call account and sending them their login credentials.",
   "url": "https://www.click2call.com.au/help/how-to-add-user",
@@ -49,7 +49,7 @@
     {
       "@type": "HowToStep",
       "name": "Assign an Extension (Optional)",
-      "text": "Once the user login is created, you can link it to an extension so the user can make and receive calls. Navigate to Extensions & Users in the portal, select the relevant extension, and assign the new user's login from the dropdown. This allows the user to log in to a softphone or desk phone using..."
+      "text": "Once the user login is created, you can link it to an extension. Navigate to Extensions & Users in the portal, select the relevant extension, and assign the new user's login from the dropdown. This lets the user see and manage that extension in the portal. It doesn't sign in any phone: the app, Web Phone or desk phone uses the line's own SIP login from Line Manager."
     }
   ],
   "totalTime": "PT15M",
@@ -329,13 +329,14 @@
       </div>
       <h1 class="text-2xl sm:text-3xl font-extrabold text-gray-900 mb-3">Adding a New User</h1>
       <p class="text-gray-600 leading-relaxed">This guide explains how to create a new user in the Click2Call portal, configure their access level, and send them their login details. Each user gets their own secure login to the portal, allowing them to manage their own extension, view call recordings, and access features based on the permissions you assign.</p>
-<div class="help-reviewed mt-4 flex items-center gap-3"><span class="w-9 h-9 rounded-full flex items-center justify-center text-xs font-bold text-white flex-shrink-0" style="background-color:#2E7A3A;" aria-hidden="true">RC</span><p class="text-sm text-gray-600">Reviewed by <a href="/about/" class="font-semibold text-gray-900 hover:text-[#2E7A3A]">Royce Clark</a>, Director &middot; Updated <time datetime="2026-11">November 2026</time></p></div>
+<div class="help-reviewed mt-4 flex items-center gap-3"><span class="w-9 h-9 rounded-full flex items-center justify-center text-xs font-bold text-white flex-shrink-0" style="background-color:#2E7A3A;" aria-hidden="true">RC</span><p class="text-sm text-gray-600">Reviewed by <a href="/about/" class="font-semibold text-gray-900 hover:text-[#2E7A3A]">Royce Clark</a>, Director &middot; Updated <time datetime="2026-12">December 2026</time></p></div>
     </div>
   </div>
 
   <!-- Article body -->
   <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
     <!-- Steps -->
+    <div class="bg-green-50 border border-green-200 rounded-xl p-5 mb-10 text-sm text-gray-700 leading-relaxed"><strong>A portal user doesn't decide which line a phone uses.</strong> Assigning a user to a line in Line Manager does not change which line their app or Web Phone is signed in to. The app's SIP login decides that. For example, if a salesperson's app is signed in to extension 11, their calls are charged per minute even when you assign them as the user on (07) 5550 1234. To move their calls onto that Business Line and its 300 included minutes, sign their app in to (07) 5550 1234 with its QR code or SIP details from <strong>Voice &rarr; Line Manager</strong>. You don't need to delete the extension, and their portal login is unchanged. See <a href="/help/plans-numbers-and-channels#three-logins" class="text-[#2E7A3A] hover:underline">your three logins</a>.</div>
     <h2 class="text-2xl font-bold text-gray-900 mb-6">Adding a User, Step by Step</h2>
     
 <!-- Steps -->
@@ -375,7 +376,7 @@
         <div class="flex-shrink-0 w-9 h-9 rounded-full bg-[#2E7A3A] text-white flex items-center justify-center font-bold text-sm">4</div>
         <div class="flex-1 min-w-0 pt-1">
             <h3 class="font-bold text-gray-900 mb-2">Assign an Extension (Optional)</h3>
-            <p class="text-gray-600 leading-relaxed">Once the user login is created, you can link it to an extension so the user can make and receive calls. Navigate to <strong>Extensions &amp; Users</strong> in the portal, select the relevant extension, and assign the new user's login from the dropdown. This allows the user to log in to the Web Phone, a softphone or a desk phone using their credentials. See the <a href="/help/how-to-add-extension" class="text-[#2E7A3A] hover:underline">Adding a New Extension</a> guide for full details.</p>
+            <p class="text-gray-600 leading-relaxed">Once the user login is created, you can link it to an extension. Navigate to <strong>Extensions &amp; Users</strong> in the portal, select the relevant extension, and assign the new user's login from the dropdown. This lets the user see and manage that extension in the portal. It doesn&rsquo;t sign in any phone: the app, Web Phone or desk phone uses the line&rsquo;s own SIP login from Line Manager. See the <a href="/help/how-to-add-extension" class="text-[#2E7A3A] hover:underline">Adding a New Extension</a> guide for full details.</p>
         </div>
     </div>
 </div>

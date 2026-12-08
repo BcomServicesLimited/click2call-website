@@ -677,7 +677,7 @@ Source: https://www.click2call.com.au/help/how-to-add-account-credit
 
 Click2Call is prepaid: your monthly charges and calls come out of your account credit. You can top up by hand, or store a card and let it pay automatically.
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
 ### How prepaid credit works
 
@@ -725,7 +725,7 @@ Set the warning amount high enough to give you time to act. If your monthly fees
 
 ### If your credit runs out
 
-Incoming calls keep working. Outgoing calls stop once your balance goes below −$5: anyone who tries to call out hears a message that they cannot make calls. Add credit and outgoing calls start working again automatically.
+Incoming calls keep working. Outgoing calls stop once your balance goes below −$5: anyone who tries to call out hears a message that they cannot make calls. Add credit (the minimum top-up is $10) and outgoing calls start working again automatically.
 
 Your staff will notice first: their calls out fail with that message while incoming calls still ring. If this happens, check your balance on **Account → Payments** before looking at phones or apps. A low balance is the most common reason calls out suddenly stop on an account that was working.
 
@@ -1314,7 +1314,9 @@ Source: https://www.click2call.com.au/help/how-to-add-extension
 
 Extensions are the internal numbers used within your phone system. Each user or device typically has its own extension. This guide walks you through adding a new extension in the Click2Call portal, using a real example with step-by-step screenshots.
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
+
+**Cost:** an extension has no monthly cost. Its calls out are charged per minute (10c a minute to landlines, 20c to mobiles, ex GST) and don't use a Business Line's 300 included minutes, even when they show your main number as the caller ID. If someone's calls should use those minutes, sign their app or Web Phone in to the Business Line instead. See [why included minutes are not being used](https://www.click2call.com.au/help/why-included-minutes-are-not-being-used).
 
 ### Adding an Extension, Step by Step
 
@@ -1404,7 +1406,9 @@ Source: https://www.click2call.com.au/help/how-to-add-user
 
 This guide explains how to create a new user in the Click2Call portal, configure their access level, and send them their login details. Each user gets their own secure login to the portal, allowing them to manage their own extension, view call recordings, and access features based on the permissions you assign.
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
+
+**A portal user doesn't decide which line a phone uses.** Assigning a user to a line in Line Manager does not change which line their app or Web Phone is signed in to. The app's SIP login decides that. For example, if a salesperson's app is signed in to extension 11, their calls are charged per minute even when you assign them as the user on (07) 5550 1234. To move their calls onto that Business Line and its 300 included minutes, sign their app in to (07) 5550 1234 with its QR code or SIP details from **Voice → Line Manager**. You don't need to delete the extension, and their portal login is unchanged. See [your three logins](https://www.click2call.com.au/help/plans-numbers-and-channels#three-logins).
 
 ### Adding a User, Step by Step
 
@@ -1444,7 +1448,7 @@ After the user is created, the system automatically sends a welcome email to the
 
 #### Assign an Extension (Optional)
 
-Once the user login is created, you can link it to an extension so the user can make and receive calls. Navigate to **Extensions & Users** in the portal, select the relevant extension, and assign the new user's login from the dropdown. This allows the user to log in to the Web Phone, a softphone or a desk phone using their credentials. See the [Adding a New Extension](https://www.click2call.com.au/help/how-to-add-extension) guide for full details.
+Once the user login is created, you can link it to an extension. Navigate to **Extensions & Users** in the portal, select the relevant extension, and assign the new user's login from the dropdown. This lets the user see and manage that extension in the portal. It doesn’t sign in any phone: the app, Web Phone or desk phone uses the line’s own SIP login from Line Manager. See the [Adding a New Extension](https://www.click2call.com.au/help/how-to-add-extension) guide for full details.
 
 ### Frequently Asked Questions
 
@@ -3901,17 +3905,23 @@ Go to phone.click2call.com.au in your browser.
 
 2
 
+#### Choose the Business Line, not an extension
+
+Choose the Business Line, not an internal extension, if you want calls to use your 300 included minutes. Use that line's QR code or SIP details from **Voice → Line Manager**. A Web Phone signed in to an extension pays per minute for every call out (10c a minute to landlines, 20c to mobiles, ex GST), even when it shows your main number as the caller ID. For example, if your Business Line is (07) 5550 1234, sign in to 61755501234, not to extension 11. The line you sign in to here decides which line your calls use. Assigning yourself as the user on a number in Line Manager doesn't change it. See [your three logins](https://www.click2call.com.au/help/plans-numbers-and-channels#three-logins).
+
+3
+
 #### Enter your SIP username and password, or scan the QR code
 
 Type them exactly as Line Manager shows them. Or tap **Scan QR code** and point your camera at the QR code on the line's page in Line Manager (the same one the [Click2Call app](https://www.click2call.com.au/help/how-to-set-up-softphone) uses). The Web Phone reads it and signs you in, with nothing to type. This is quickest on a mobile while Line Manager is open on your computer. The code is read on your device and the camera image isn't sent anywhere. Scan it from inside the Web Phone: your phone's own camera app opens a different app. The QR code contains your line's password, so don't share a screenshot of it. Leave **Keep me signed in on this computer** ticked on your own computer, so next time it opens straight to the keypad. Untick it on a shared computer.
 
-3
+4
 
 #### Allow the microphone and notifications
 
 Your browser asks for microphone access the first time. Choose **Allow**. If it also asks about notifications, allow those too so you see incoming calls when the window is behind others.
 
-4
+5
 
 #### Check for the green dot
 
@@ -4187,17 +4197,23 @@ Search the App Store for **Click2Call**. The app is published by Bcom Services P
 
 2
 
+#### Choose the Business Line, not an extension
+
+Choose the Business Line, not an internal extension, if you want calls to use your 300 included minutes. Use that line's QR code or SIP details from **Voice → Line Manager**. An iPhone signed in to an extension pays per minute for every call out (10c a minute to landlines, 20c to mobiles, ex GST), even when it shows your main number as the caller ID. For example, if your Business Line is (07) 5550 1234, sign in to 61755501234, not to extension 11. The line you sign in to here decides which line your calls use. Assigning yourself as the user on a number in Line Manager doesn't change it. See [your three logins](https://www.click2call.com.au/help/plans-numbers-and-channels#three-logins).
+
+3
+
 #### Tap Scan QR code
 
 On your computer, open the portal, go to **Voice → Line Manager** and open the line's page. In the app, tap **Scan QR code** and point the iPhone at the QR code. The app reads your login and signs in, with nothing to type. Scan it from inside the app: the iPhone's own Camera app won't sign you in. Or tap **or sign in with your SIP login** and type the username and password exactly as Line Manager shows them. The QR code contains your line's password, so don't share a screenshot of it.
 
-3
+4
 
 #### Allow the microphone and notifications
 
 The app asks to use the microphone (for calls) and to send notifications (so it can tell you about calls you missed). Choose **Allow** for both.
 
-4
+5
 
 #### Check it rings with the app closed
 
@@ -4378,17 +4394,23 @@ Open Click2Call on Google Play, or search Google Play for **Click2Call**, and ta
 
 2
 
+#### Choose the Business Line, not an extension
+
+Choose the Business Line, not an internal extension, if you want calls to use your 300 included minutes. Use that line's QR code or SIP details from **Voice → Line Manager**. A phone signed in to an extension pays per minute for every call out (10c a minute to landlines, 20c to mobiles, ex GST), even when it shows your main number as the caller ID. For example, if your Business Line is (07) 5550 1234, sign in to 61755501234, not to extension 11. The line you sign in to here decides which line your calls use. Assigning yourself as the user on a number in Line Manager doesn't change it. See [your three logins](https://www.click2call.com.au/help/plans-numbers-and-channels#three-logins).
+
+3
+
 #### Tap Scan QR code
 
 On your computer, open the portal, go to **Voice → Line Manager** and open the line's page. In the app, tap **Scan QR code**, allow the camera when Android asks, and point the phone at the QR code. The app reads your login and signs in, with nothing to type. Scan it from inside the app: the phone's own camera app won't sign you in. Or tap **or sign in with your SIP login** and type the username and password exactly as Line Manager shows them. The QR code contains your line's password, so don't share a screenshot of it.
 
-3
+4
 
 #### Allow notifications, the microphone and full-screen calls
 
 Android asks to let Click2Call send notifications (so calls can ring) and use the microphone (for calls). Choose **Allow** for both. The microphone question may not appear until your first call. On newer versions of Android, the app also opens a settings page for full-screen notifications: turn it on for Click2Call, so an incoming call fills the screen on a locked phone.
 
-4
+5
 
 #### Check it rings with the app closed
 
@@ -6649,6 +6671,18 @@ A common surprise on the first bill: your plan includes minutes, but calls are s
 
 Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
+### Check first: which line is the app signed in to?
+
+Most often, the app or Web Phone making the calls is signed in to an internal extension instead of the Business Line. Calls from an extension are charged per minute, even when they show your main number as the caller ID. To see which line your calls came from:
+
+- Log in to the portal and go to **Account** then **Records**.
+
+- Search the current bill period and look at the calls being charged.
+
+- The **Billed Number** column shows which number or extension each call came from and was billed to. That is the line the phone was signed in to.
+
+If the charged calls show an extension, for example extension 11 instead of your Business Line (07) 5550 1234, sign that app or Web Phone in to the Business Line with its QR code or SIP details from **Voice → Line Manager**. Calls made after that use its 300 minutes. You don’t need to delete the extension, and assigning someone as the user on a number in Line Manager won’t change which line their app uses. See [your three logins](https://www.click2call.com.au/help/plans-numbers-and-channels#three-logins).
+
 ### Minutes belong to a number, not to your account
 
 An included-minutes allowance is attached to **one specific phone number** on your account. It is not a shared pool that every line draws from.
@@ -6663,19 +6697,15 @@ A Brisbane accounting practice has one 07 number on a Business Line, so it carri
 
 Nothing is wrong. The staff calls were made from their extensions, not from the Business Line, so each one was charged per minute. Showing the 07 number as the caller ID doesn't change which line the call is billed to.
 
-### How to check which line has them
+### How to check which line has the minutes
 
 - Log in to the portal and go to **Account** then **Plan**.
 
 - Look for a line described as your number followed by **minutes**, for example `61XXXXXXXXX - minutes`. That is the number the allowance sits on.
 
-- Now go to **Account** then **Records** and look at the calls being charged. The **Billed Number** column tells you which line each call was billed to.
-
-If the charged calls show a different number or an extension, that is your answer.
-
 You can also check from two other places. **Account → Numbers** lists every number and extension with its line plan and minutes used. **Account → Reports**, with the **Call Report by Line** report, shows the minutes and voice charges for each line over a bill period, so you can see at a glance which line is running up charges. See [using Reports and Records](https://www.click2call.com.au/help/how-to-use-reports-and-records) for every filter.
 
-### The most common cause: a divert
+### Another common cause: a divert
 
 When an incoming call is diverted out to another number such as a mobile, the outbound leg is billed to **whichever line performs the divert**. If your call flow hands the call to an internal extension and the extension dials the mobile, the call is billed to the extension, which does not carry your allowance.
 
@@ -6981,7 +7011,7 @@ Source: https://www.click2call.com.au/help/plans-numbers-and-channels
 
 You pay for [each phone number](https://www.click2call.com.au/business-phone-numbers/) on its own plan, and extensions are free. Your account also has a number of channels: how many calls can be in progress at once. This guide explains each charge and how to change a number’s plan.
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
 ### What each number costs
 
@@ -6998,6 +7028,19 @@ When you add a number partway through a month, you first pay for the part of the
 ### Included minutes belong to one number
 
 The 300 minutes on a Business Line are used only by calls made from that number. Calls made from your other numbers or extensions are charged per minute, even though they are on the same account and the same bill. If your minutes seem unused, check which number the calls were made from.
+
+### Your three logins
+
+Three different logins are easy to mix up. Only the SIP login decides which line a phone’s calls use.
+
+| Login | What it is | Where it’s set | What it changes |
+| Portal login | Your email and password for portal.click2call.com.au. Staff can have their own. | Account → Logins (your own password: Account → Details) | What you can see and change in the portal, such as settings, billing and recordings. It doesn’t make or take calls. |
+| Line Manager “user on a number” | The portal user a number or extension is assigned to. | Voice → Line Manager | Which portal user the line belongs to, so that user can see and manage it. It doesn’t sign in any phone or change which line a phone uses. |
+| App or Web Phone SIP login | The line’s SIP username and password, or its QR code. The username is the number (for example 61755501234 for (07) 5550 1234) or an extension line ID. | The line’s page in Voice → Line Manager | Which line the phone uses, and so which line each call out is billed to. Signed in to the Business Line, calls use its 300 minutes. Signed in to an extension, calls are charged per minute. |
+
+For example, a salesperson has their own portal login and an app signed in to extension 11. Assigning them as the user on the Business Line (07) 5550 1234 in Line Manager doesn’t move their calls. Signing their app in to (07) 5550 1234 with its QR code does, and their calls then use its 300 minutes. They keep their portal login, and you don’t need to delete the extension.
+
+**Credit** means your prepaid balance: monthly fees and call charges come out of it. **Included minutes** belong to a Business Line and cover only calls out from that line. If your credit runs out, a $5 IOU allowance keeps calls out working until the balance goes below −$5, and a top-up of $10 or more clears it. See [adding credit](https://www.click2call.com.au/help/how-to-add-account-credit).
 
 ### See what you are paying for
 
