@@ -12,7 +12,7 @@
 <link as="image" fetchpriority="high" href="/assets/images/click2call_header_logo_clear.webp" rel="preload"/>
 <link rel="stylesheet" href="/assets/css/tailwind.css?v=f9bafae992">
 <link href="/assets/css/brand.css?v=231a2ff785" rel="stylesheet"/>
-<link rel="stylesheet" href="/assets/css/home-v2.css?v=08023b3842">
+<link rel="stylesheet" href="/assets/css/home-v2.css?v=1296c27886">
 <!-- Favicon -->
 <link href="/assets/images/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
 <link href="/favicon.ico" rel="shortcut icon">
@@ -39,7 +39,7 @@
        - pricing-quote.js: straight after the first paint, or at the visitor's first tap or key press;
        - GA and analytics.js: after the page has loaded and painted, or at the first tap, key or scroll.
      The type="text/plain" tags below are never run or downloaded; they hold each file's stamped ?v=. -->
-<script type="text/plain" id="pricing-quote-js" src="/assets/js/pricing-quote.js?v=019fa1afb7"></script>
+<script type="text/plain" id="pricing-quote-js" src="/assets/js/pricing-quote.js?v=a52275cee4"></script>
 <script type="text/plain" id="analytics-js" src="/assets/js/analytics.js?v=1c8d215c75"></script>
 <script>
       window.dataLayer = window.dataLayer || [];
@@ -119,7 +119,7 @@
     "Calculate one-time setup and porting costs",
     "Instant PDF quote generation with logo and ABN",
     "Covers users, local numbers, 1300 numbers, 1800 numbers",
-    "Includes hardware options: desk phones and cordless phones",
+    "Includes hardware options: desk phones, cordless phones and phone adaptors (ATA)",
     "Supports self-setup and done-for-you (managed) set-up options",
     "Quote includes GST breakdown and 14-day validity"
   ],
@@ -697,9 +697,10 @@
             <label class="radio"><input type="radio" id="calc-setup-self" name="calc-setup" value="self" checked> I&rsquo;ll set it up myself with the help guides (free)</label>
             <label class="radio"><input type="radio" id="calc-setup-managed" name="calc-setup" value="managed"> Done for you ($300 + GST one-off, any team size)</label>
           </div>
-          <p class="x-h">Desk phones</p>
+          <p class="x-h">Phones and adaptors</p>
           <div class="q sm"><div class="q-l"><label for="calc-desk">Yealink T43U desk phones — $450 each</label><p class="hint">Includes config &amp; postage</p></div><div class="stepper"><button type="button" data-step="calc-desk:-1" aria-label="One fewer desk phone">&minus;</button><input id="calc-desk" type="number" inputmode="numeric" min="0" max="100" value="0"><button type="button" data-step="calc-desk:1" aria-label="One more desk phone">+</button></div></div>
           <div class="q sm"><div class="q-l"><label for="calc-cordless">Yealink W76P cordless — $400 each</label><p class="hint">Includes config &amp; postage</p></div><div class="stepper"><button type="button" data-step="calc-cordless:-1" aria-label="One fewer cordless phone">&minus;</button><input id="calc-cordless" type="number" inputmode="numeric" min="0" max="100" value="0"><button type="button" data-step="calc-cordless:1" aria-label="One more cordless phone">+</button></div></div>
+          <div class="q sm"><div class="q-l"><label for="calc-ata">Grandstream HT802 phone adaptor — $250 each</label><p class="hint">Connects 2 existing phones; includes config &amp; postage</p></div><div class="stepper"><button type="button" data-step="calc-ata:-1" aria-label="One fewer phone adaptor">&minus;</button><input id="calc-ata" type="number" inputmode="numeric" min="0" max="100" value="0"><button type="button" data-step="calc-ata:1" aria-label="One more phone adaptor">+</button></div></div>
           <div class="q sm soft-row"><div class="q-l"><p class="x-h">The Click2Call app</p><p class="hint">Free on PC, Mac, iPhone and Android</p></div></div>
         </div>
       </details>
@@ -967,10 +968,11 @@
     </div>
     <div class="card">
       <h3>Optional Hardware</h3>
-      <p>Choose between a physical desk phone, a softphone app, or use both together &mdash; whatever works best for your team. Desk phones come pre-configured and posted to you, ready to plug in and go.</p>
+      <p>Choose between a physical desk phone, a softphone app, or use both together &mdash; whatever works best for your team. Desk phones come pre-configured and posted to you, ready to plug in and go. Want to keep your existing phones? A phone adaptor connects them.</p>
       <div class="hw">
         <div class="hw-i"><img alt="Yealink T43U VoIP Desk Phone" src="/assets/images/yealink-t43u.webp" width="160" height="160" loading="lazy"><div><h4>Yealink T43U</h4><p class="small muted">Pre-configured VoIP Desk Phone</p><p class="hw-p">$450 <span>+ GST</span></p><ul class="checks"><li class="check">Plug &amp; play ready</li><li class="check">Configuration &amp; postage included</li></ul></div></div>
         <div class="hw-i"><img alt="Yealink W76P VoIP Cordless Phone" src="/assets/images/yealink-w76p.webp" width="160" height="160" loading="lazy"><div><h4>Yealink W76P</h4><p class="small muted">Pre-configured VoIP Cordless Phone</p><p class="hw-p">$400 <span>+ GST</span></p><ul class="checks"><li class="check">Plug &amp; play ready</li><li class="check">Configuration &amp; postage included</li></ul></div></div>
+        <div class="hw-i"><img alt="Grandstream HT802 phone adaptor (ATA)" src="/assets/images/grandstream-ht802.webp" width="160" height="160" loading="lazy"><div><h4>Grandstream HT802</h4><p class="small muted">Pre-configured Phone Adaptor (ATA)</p><p class="hw-p">$250 <span>+ GST</span></p><ul class="checks"><li class="check">Connects up to 2 existing phones</li><li class="check">Configuration &amp; postage included</li></ul></div></div>
       </div>
     </div>
   </div>

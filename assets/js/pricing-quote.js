@@ -13,7 +13,7 @@ var calcState = {
   users: 0, local: 1, mobile: 0, n1300: 0, n1800: 0,
   portLocal: 0, port1300: 0, portMobile: 0, mobileNew: 0, alloc: 0,
   setup: 'self',
-  desk: 0, cordless: 0, softphone: 0
+  desk: 0, cordless: 0, ata: 0, softphone: 0
 };
 var calcSrc = 'new';
 var calcType = 'local';
@@ -45,7 +45,7 @@ function updateCalc() {
   var users = calcNum('calc-users');
   var onExt = people - users;
   var xLocal = calcNum('calc-xlocal'), x1300 = calcNum('calc-1300'), x1800 = calcNum('calc-1800'), chan = calcNum('calc-chan');
-  var desk = calcNum('calc-desk'), cordless = calcNum('calc-cordless');
+  var desk = calcNum('calc-desk'), cordless = calcNum('calc-cordless'), ata = calcNum('calc-ata');
   var setupEl = document.querySelector('input[name="calc-setup"]:checked');
   var setup = setupEl ? setupEl.value : 'self';
   document.getElementById('calc-plan-note').style.display = inboundOnly ? '' : 'none';
@@ -67,7 +67,7 @@ function updateCalc() {
     port1300: (!isNew && inboundOnly) ? 1 : 0,
     alloc: (isNew && inboundOnly ? 1 : 0) + x1300 + x1800,
     extensions: people, channels: chan,
-    setup: setup, desk: desk, cordless: cordless, softphone: 0
+    setup: setup, desk: desk, cordless: cordless, ata: ata, softphone: 0
   };
 
   // ── Monthly ──
@@ -110,8 +110,8 @@ function updateCalc() {
   var upX = (x1300 + x1800) * 100 / 1.1;
   var setupUsers = people;
   var upSetup = setup === 'managed' ? 300 : 0; // flat one-off $300 ex GST at every team size, no free tier (Royce, 27 Nov 2026)
-  var upDesk = desk * 450, upCordless = cordless * 400;
-  var upSub = feeMain + upX + upSetup + upDesk + upCordless;
+  var upDesk = desk * 450, upCordless = cordless * 400, upAta = ata * 250;
+  var upSub = feeMain + upX + upSetup + upDesk + upCordless + upAta;
   var upGst = upSub * 0.10, upTotal = upSub + upGst;
   var u = calcLine(feeLabel, feeMain > 0 ? fmt(feeMain) : 'Free');
   if (!isNew && t === 'mobile') u += calcLine('Note: a moved 04 mobile leaves the mobile network, so its SIM stops working', '', 'note');
@@ -119,6 +119,7 @@ function updateCalc() {
   if (upSetup > 0) u += calcLine('Done-for-you set-up (one-off, any team size)', fmt(upSetup));
   if (desk > 0) u += calcLine('Yealink T43U (' + desk + ' &times; $450)', fmt(upDesk));
   if (cordless > 0) u += calcLine('Yealink W76P (' + cordless + ' &times; $400)', fmt(upCordless));
+  if (ata > 0) u += calcLine('Grandstream HT802 adaptor (' + ata + ' &times; $250)', fmt(upAta));
   document.getElementById('r-upfront').innerHTML = u;
   document.getElementById('r-up-totals').hidden = !(upSub > 0);
   document.getElementById('r-up-sub').textContent = fmt(upSub);
@@ -164,12 +165,12 @@ function updateCalc() {
   });
 
   // ── Smart recommendation ──
-  var showRec = (people >= 5 || desk > 0 || cordless > 0 || x1300 + x1800 > 0 || (!isNew && inboundOnly));
+  var showRec = (people >= 5 || desk > 0 || cordless > 0 || ata > 0 || x1300 + x1800 > 0 || (!isNew && inboundOnly));
   var recEl = document.getElementById('smart-rec');
   if (showRec && setup === 'self' && !calcRecDismissed) {
     recEl.hidden = false;
     var msg = 'This setup is getting more advanced — most customers choose to have it set up for them.';
-    if (desk > 0 || cordless > 0) msg = 'We can pre-configure your devices before delivery and handle the full setup for you.';
+    if (desk > 0 || cordless > 0 || ata > 0) msg = 'We can pre-configure your devices before delivery and handle the full setup for you.';
     else if (!isNew && inboundOnly) msg = 'We can manage 1300/1800 porting and routing for you.';
     else if (people >= 5) msg = 'Recommended for teams — we can handle the full setup for you.';
     document.getElementById('smart-rec-msg').textContent = msg;
@@ -181,7 +182,7 @@ function updateCalc() {
   var match = null;
   Object.keys(CALC_PRESETS).forEach(function (k) {
     var p = CALC_PRESETS[k];
-    if (p.src === calcSrc && p.type === t && p.plan === plan && p.people === people && p.users === users && xLocal + x1300 + x1800 + chan + desk + cordless === 0) match = k;
+    if (p.src === calcSrc && p.type === t && p.plan === plan && p.people === people && p.users === users && xLocal + x1300 + x1800 + chan + desk + cordless + ata === 0) match = k;
   });
   document.querySelectorAll('.chips [data-preset]').forEach(function (b) {
     b.setAttribute('aria-pressed', String(b.getAttribute('data-preset') === match));
@@ -209,7 +210,7 @@ function applyPreset(name, scroll) {
   calcType = p.type;
   document.getElementById('calc-people').value = p.people;
   document.getElementById('calc-users').value = p.users;
-  ['calc-xlocal', 'calc-1300', 'calc-1800', 'calc-chan', 'calc-desk', 'calc-cordless'].forEach(function (id) { document.getElementById(id).value = 0; });
+  ['calc-xlocal', 'calc-1300', 'calc-1800', 'calc-chan', 'calc-desk', 'calc-cordless', 'calc-ata'].forEach(function (id) { document.getElementById(id).value = 0; });
   document.getElementById('calc-setup-self').checked = true;
   calcRecDismissed = false;
   document.getElementById('calc-extras').open = false;
@@ -286,9 +287,10 @@ function generateQuote() {
   }
   var upDesk     = s.desk * 450;
   var upCordless = s.cordless * 400;
+  var upAta      = (s.ata || 0) * 250;
   var upAlloc    = (s.alloc || 0) * 90.91;
   var upAllocMobile = (s.mobileNew || 0) * 50 / 1.1;
-  var upSub      = upPortLocal + upPortMobile + upPort1300 + upAlloc + upAllocMobile + upSetup + upDesk + upCordless;
+  var upSub      = upPortLocal + upPortMobile + upPort1300 + upAlloc + upAllocMobile + upSetup + upDesk + upCordless + upAta;
   var upGst      = upSub * 0.10;
   var upTotal    = upSub + upGst;
 
@@ -429,6 +431,7 @@ function generateQuote() {
     if (s.setup === 'managed') upRows.push(['Done-for-you set-up', 'One-off, any team size', '$' + upSetup.toFixed(2)]);
     if (s.desk > 0)      upRows.push(['Yealink T43U desk phones', s.desk + ' × $450 (incl. config & postage)', '$' + upDesk.toFixed(2)]);
     if (s.cordless > 0)  upRows.push(['Yealink W76P cordless phones', s.cordless + ' × $400 (incl. config & postage)', '$' + upCordless.toFixed(2)]);
+    if (s.ata > 0)       upRows.push(['Grandstream HT802 phone adaptors', s.ata + ' × $250 (incl. config & postage)', '$' + upAta.toFixed(2)]);
     if (s.softphone > 0) upRows.push(['Softphones (PC & mobile app)', s.softphone + ' users', 'Free']);
 
     doc.autoTable({
@@ -542,6 +545,7 @@ function generateQuote() {
     'Setup Type': s.setup === 'managed' ? 'Done-for-you set-up' : 'Self-setup',
     'Desk Phones (T43U)': s.desk,
     'Cordless Phones (W76P)': s.cordless,
+    'Phone Adaptors (HT802)': s.ata || 0,
     'Softphones': s.softphone,
     'Monthly Total inc GST': '$' + moTotal.toFixed(2),
     'Upfront Total inc GST': '$' + upTotal.toFixed(2),
@@ -593,7 +597,7 @@ function generateQuoteLazy() {
 
 // ── INIT ─────────────────────────────────────────────────────────────────────
 function calcInit() {
-  ['calc-people', 'calc-users', 'calc-xlocal', 'calc-1300', 'calc-1800', 'calc-chan', 'calc-desk', 'calc-cordless'].forEach(function (id) {
+  ['calc-people', 'calc-users', 'calc-xlocal', 'calc-1300', 'calc-1800', 'calc-chan', 'calc-desk', 'calc-cordless', 'calc-ata'].forEach(function (id) {
     var el = document.getElementById(id);
     el.addEventListener('input', function () { updateCalc(); calcUsed('input'); });
     el.addEventListener('change', updateCalc);
