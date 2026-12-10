@@ -167,7 +167,7 @@ The `/compare` page (https://www.click2call.com.au/compare/) is a step-by-step g
 ## Technical Requirements
 
 - **Internet**: A stable, business-grade internet connection (NBN, Fibre, 5G) is required. A minimum of 100kbps of uncongested bandwidth is recommended per concurrent call.
-- **Hardware**: For Cloud PBX, users can use VoIP desk phones (from brands like Yealink, Grandstream), the Click2Call desktop softphone app (Windows/Mac), or the mobile app (iOS/Android). No on-premise server is needed.
+- **Hardware**: For Cloud PBX, users can use VoIP desk phones (from brands like Yealink, Grandstream), the Click2Call Web Phone in a browser on a Mac or Windows computer (nothing to install), the free Click2Call app on iPhone or Android, or other SIP apps. No on-premise server is needed.
 - **Compatibility**: SIP Trunks are compatible with any standard IP PBX. Microsoft Teams Calling requires specific Microsoft 365 licensing.
 
 ## Frequently Asked Questions
@@ -185,7 +185,7 @@ The `/compare` page (https://www.click2call.com.au/compare/) is a step-by-step g
 **Getting started & switching**
 
 8.  **Can I keep my existing phone number?** Yes. Click2Call ports local geographic, mobile, 1300, and 1800 numbers. Every port is a flat $100 including GST. Local numbers usually take 5–10 business days; 1300/1800 can take up to 30 days. The number stays live with your current provider until it moves.
-9.  **Do I need to buy any hardware?** No. Use the Click2Call desktop softphone app (Windows/Mac), the mobile app (iOS/Android), or an existing VoIP/SIP desk phone (Yealink, Grandstream, Cisco). No on-premise PBX server is required.
+9.  **Do I need to buy any hardware?** No. Use the Click2Call Web Phone in a browser on a Mac or Windows computer, the free Click2Call app on iPhone or Android, or an existing VoIP/SIP desk phone (Yealink, Grandstream, Cisco). No on-premise PBX server is required.
 10. **How do I set up my service?** Sign up online, add or port a number, add users and extensions, install the apps, and start calling. Most customers complete self-setup in under an hour. Done-for-you set-up is available if preferred.
 11. **Do you provide on-site installation?** No. Click2Call is set up remotely: self-setup is free with the help guides, or done-for-you set-up is a one-off $300 ex GST at any team size, configured remotely.
 
