@@ -30,4 +30,7 @@
 .fq-all:hover{border-color:var(--fq-g);color:var(--fq-g)}
 .fq-js.fq-folded .fq-all{display:inline-block}
 .fq-none{margin:18px 0 0;color:var(--fq-text)}
+.fq.fq-soft{background:#F7F9F8}
+.fq-soft .fq-search input{background-color:#fff}
+.fq-none a{color:var(--fq-g);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:860px){.fq{padding:52px 0}.fq-in{grid-template-columns:1fr;gap:26px}.fq-side{position:static}.fq-a{padding-right:8px}}
