@@ -2888,9 +2888,9 @@ Save and restart after each step, and repeat until the phone is on the latest fi
 
 Source: https://www.click2call.com.au/help/grandstream-ht801-ht802
 
-A Grandstream HT801 or HT802 (an analogue telephone adaptor, or ATA) lets you plug an ordinary home or office phone — or a fax machine — into Click2Call. Click2Call configures the adaptor for you.
+A Grandstream HT801 or HT802 (an analogue telephone adaptor, or ATA) lets you plug an ordinary home or office phone — or a fax machine — into Click2Call. Adding the adaptor in the portal isn't enough on its own: you also log in to the adaptor once and point it at Click2Call (Steps 2–4). After that, Click2Call configures it for you.
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
 ### Before you start
 
@@ -2909,13 +2909,13 @@ Go to **Voice → Phones → Add a new phone** and set:
 - **Account 1** (and **Account 2** on an HT802): the number for each phone port
 - **Call Waiting:** Disabled if a fax machine is connected
 
-Click **Add Phone**.
+Click **Add Phone**. In **Voice → Line Manager** the number will still show **Not Registered** at this point. That's expected: the adaptor doesn't know about Click2Call until you finish Step 4.
 
 Turning call waiting off matters for fax and answering machines. The beep of a second call can break a fax part-way through. For people, call waiting is usually handy, so leave it on for a port used by staff. It can also be turned off for the number itself: see [call waiting, intercom and caller ID options](https://www.click2call.com.au/help/call-waiting-intercom-and-caller-id-options).
 
 ### Step 2: find the adaptor's IP address
 
-If the adaptor has been used before, factory-reset it first: hold the **Reset** button on the back for about 10 seconds with a paperclip. Plug a phone into the **Phone** port and the adaptor into your router. Lift the handset and dial `***02` — a voice reads out the adaptor's IP address.
+If the adaptor has been used before, was set up by another provider, or you can't log in to it, factory-reset it first: hold the **Reset** button on the back for about 10 seconds with a paperclip. Plug a phone into the **Phone** port and the adaptor into your router. Lift the handset and dial `***02` — a voice reads out the adaptor's IP address.
 
 ### Step 3: log in and set the provisioning server
 
@@ -2951,9 +2951,9 @@ Edit the adaptor in **Voice → Phones** and save. Tick **Send a reboot request 
 ### Troubleshooting
 
 - **No dial tone:** check the phone is in the **Phone** port, not the network port, and that the adaptor has finished restarting.
-- **Can't log in:** newer adaptors use the password printed on the bottom, not admin.
+- **Can't log in:** newer adaptors use the password printed on the bottom, not admin. If neither works, someone has changed the password: factory-reset the adaptor (Step 2), which puts the original password back, then carry on from Step 3.
 - **Calls go silent or audio is one-way:** usually the router. See [Fixing one-way audio and dropped registrations](https://www.click2call.com.au/help/sip-alg-one-way-audio).
-- **Still not provisioning:** check the MAC address in the portal matches the sticker exactly.
+- **Still Not Registered:** check you've done Step 3 on the adaptor itself, and that the MAC address in the portal matches the sticker exactly. Then edit the adaptor in **Voice → Phones**, tick **Send a reboot request to the handset** and save.
 
 Don't connect a back-to-base alarm to the adaptor: alarm diallers send tones that internet calls can't always carry reliably. For devices without a guide, see [SIP settings for desk phones and PBX systems](https://www.click2call.com.au/help/sip-settings-for-devices-and-pbx).
 
