@@ -1,0 +1,33 @@
+/* Compact FAQ (first used on /cloud-pbx/, 10 Dec 2026).
+   Every question and answer is in the page's HTML; faq-compact.js only folds them.
+   Markup: section.fq > .fq-in > (.fq-side + .fq-main > .fq-list > .fq-item > h3 > button.fq-q + .fq-a) */
+.fq{--fq-g:#2E7A3A;--fq-ink:#111827;--fq-text:#374151;--fq-muted:#6B7280;--fq-line:#E5E7EB;background:#fff;padding:72px 0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.fq-in{max-width:1180px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:64px;align-items:start}
+.fq-side{position:sticky;top:96px}
+.fq-eyebrow{display:block;font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--fq-g);margin-bottom:10px}
+.fq-side h2{font-size:clamp(1.7rem,2.8vw,2.2rem);line-height:1.12;font-weight:800;letter-spacing:-.025em;color:var(--fq-ink);margin:0}
+.fq-side p{color:var(--fq-muted);line-height:1.6;margin:14px 0 0}
+.fq-side a{color:var(--fq-g);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.fq-search{display:none;position:relative;margin-top:22px}
+.fq-js .fq-search{display:block}
+.fq-search input{width:100%;box-sizing:border-box;font:inherit;font-size:1rem;color:var(--fq-ink);padding:12px 14px 12px 42px;border:1px solid var(--fq-line);border-radius:12px;background:#F9FAFB url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%236B7280' stroke-width='2'%3E%3Cpath stroke-linecap='round' d='m21 21-4.3-4.3M11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z'/%3E%3C/svg%3E") 13px center/18px no-repeat}
+.fq-search input:focus{outline:2px solid var(--fq-g);outline-offset:1px;background-color:#fff}
+.fq-count{min-height:1.4em;font-size:.86rem;color:var(--fq-muted);margin-top:8px}
+.fq-list{border-top:1px solid var(--fq-line)}
+.fq-item{border-bottom:1px solid var(--fq-line)}
+.fq-item h3{margin:0;font:inherit;letter-spacing:0}
+.fq-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px 2px;background:none;border:0;text-align:left;font:inherit;font-weight:600;font-size:1rem;line-height:1.4;color:var(--fq-ink);cursor:pointer}
+.fq-q:hover{color:var(--fq-g)}
+.fq-q:focus-visible{outline:2px solid var(--fq-g);outline-offset:2px;border-radius:6px}
+.fq-q::after{content:"";flex:none;width:11px;height:11px;margin-right:4px;background:linear-gradient(currentColor,currentColor) center/100% 1.5px no-repeat,linear-gradient(currentColor,currentColor) center/1.5px 100% no-repeat;opacity:.55;transition:transform .2s}
+.fq-q[aria-expanded="true"]::after{transform:rotate(45deg)}
+.fq-a{padding:0 40px 18px 2px;color:var(--fq-text);line-height:1.65;font-size:.97rem}
+.fq-a a{color:var(--fq-g);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.fq-js .fq-a[hidden]{display:none}
+.fq-js.fq-folded .fq-item.fq-extra{display:none}
+.fq-item[hidden]{display:none}
+.fq-all{display:none;margin-top:18px;padding:11px 20px;border:1px solid var(--fq-line);border-radius:999px;background:#fff;font:inherit;font-weight:700;font-size:.95rem;color:var(--fq-ink);cursor:pointer}
+.fq-all:hover{border-color:var(--fq-g);color:var(--fq-g)}
+.fq-js.fq-folded .fq-all{display:inline-block}
+.fq-none{margin:18px 0 0;color:var(--fq-text)}
+@media (max-width:860px){.fq{padding:52px 0}.fq-in{grid-template-columns:1fr;gap:26px}.fq-side{position:static}.fq-a{padding-right:8px}}
