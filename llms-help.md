@@ -8476,7 +8476,7 @@ Edit your Business Profile at any time from the AI Agents section of the portal.
 
 #### Can the AI Agent take messages or book appointments?
 
-The AI Agent is designed to answer questions and provide information based on your Business Profile. For more advanced workflows such as appointment booking, contact the Click2Call support team to discuss your requirements. Sending call details to a CRM is done by webhook or the API, set up by your own developer.
+The AI Agent is designed to answer questions and provide information based on your Business Profile. For more advanced workflows such as appointment booking, contact the Click2Call support team to discuss your requirements. Sending call details to a CRM is done by webhook or the API, set up by your own developer: see [Using the API and webhooks](https://www.click2call.com.au/help/webhooks-and-api-during-your-trial).
 
 #### Is the AI Agent available 24/7?
 
