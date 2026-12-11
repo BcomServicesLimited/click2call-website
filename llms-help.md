@@ -433,7 +433,7 @@ Staff overseas can join the test the same way. They open the Web Phone in a brow
 
 ### What happens after the trial?
 
-At the end of the 7 days, or when your $11 + GST credit runs out (whichever comes first), your outbound calling will be suspended until you add a payment method and top up your account.
+When your $11 + GST credit runs out, outbound calling stops until you add a payment method and top up your account. At the end of the 7 days we email you, and if no credit or payment method has been added, the account is closed no earlier than 7 days after that email.
 
 #### Building your setup after the trial
 
@@ -451,7 +451,7 @@ Ready to keep it? Here’s what to do before your 7 days are up.
 
 [#### Add a card and credit
 
-Outbound calls stop at day 7, or sooner if the $11 + GST runs out](https://www.click2call.com.au/help/how-to-add-account-credit)
+Outbound calls stop when the $11 + GST credit runs out](https://www.click2call.com.au/help/how-to-add-account-credit)
 [#### Keep your existing number
 
 Bring it across for $100 inc GST. It keeps working until it moves.](https://www.click2call.com.au/help/how-to-port-number)
@@ -598,7 +598,7 @@ Bring it across for $100 inc GST. It keeps working until it moves.](https://www.
 $25 a line a month ex GST, each with their own number and 300 outbound minutes](https://www.click2call.com.au/help/how-to-add-user)
 [#### Keep it after the trial
 
-Add a card and credit before day 7 so outbound calls keep working](https://www.click2call.com.au/help/how-to-add-account-credit)
+Add a card and credit before the trial ends so your account stays open and outbound calls keep working](https://www.click2call.com.au/help/how-to-add-account-credit)
 
 ## Adding Credit: Top-ups and Automatic Payments
 
