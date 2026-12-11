@@ -7,8 +7,9 @@
 // ── CALCULATOR STATE ──────────────────────────────────────────────────────────
 // Step 1 picks the business number (new or kept, and its kind); step 2 picks who
 // makes calls. calcState keeps the shape generateQuote() and the Formspree
-// payload expect. Fees: new local free, new 04 mobile $50 inc GST, new 1300/1800
-// $100 inc GST, moving (porting) any number $100 inc GST.
+// payload expect. Fees (Royce, 11 Dec 2026): new local free, new 04 mobile $50 + GST
+// establishment fee, new 1300/1800 $100 + GST establishment fee, moving (porting)
+// any number $100 + GST.
 var calcState = {
   users: 0, local: 1, mobile: 0, n1300: 0, n1800: 0,
   portLocal: 0, port1300: 0, portMobile: 0, mobileNew: 0, alloc: 0,
@@ -103,11 +104,11 @@ function updateCalc() {
 
   // ── One-off ──
   var feeMain = 0, feeLabel;
-  if (!isNew) { feeMain = 100 / 1.1; feeLabel = 'Moving your existing ' + name + ' across'; }
-  else if (t === 'mobile') { feeMain = 50 / 1.1; feeLabel = 'New 04 mobile number (allocation fee)'; }
-  else if (inboundOnly) { feeMain = 100 / 1.1; feeLabel = 'New ' + name + ' (allocation fee)'; }
+  if (!isNew) { feeMain = 100; feeLabel = 'Moving your existing ' + name + ' across'; }
+  else if (t === 'mobile') { feeMain = 50; feeLabel = 'New 04 mobile number (establishment fee)'; }
+  else if (inboundOnly) { feeMain = 100; feeLabel = 'New ' + name + ' (establishment fee)'; }
   else { feeLabel = 'Setting up a new local number'; }
-  var upX = (x1300 + x1800) * 100 / 1.1;
+  var upX = (x1300 + x1800) * 100;
   var setupUsers = people;
   var upSetup = setup === 'managed' ? 300 : 0; // flat one-off $300 ex GST at every team size, no free tier (Royce, 27 Nov 2026)
   var upDesk = desk * 450, upCordless = cordless * 400, upAta = ata * 250;
@@ -115,7 +116,7 @@ function updateCalc() {
   var upGst = upSub * 0.10, upTotal = upSub + upGst;
   var u = calcLine(feeLabel, feeMain > 0 ? fmt(feeMain) : 'Free');
   if (!isNew && t === 'mobile') u += calcLine('Note: a moved 04 mobile leaves the mobile network, so its SIM stops working', '', 'note');
-  if (x1300 + x1800 > 0) u += calcLine('Extra 1300/1800 numbers (' + (x1300 + x1800) + ' &times; $90.91)', fmt(upX));
+  if (x1300 + x1800 > 0) u += calcLine('Extra 1300/1800 numbers (' + (x1300 + x1800) + ' &times; $100.00)', fmt(upX));
   if (upSetup > 0) u += calcLine('Done-for-you set-up (one-off, any team size)', fmt(upSetup));
   if (desk > 0) u += calcLine('Yealink T43U (' + desk + ' &times; $450)', fmt(upDesk));
   if (cordless > 0) u += calcLine('Yealink W76P (' + cordless + ' &times; $400)', fmt(upCordless));
@@ -139,13 +140,13 @@ function updateCalc() {
   document.querySelectorAll('[data-fee]').forEach(function (el) { el.textContent = fees[el.getAttribute('data-fee')]; });
   var notes = {
     'new-local': 'A local 02, 03, 07 or 08 number. Free to set up, then $10 a month.',
-    'new-mobile': 'A new Australian 04 mobile number, which can also send and receive texts. $50 inc GST once, then $10 a month. No SIM card: it works in the app.',
-    'new-1300': 'A national 1300 number; callers pay a local rate. $100 inc GST once, then $10 a month plus 20c a minute for calls in. Receives calls only.',
-    'new-1800': 'A toll-free 1800 number. $100 inc GST once, then $10 a month plus 20c a minute for calls in. Receives calls only.',
-    'keep-local': 'Your existing local number moves across for $100 inc GST once, then $10 a month. Usually 5 to 10 business days.',
-    'keep-mobile': 'Your existing mobile number moves across for $100 inc GST once, then $10 a month. Once moved, its SIM card stops working.',
-    'keep-1300': 'Your existing 1300 number moves across for $100 inc GST once, then $10 a month. Can take up to 30 days.',
-    'keep-1800': 'Your existing 1800 number moves across for $100 inc GST once, then $10 a month. Can take up to 30 days.'
+    'new-mobile': 'A new Australian 04 mobile number, which can also send and receive texts. $50 + GST ($55 inc GST) establishment fee once, then $10 a month. No SIM card: it works in the app.',
+    'new-1300': 'A national 1300 number; callers pay a local rate. $100 + GST ($110 inc GST) establishment fee once, then $10 a month plus 20c a minute for calls in. Receives calls only.',
+    'new-1800': 'A toll-free 1800 number. $100 + GST ($110 inc GST) establishment fee once, then $10 a month plus 20c a minute for calls in. Receives calls only.',
+    'keep-local': 'Your existing local number moves across for $100 + GST ($110 inc GST) once, then $10 a month. Usually 5 to 10 business days.',
+    'keep-mobile': 'Your existing mobile number moves across for $100 + GST ($110 inc GST) once, then $10 a month. Once moved, its SIM card stops working.',
+    'keep-1300': 'Your existing 1300 number moves across for $100 + GST ($110 inc GST) once, then $10 a month. Can take up to 30 days.',
+    'keep-1800': 'Your existing 1800 number moves across for $100 + GST ($110 inc GST) once, then $10 a month. Can take up to 30 days.'
   };
   document.getElementById('calc-type-note').textContent = notes[calcSrc + '-' + t];
   // (team notes are static text in step 3)
@@ -278,9 +279,9 @@ function generateQuote() {
   var moTotal = moSub + moGst;
   var mins    = s.users * 300;
 
-  var upPortLocal  = s.portLocal * 90.91;
-  var upPort1300   = s.port1300 * 90.91;
-  var upPortMobile = (s.portMobile || 0) * 90.91;
+  var upPortLocal  = s.portLocal * 100;
+  var upPort1300   = s.port1300 * 100;
+  var upPortMobile = (s.portMobile || 0) * 100;
   var upSetup = 0;
   if (s.setup === 'managed') {
     upSetup = 300; // flat one-off $300 ex GST at every team size (Royce, 27 Nov 2026)
@@ -288,8 +289,8 @@ function generateQuote() {
   var upDesk     = s.desk * 450;
   var upCordless = s.cordless * 400;
   var upAta      = (s.ata || 0) * 250;
-  var upAlloc    = (s.alloc || 0) * 90.91;
-  var upAllocMobile = (s.mobileNew || 0) * 50 / 1.1;
+  var upAlloc    = (s.alloc || 0) * 100;
+  var upAllocMobile = (s.mobileNew || 0) * 50;
   var upSub      = upPortLocal + upPortMobile + upPort1300 + upAlloc + upAllocMobile + upSetup + upDesk + upCordless + upAta;
   var upGst      = upSub * 0.10;
   var upTotal    = upSub + upGst;
@@ -423,11 +424,11 @@ function generateQuote() {
     y += 5;
 
     var upRows = [];
-    if (s.portLocal > 0)  upRows.push(['Port local number', s.portLocal + ' × $90.91', '$' + upPortLocal.toFixed(2)]);
-    if (s.portMobile > 0) upRows.push(['Port 04 mobile number', s.portMobile + ' × $90.91', '$' + upPortMobile.toFixed(2)]);
-    if (s.port1300 > 0)   upRows.push(['Port 1300/1800 number', s.port1300 + ' × $90.91', '$' + upPort1300.toFixed(2)]);
-    if (s.alloc > 0)      upRows.push(['New 1300/1800 number allocation', s.alloc + ' × $90.91', '$' + upAlloc.toFixed(2)]);
-    if (s.mobileNew > 0)  upRows.push(['New 04 mobile number allocation', s.mobileNew + ' × $45.45', '$' + upAllocMobile.toFixed(2)]);
+    if (s.portLocal > 0)  upRows.push(['Port local number', s.portLocal + ' × $100.00', '$' + upPortLocal.toFixed(2)]);
+    if (s.portMobile > 0) upRows.push(['Port 04 mobile number', s.portMobile + ' × $100.00', '$' + upPortMobile.toFixed(2)]);
+    if (s.port1300 > 0)   upRows.push(['Port 1300/1800 number', s.port1300 + ' × $100.00', '$' + upPort1300.toFixed(2)]);
+    if (s.alloc > 0)      upRows.push(['New 1300/1800 number establishment fee', s.alloc + ' × $100.00', '$' + upAlloc.toFixed(2)]);
+    if (s.mobileNew > 0)  upRows.push(['New 04 mobile number establishment fee', s.mobileNew + ' × $50.00', '$' + upAllocMobile.toFixed(2)]);
     if (s.setup === 'managed') upRows.push(['Done-for-you set-up', 'One-off, any team size', '$' + upSetup.toFixed(2)]);
     if (s.desk > 0)      upRows.push(['Yealink T43U desk phones', s.desk + ' × $450 (incl. config & postage)', '$' + upDesk.toFixed(2)]);
     if (s.cordless > 0)  upRows.push(['Yealink W76P cordless phones', s.cordless + ' × $400 (incl. config & postage)', '$' + upCordless.toFixed(2)]);
@@ -491,7 +492,7 @@ function generateQuote() {
     'Each Business Line includes 300 outbound minutes a month, then the same rates apply.',
     'Incoming calls to local and 04 numbers are free.',
     'In most cases, your existing service stays active during porting.',
-    'Number porting is $100 inc GST per number and typically takes 5–10 business days (1300/1800 up to 30 days).',
+    'Number porting is $100 + GST ($110 inc GST) per number and typically takes 5–10 business days (1300/1800 up to 30 days).',
     'Self-setup is free. Done-for-you set-up is a one-off $300 ex GST, whatever the size of your team.',
     'All prices are in Australian dollars and exclude GST unless stated.',
     'Full terms and conditions: click2call.com.au/terms/',

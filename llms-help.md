@@ -454,7 +454,7 @@ Ready to keep it? Here’s what to do before your 7 days are up.
 Outbound calls stop when the $11 + GST credit runs out](https://www.click2call.com.au/help/how-to-add-account-credit)
 [#### Keep your existing number
 
-Bring it across for $100 inc GST. It keeps working until it moves.](https://www.click2call.com.au/help/how-to-port-number)
+Bring it across for $100 + GST ($110 inc GST). It keeps working until it moves.](https://www.click2call.com.au/help/how-to-port-number)
 [#### Add your team
 
 A $25 Business Line for each person, with their own number and 300 minutes (ex GST)](https://www.click2call.com.au/help/how-to-add-user)
@@ -592,7 +592,7 @@ Calls working? Here’s how to make it your business line.
 Business hours to your mobile, voicemail to email after hours](https://www.click2call.com.au/help/how-to-forward-calls-to-mobile)
 [#### Keep your existing number
 
-Bring it across for $100 inc GST. It keeps working until it moves.](https://www.click2call.com.au/help/how-to-port-number)
+Bring it across for $100 + GST ($110 inc GST). It keeps working until it moves.](https://www.click2call.com.au/help/how-to-port-number)
 [#### Add your team
 
 $25 a line a month ex GST, each with their own number and 300 outbound minutes](https://www.click2call.com.au/help/how-to-add-user)
@@ -895,7 +895,7 @@ Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Upd
 
 ### What you need
 
-An Australian mobile number on your account. We can add a new one for a one-off $50 allocation fee including GST, then $10 a month, or you can port your own mobile number for a one-off $100 including GST, then $10 a month. A landline, 1300 or 1800 number can't send or receive texts.
+An Australian mobile number on your account. We can add a new one for a one-off $50 + GST ($55 including GST) establishment fee, then $10 a month, or you can port your own mobile number for a one-off $100 + GST ($110 including GST), then $10 a month. A landline, 1300 or 1800 number can't send or receive texts.
 
 Sending is off until our support team turns it on. Contact support and ask for SMS to be enabled; we verify your identity before sending is allowed. Until then, the Compose and Groups pages under **SMS** say that sending is not enabled.
 
@@ -947,7 +947,7 @@ The portal API includes SMS functions to send messages, read replies and manage 
 
 ### Cost
 
-Each text costs 20c (ex GST), billed to your account. The mobile number it sends from is $10 a month (ex GST). A new mobile number also has a one-off $50 allocation fee including GST.
+Each text costs 20c (ex GST), billed to your account. The mobile number it sends from is $10 a month (ex GST). A new mobile number also has a one-off $50 + GST ($55 including GST) establishment fee.
 
 ## Adding a Phone Number
 
@@ -1077,8 +1077,8 @@ Your new Sydney number **02 7238 0358** is now active. Next steps you might want
 
 ### 1300 numbers
 
-- **A new [1300 or 1800 number](https://www.click2call.com.au/1300-numbers/) has a one-off $100 allocation fee including GST.** It is allocated automatically, so we cannot offer a list to choose from. After the allocation fee it costs the usual monthly plan for the number. New local numbers have no allocation fee, and a new 04 mobile number is a one-off $50 including GST.
-- **To choose a specific 1300 number,** search for one and register it yourself at The Numbering System (you create a login there). This costs more upfront: their number fee, plus our $100 porting fee to bring it to Click2Call. See [Porting a number](https://www.click2call.com.au/help/how-to-port-number).
+- **A new [1300 or 1800 number](https://www.click2call.com.au/1300-numbers/) has a one-off $100 + GST ($110 including GST) establishment fee.** It is allocated automatically, so we cannot offer a list to choose from. After the establishment fee it costs the usual monthly plan for the number. New local numbers have no establishment fee, and a new 04 mobile number is a one-off $50 + GST ($55 including GST).
+- **To choose a specific 1300 number,** search for one and register it yourself at The Numbering System (you create a login there). This costs more upfront: their number fee, plus our $100 + GST porting fee to bring it to Click2Call. See [Porting a number](https://www.click2call.com.au/help/how-to-port-number).
 
 **Good to know:** We do not recommend a 1300 number as your outgoing caller ID: some carriers do not support it and show the call as a private number. Use a local number for outgoing calls.
 
@@ -1098,7 +1098,7 @@ Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Upd
 
 - **The account details exactly as the bill shows them:** the carrier's account number, the account-holder name and the service address (step 2 below).
 
-- **Enough credit for the fee:** $100 including GST per number, any type, taken from your balance when the port completes. See [costs and timings by number type](https://www.click2call.com.au/number-porting/#costs).
+- **Enough credit for the fee:** $100 + GST ($110 including GST) per number, any type, taken from your balance when the port completes. See [costs and timings by number type](https://www.click2call.com.au/number-porting/#costs).
 
 - **A mobile number?** Eligibility depends on your current carrier, so ask support to confirm before you submit.
 
@@ -1170,7 +1170,7 @@ The [electrician example setup](https://www.click2call.com.au/case-studies/tradi
 
 ### What It Costs After the Port
 
-The $100 including GST port fee is one-off. After that, a ported number runs on its own plan like any other number: $10 + GST a month as a Business Number, or $25 + GST a month as a Business Line with 300 outbound minutes. For example, a three-person office keeping its existing number pays $85 a month ($75 for three Business Lines plus $10 for the ported number), plus the $100 port fee once. See [plans, numbers and channels](https://www.click2call.com.au/help/plans-numbers-and-channels) for how numbers and lines fit together, or the [number porting guide](https://www.click2call.com.au/number-porting/#costs) for costs and timings by number type.
+The $100 + GST ($110 including GST) port fee is one-off. After that, a ported number runs on its own plan like any other number: $10 + GST a month as a Business Number, or $25 + GST a month as a Business Line with 300 outbound minutes. For example, a three-person office keeping its existing number pays $85 a month ($75 for three Business Lines plus $10 for the ported number), plus the $100 + GST port fee once. See [plans, numbers and channels](https://www.click2call.com.au/help/plans-numbers-and-channels) for how numbers and lines fit together, or the [number porting guide](https://www.click2call.com.au/number-porting/#costs) for costs and timings by number type.
 
 # Extensions & Users
 
@@ -4656,7 +4656,7 @@ The app is working. Here’s what most people do next.
 Test a call in and out on your new number](https://www.click2call.com.au/help/how-to-make-your-first-call)
 [#### Keep your existing number
 
-Bring it across for $100 inc GST. It keeps working until it moves.](https://www.click2call.com.au/help/how-to-port-number)
+Bring it across for $100 + GST ($110 inc GST). It keeps working until it moves.](https://www.click2call.com.au/help/how-to-port-number)
 [#### Add your team
 
 A $25 Business Line for each person, with their own number and 300 minutes (ex GST)](https://www.click2call.com.au/help/how-to-add-user)
@@ -6950,7 +6950,7 @@ Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Upd
 | Teams Line | $25 + GST a month ($27.50) | A number used for calling inside Microsoft Teams. Each Teams user needs this line: a Business Number can’t be used with Teams. Done-for-you set-up is a one-off $300 + GST, whatever the size of your team. |
 | Internal extension | Free | A short extension on your phone system, for a person, a voicemail box or a feature. |
 
-New 04 mobile numbers have a one-off $50 allocation fee including GST, which new local numbers don’t. After that they cost the same as a local number: $10 + GST a month to receive calls, or $25 + GST a month as a Business Line with 300 outbound minutes included. We add a new mobile number to your account by hand, usually within 24 hours, Monday to Friday, and we email you when the number is active.
+New 04 mobile numbers have a one-off $50 + GST ($55 including GST) establishment fee, which new local numbers don’t. After that they cost the same as a local number: $10 + GST a month to receive calls, or $25 + GST a month as a Business Line with 300 outbound minutes included. We add a new mobile number to your account by hand, usually within 24 hours, Monday to Friday, and we email you when the number is active.
 
 When you add a number partway through a month, you first pay for the part of the month that is left. After that it is charged in full each month.
 
