@@ -347,7 +347,7 @@ function generateQuote() {
   doc.setTextColor(75,85,99);
   doc.setFontSize(8.5);
   doc.text(name, margin, y);
-  doc.text('BCOM Services Pty Ltd', W/2 + 5, y);
+  doc.text('Bcom Services Pty Ltd', W/2 + 5, y);
   y += 4.5;
   doc.text(email, margin, y);
   doc.text('ABN: 92 636 893 108', W/2 + 5, y);
@@ -514,7 +514,7 @@ function generateQuote() {
   doc.line(margin, y - 3, W - margin, y - 3);
   doc.setFontSize(7.5);
   doc.setTextColor(156,163,175);
-  doc.text('Click2Call is a service operated by BCOM Services Pty Ltd  |  ABN: 92 636 893 108  |  Queensland, Australia', W/2, y, {align:'center'});
+  doc.text('Click2Call is a service operated by Bcom Services Pty Ltd  |  ABN: 92 636 893 108  |  Queensland, Australia', W/2, y, {align:'center'});
 
   // Save
   doc.save('Click2Call-Quote-' + quoteNum + '.pdf');
