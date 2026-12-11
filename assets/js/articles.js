@@ -68,17 +68,6 @@ var HELP_ARTICLES = [
   },
 
   {
-    url:      "/help/zoho-crm-integration",
-    title:    "Connecting Zoho CRM",
-    desc:     "Click2Call connects to Zoho CRM so your team can click a number in Zoho to call it, see who's calling before they answer, and keep every call, note and.",
-    tags:     "zoho crm integration phonebridge click to dial call logging recordings",
-    category: "getting-started",
-    readTime: "2 min read",
-    featured: true,
-    pinned:   false
-  },
-
-  {
     url:      "/help/call-quality-and-starlink",
     title:    "Call Quality: Codecs, Your Connection and Starlink",
     desc:     "Most call quality problems come from the internet connection, not the phone service. This guide covers the settings that affect quality, what your.",

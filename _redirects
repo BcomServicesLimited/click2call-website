@@ -144,6 +144,10 @@
 /help/secure-voip-windows-tips  /help/web-phone  301
 /help/secure-voip-windows-tips.html  /help/web-phone  301
 
+# --- Zoho CRM guide (the ready-made integration no longer exists, Dec 2026) ---
+/help/zoho-crm-integration  /help/webhooks-and-api-during-your-trial#kb-crm  301
+/help/zoho-crm-integration.html  /help/webhooks-and-api-during-your-trial#kb-crm  301
+
 # --- Old AI Agents page (removed earlier in 2026) ---
 /ai-agents  /ai-receptionist/  301
 /ai-agents/  /ai-receptionist/  301

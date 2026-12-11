@@ -90,7 +90,7 @@ If you add a "call me" button to your website, have your server check the number
 
 ### Related tools
 
-To record what happened on the call afterwards, use webhooks. They report when a call rings, is answered, ends or doesn't connect. See [Using the API and webhooks](https://www.click2call.com.au/help/webhooks-and-api-during-your-trial). Zoho CRM users get click-to-call built in, with no code. See [Connecting Zoho CRM](https://www.click2call.com.au/help/zoho-crm-integration).
+To record what happened on the call afterwards, use webhooks. They report when a call rings, is answered, ends or doesn't connect. See [Using the API and webhooks](https://www.click2call.com.au/help/webhooks-and-api-during-your-trial).
 
 ## Browser Calling with WebRTC (SIP over WebSocket)
 
@@ -185,77 +185,6 @@ In **Voice → Line Manager**, the line's status dot turns from red to online on
 - **Incoming calls don't ring your app:** another device may be registered with the same line, or a forwarding rule such as Forward Always is on for that number.
 
 To react to calls in your own systems, for example to log them against a customer, use webhooks rather than parsing SIP in the browser. They report ringing, answered, ended and missed calls. See [Using the API and webhooks](https://www.click2call.com.au/help/webhooks-and-api-during-your-trial) and the [Developer API](https://www.click2call.com.au/api/). Click2Call supports the platform and these settings, but not your application code.
-
-## Connecting Zoho CRM
-
-Source: https://www.click2call.com.au/help/zoho-crm-integration
-
-Click2Call connects to Zoho CRM so your team can click a number in Zoho to call it, see who's calling before they answer, and keep every call, note and recording in the CRM. The integration is free for all Click2Call customers.
-
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
-
-### Before you start
-
-- **A Zoho CRM administrator.** Installing a telephony extension and accepting the connection need an admin login in Zoho.
-- **A Click2Call portal login** that can open **Voice → CRM Integration**.
-- **A phone for each Zoho user.** Every person who will call from Zoho needs their own Click2Call number or extension, with a desk phone, the app or the [Web Phone](https://www.click2call.com.au/help/web-phone) signed in to it. Zoho doesn't carry the call audio. Your phone does.
-- **Matching email addresses.** Click2Call lists your Zoho users by the email address on their Zoho account, so it helps to know who is who before Step 3.
-
-### Step 1: install the extension in Zoho
-
-- In Zoho CRM, go to **Settings → Channels → Telephony**.
-- In the telephony marketplace, find your phone provider's PhoneBridge extension and click **Install**. If you can't find it, contact support and we'll help.
-- Choose which users get calling, or **All Users**.
-
-Only users you include here see the call button and popups, so add new staff to the extension when they join.
-
-### Step 2: connect it in the Click2Call portal
-
-- In the portal, go to **Voice → CRM Integration** and click the Zoho logo.
-- Click the link to register with the **Zoho Phone Bridge Service**.
-- Sign in with your Zoho account and click **Accept**.
-- Back in the portal, check **Zoho Phone Bridge Connected** is ticked, then click **Enable Zoho Integration**.
-
-### Step 3: match Zoho users to phone numbers
-
-Your Zoho users are listed with their email addresses. For each one:
-
-- Under **Monitored Phone number(s)**, choose the numbers whose calls should appear in their Zoho. Hold Ctrl (or Cmd on a Mac) to pick more than one.
-- Under **Click to Dial**, choose the phone that rings when they click a number in Zoho.
-
-Click **Apply Settings** and check for errors.
-
-The two settings do different jobs:
-
-- **Monitored Phone number(s)** decides which calls pop up and get logged for that user. Pick the numbers they answer.
-- **Click to Dial** decides which phone rings first when they click a number. Pick the line they're signed in to.
-
-Example: a Sydney real estate agency has a main 02 number answered by reception, and each agent has their own extension. Reception monitors the main number and clicks to dial from the front desk phone. Each agent monitors their own extension and the main number, so they see every call from a vendor, and clicks to dial from their own extension.
-
-### Using it
-
-- **Calling out:** hover over a number in Zoho and click **Call**. Your phone rings first. Answer it, and Click2Call dials the customer.
-- **During the call:** a popup shows the call status and a timer. Type notes as you talk.
-- **After the call:** add notes and follow-up actions, then click **Done**.
-- **Incoming calls:** a popup shows the caller's details if they're in Zoho.
-
-Every call appears under the **Calls** tab in Zoho. If call recording is on, the recording is attached to the call and can be played in Zoho after a minute or two. See [Viewing call recordings](https://www.click2call.com.au/help/how-to-view-call-recordings).
-
-Calls made through Zoho are normal outgoing calls from your Click2Call line, billed the same way. The call to your own phone first is part of the click-to-dial process. Calls to customers use the line's included minutes first.
-
-### If something doesn't work
-
-- **No Call button in Zoho:** the user isn't included in the extension's users in Step 1, or the integration hasn't been enabled in Step 2.
-- **Clicking Call does nothing, or your phone doesn't ring:** check the user has a **Click to Dial** phone in Step 3, and that a phone or app is signed in to that line. Its status dot in **Voice → Line Manager** should be online.
-- **No popup for incoming calls:** the number called isn't in that user's **Monitored Phone number(s)**. Popups appear in Zoho CRM while it's open in the browser.
-- **Caller shows as unknown:** the caller's number isn't saved on a contact or lead in Zoho, or it's saved in a different format. Add it to the record and the next call matches.
-- **No recording on the call:** call recording isn't turned on for that line, or the recording hasn't finished processing yet.
-
-When someone leaves, remove them from the extension's users in Zoho and from their line in Step 3, so their calls stop logging under their name. If **Zoho Phone Bridge Connected** shows unticked, repeat Step 2.
-
-### Using a different CRM?
-
-There's no ready-made integration for HubSpot, Salesforce, Pipedrive or HighLevel. A developer can connect them with Click2Call's webhooks, which report each call as it rings, is answered and ends, and the [call setup API](https://www.click2call.com.au/help/call-setup-api), which adds click-to-call. See [Using the API and webhooks](https://www.click2call.com.au/help/webhooks-and-api-during-your-trial).
 
 ## Using the API and Webhooks on a Trial Account
 
@@ -384,7 +313,7 @@ Support can check whether Click2Call sent the event. Debugging your integration 
 
 ### Connecting a CRM such as HighLevel
 
-Zoho CRM is the exception: it has a free ready-made integration. See [Connecting Zoho CRM](https://www.click2call.com.au/help/zoho-crm-integration). There is no ready-made integration for HighLevel (GoHighLevel, including white-label versions such as TekMatix), HubSpot, Salesforce or Pipedrive. Your CRM consultant or developer connects it with our webhooks: they fire when a call rings, is answered, ends or is missed, and again with the AI summary and transcript once processing finishes. HighLevel workflows can receive webhooks, so summaries and transcripts can be saved against the right contact. Looking up contacts or booking into a CRM calendar during a call is custom work on the CRM side.
+There is no ready-made integration for any CRM, including HighLevel (GoHighLevel, including white-label versions such as TekMatix), HubSpot, Salesforce, Pipedrive and Zoho. Your CRM consultant or developer connects it with our webhooks: they fire when a call rings, is answered, ends or is missed, and again with the AI summary and transcript once processing finishes. HighLevel workflows can receive webhooks, so summaries and transcripts can be saved against the right contact. Looking up contacts or booking into a CRM calendar during a call is custom work on the CRM side.
 
 There is no direct Google Drive or Google Workspace connection. Recordings, transcripts and summaries can be emailed after each call, or sent on through the same webhooks with a tool such as Zapier or Make.
 

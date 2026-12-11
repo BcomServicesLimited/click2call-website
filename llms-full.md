@@ -207,7 +207,7 @@ The `/compare` page (https://www.click2call.com.au/compare/) is a step-by-step g
 19. **How does the AI Receptionist work?** It is a 24/7 conversational AI that answers inbound calls, understands natural language, and routes callers, answers FAQs, takes messages, or books appointments. It can answer all calls, only after-hours calls, or only when the team is busy.
 20. **Is the AI Receptionist just a fancy IVR menu?** No. A traditional IVR makes callers press keys through fixed options. The AI Receptionist uses natural-language understanding so callers speak normally and are routed intelligently.
 21. **How accurate is the call transcription?** Transcription is tuned for Australian accents and terminology, with over 95% accuracy in standard business conversations — dependable for compliance, training, and CRM records.
-22. **Can the AI tools integrate with my CRM?** Yes. Recordings, transcripts, and summaries can be logged automatically against customer records in popular CRM platforms via the Click2Call API.
+22. **Can the AI tools integrate with my CRM?** There is no ready-made CRM integration. Call details, transcripts and summaries can be sent to your CRM by webhook or the API, set up by your own developer.
 
 **Microsoft Teams & SIP**
 
@@ -247,7 +247,7 @@ Click2Call provides two distinct access points depending on whether a customer i
 
 ## Help Centre
 
-The Click2Call Help Centre has 90 step-by-step guides for setting up and running a Click2Call phone system. The full text of every guide is in one file: https://www.click2call.com.au/llms-help.md
+The Click2Call Help Centre has 89 step-by-step guides for setting up and running a Click2Call phone system. The full text of every guide is in one file: https://www.click2call.com.au/llms-help.md
 
 - **Help Centre Index**: [https://www.click2call.com.au/help](https://www.click2call.com.au/help/) — Browse all how-to guides by category.
 - **Full text of all help guides**: [https://www.click2call.com.au/llms-help.md](https://www.click2call.com.au/llms-help.md)
@@ -255,7 +255,6 @@ The Click2Call Help Centre has 90 step-by-step guides for setting up and running
 ### Getting Started
 - **Starting a Call from a Web Link (Call Setup API)**: [https://www.click2call.com.au/help/call-setup-api](https://www.click2call.com.au/help/call-setup-api) — The call setup API connects two phone numbers with a single web request. Click2Call rings the first number, and when it's answered, dials the second. It's.
 - **Browser Calling with WebRTC (SIP over WebSocket)**: [https://www.click2call.com.au/help/webrtc-sip-over-websocket](https://www.click2call.com.au/help/webrtc-sip-over-websocket) — You can register a Click2Call number from a web browser, using SIP over a secure WebSocket (WSS). This lets you build calling into your own web app with a.
-- **Connecting Zoho CRM**: [https://www.click2call.com.au/help/zoho-crm-integration](https://www.click2call.com.au/help/zoho-crm-integration) — Click2Call connects to Zoho CRM so your team can click a number in Zoho to call it, see who's calling before they answer, and keep every call, note and.
 - **Using the API and Webhooks on a Trial Account**: [https://www.click2call.com.au/help/webhooks-and-api-during-your-trial](https://www.click2call.com.au/help/webhooks-and-api-during-your-trial) — The trial includes the full API and webhooks. Set up a webhook, see the call states and fields it sends, and check why one did not arrive.
 - **Activating Your Account**: [https://www.click2call.com.au/help/how-to-activate-account](https://www.click2call.com.au/help/how-to-activate-account)
 - **Understanding Your Free Trial**: [https://www.click2call.com.au/help/understanding-your-free-trial](https://www.click2call.com.au/help/understanding-your-free-trial) — What the $11 trial credit covers, what to set up during the 7 days, and how to upgrade to a paid plan when the trial ends.
@@ -376,7 +375,7 @@ Click2Call provides tailored VoIP and Cloud PBX solutions for specific Australia
 
 ### VoIP for Tradies Australia
 URL: https://www.click2call.com.au/voip-tradies-australia/
-Rebuilt October 2026. Phone systems for Australian trade businesses. A business number can forward to the mobile you already carry (the most dependable way to receive calls on the road; forwarded calls are billed as outbound from your line) and the Click2Call app makes outgoing calls show the business number. The Answer Agent (included free) rings your phone first (20 seconds by default), then asks for the caller's name, number, suburb and job and emails the details with a transcript; it does not quote or book. Also covers missed-call alerts by SMS or email, after-hours emergency routing, simPRO Premium softphone (about 20 minutes, port 5060 not 5061), the free Zoho CRM integration, porting ($100 inc GST; mobile porting depends on the carrier and the SIM loses the number), Starlink and SMS. $25 per line per month ex GST, no lock-in.
+Rebuilt October 2026. Phone systems for Australian trade businesses. A business number can forward to the mobile you already carry (the most dependable way to receive calls on the road; forwarded calls are billed as outbound from your line) and the Click2Call app makes outgoing calls show the business number. The Answer Agent (included free) rings your phone first (20 seconds by default), then asks for the caller's name, number, suburb and job and emails the details with a transcript; it does not quote or book. Also covers missed-call alerts by SMS or email, after-hours emergency routing, simPRO Premium softphone (about 20 minutes, port 5060 not 5061), the API and webhooks for other job software and CRMs, porting ($100 inc GST; mobile porting depends on the carrier and the SIM loses the number), Starlink and SMS. $25 per line per month ex GST, no lock-in.
 
 ### VoIP for Real Estate Agents
 URL: https://www.click2call.com.au/voip-real-estate-agents-australia/
