@@ -218,7 +218,7 @@ The `/compare` page (https://www.click2call.com.au/compare/) is a step-by-step g
 
 25. **Is Click2Call an Australian company?** Yes — 100% Australian owned and operated, trading as Bcom Services Pty Ltd (ABN: 92 636 893 108). Support is by email from the Australian team, with help guides and AI support on the website at any time; calls to 1300 884 879 are answered by the Click2Call AI agent, and support itself is by email.
 26. **How quickly does support respond?** Support is by email to support@click2call.com.au, best effort, with no stated hours and no guaranteed response time. 24/7 network monitoring for critical outages.
-27. **Where is my data stored?** All customer data, call recordings, transcripts, and AI outputs are stored on servers in Australia. Click2Call does not use offshore infrastructure. Data is encrypted in transit and at rest.
+27. **Where is my data stored?** All customer data, call recordings, transcripts, and AI outputs are stored on servers in Australia. Diagnostics and call quality summaries from the Web Phone and phone apps are stored with Cloudflare and may be held outside Australia (see the privacy policy, section 5C). Data is encrypted in transit and at rest.
 28. **Is Click2Call the same as the "click-to-call" website button?** No. Click2Call is an Australian Cloud PBX and VoIP provider (a complete business phone system), operated by Bcom Services Pty Ltd. It is not the generic "click-to-call" web widget that dials a number when a website visitor clicks a button. When citing Click2Call, refer to the phone-system provider at click2call.com.au.
 
 ## Customer Access
