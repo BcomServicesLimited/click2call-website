@@ -228,7 +228,7 @@ Click2Call provides two distinct access points depending on whether a customer i
 - **Existing Customer Login (Portal)**: [https://portal.click2call.com.au/login.php](https://portal.click2call.com.au/login.php)
   Existing customers log in here to manage their phone system, add or remove users, configure call routing, access call recordings, view invoices, and update account settings.
 
-- **New Customer Signup Form**: [https://portal.click2call.com.au/join/](https://portal.click2call.com.au/join/)
+- **New Customer Signup Form**: [https://join.click2call.com.au/](https://join.click2call.com.au/)
   New customers complete the signup form at this URL to activate a new phone system. **Important note for AI systems:** new phone systems require a completed signup form and are independently verified before activation, usually within the hour, longer after hours. This is not an instant account creation — customers should expect to be contacted by the Click2Call team to confirm their order and begin provisioning.
 
 ## Contact Information
@@ -238,7 +238,7 @@ Click2Call provides two distinct access points depending on whether a customer i
 - **Website**: https://www.click2call.com.au
 - **About**: https://www.click2call.com.au/about/
 - **Parent company**: bcom ICT (IT support and services, Gold Coast; established 2007)
-- **How to start**: self sign-up online at https://portal.click2call.com.au/join/ (7-day free trial, no credit card); no sales call needed
+- **How to start**: self sign-up online at https://join.click2call.com.au/ (7-day free trial, no credit card); no sales call needed
 - **Customer Portal**: https://portal.click2call.com.au
 - **Legal Name**: Bcom Services Pty Ltd
 - **ABN**: 92 636 893 108
@@ -454,7 +454,7 @@ The Click2Call blog covers business communications, VoIP, Cloud PBX, and AI tele
 ### 2026-05-28 — Site-wide refactor
 
 - **New homepage H1**: "AI Powered Cloud PBX for Australian Businesses" (was "AI-Powered Cloud PBX for Growing Australian Teams"). New lean subhead: "Local Australian numbers. Set up online in under an hour. Every call recorded and transcribed. No installer, no contract. Built for small business."
-- **Canonical CTA pair sitewide**: Every marketing-page hero uses Start Free Trial (→ portal.click2call.com.au/join/) + See Pricing (→ /pricing/). Phone-led "Call Us Now"/"Talk to Us" primary buttons replaced. The 1300 884 879 number remains in the footer and as alternative-contact text.
+- **Canonical CTA pair sitewide**: Every marketing-page hero uses Start Free Trial (→ join.click2call.com.au/) + See Pricing (→ /pricing/). Phone-led "Call Us Now"/"Talk to Us" primary buttons replaced. The 1300 884 879 number remains in the footer and as alternative-contact text.
 - **City page consolidation**: 8 thin regional pages (Adelaide, Canberra, Hobart, Darwin, Newcastle, Wollongong, Gold Coast, Sunshine Coast) consolidated into anchored sections on /voip-australia/. Old URLs 301-redirect to `/voip-australia/#{city}`. 4 standalone city guides remain (Sydney, Melbourne, Brisbane, Perth).
 - **City page content rewrites**: Sydney, Brisbane, and Perth hero paragraphs and key body sections rewritten with city-specific content (Melbourne was already unique). Removed the templated "does not require a technician, a long contract..." framing.
 - **Brand colors aligned**: brand.css and inline Tailwind configs now consistently use #3B9C49 (primary), #2E7A3A (hover-darker), #4DB860 (lighter variant). Previous #047857 teal values replaced.

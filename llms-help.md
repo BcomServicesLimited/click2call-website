@@ -331,7 +331,7 @@ Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Upd
 
 #### Sign up for a free trial
 
-Visit portal.click2call.com.au/join and complete the signup form. You will need to provide your name, email address, and a password. No credit card is required to start your 7-day free trial.
+Visit join.click2call.com.au and complete the signup form. You will need to provide your name, email address, and a password. No credit card is required to start your 7-day free trial.
 
 After submitting the form, check your inbox for a confirmation email from Click2Call. Click the verification link to activate your account before logging in.
 

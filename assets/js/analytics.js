@@ -53,7 +53,7 @@
 
   /* One clean event per trial button, named by its ?src= tag (e.g. voip-sydney-hero). */
   document.addEventListener('click', function (e) {
-    var a = e.target && e.target.closest ? e.target.closest('a[href*="portal.click2call.com.au/join"]') : null;
+    var a = e.target && e.target.closest ? e.target.closest('a[href*="portal.click2call.com.au/join"], a[href*="join.click2call.com.au"]') : null;
     if (!a) return;
     var placement = 'untagged';
     try { placement = new URL(a.href).searchParams.get('src') || 'untagged'; } catch (err) {}
