@@ -7,7 +7,7 @@
 // ── CALCULATOR STATE ──────────────────────────────────────────────────────────
 // Step 1 picks the business number (new or kept, and its kind); step 2 picks who
 // makes calls. calcState keeps the shape generateQuote() and the Formspree
-// payload expect. Fees (Royce, 11 Dec 2026): new local free, new 04 mobile $50 + GST
+// payload expect. Fees (Royce, 11 Dec 2026; new 04 raised to $100 + GST 21 Dec 2026): new local free, new 04 mobile $100 + GST
 // establishment fee, new 1300/1800 $100 + GST establishment fee, moving (porting)
 // any number $100 + GST.
 var calcState = {
@@ -105,7 +105,7 @@ function updateCalc() {
   // ── One-off ──
   var feeMain = 0, feeLabel;
   if (!isNew) { feeMain = 100; feeLabel = 'Moving your existing ' + name + ' across'; }
-  else if (t === 'mobile') { feeMain = 50; feeLabel = 'New 04 mobile number (establishment fee)'; }
+  else if (t === 'mobile') { feeMain = 100; feeLabel = 'New 04 mobile number (establishment fee)'; }
   else if (inboundOnly) { feeMain = 100; feeLabel = 'New ' + name + ' (establishment fee)'; }
   else { feeLabel = 'Setting up a new local number'; }
   var upX = (x1300 + x1800) * 100;
@@ -135,12 +135,12 @@ function updateCalc() {
   }
 
   // ── Step 1 labels: what each kind of number costs to start ──
-  var fees = isNew ? { local: 'Free to set up', mobile: '+$50 once', '1300': '+$100 once', '1800': '+$100 once' }
+  var fees = isNew ? { local: 'Free to set up', mobile: '+$100 once', '1300': '+$100 once', '1800': '+$100 once' }
                    : { local: '+$100 once', mobile: '+$100 once', '1300': '+$100 once', '1800': '+$100 once' };
   document.querySelectorAll('[data-fee]').forEach(function (el) { el.textContent = fees[el.getAttribute('data-fee')]; });
   var notes = {
     'new-local': 'A local 02, 03, 07 or 08 number. Free to set up, then $10 a month.',
-    'new-mobile': 'A new Australian 04 mobile number, which can also send and receive texts. $50 + GST ($55 inc GST) establishment fee once, then $10 a month. No SIM card: it works in the app.',
+    'new-mobile': 'A new Australian 04 mobile number, which can also send and receive texts. $100 + GST ($110 inc GST) establishment fee once, then $10 a month. No SIM card: it works in the app.',
     'new-1300': 'A national 1300 number; callers pay a local rate. $100 + GST ($110 inc GST) establishment fee once, then $10 a month plus 20c a minute for calls in. Receives calls only.',
     'new-1800': 'A toll-free 1800 number. $100 + GST ($110 inc GST) establishment fee once, then $10 a month plus 20c a minute for calls in. Receives calls only.',
     'keep-local': 'Your existing local number moves across for $100 + GST ($110 inc GST) once, then $10 a month. Usually 5 to 10 business days.',
@@ -290,7 +290,7 @@ function generateQuote() {
   var upCordless = s.cordless * 400;
   var upAta      = (s.ata || 0) * 250;
   var upAlloc    = (s.alloc || 0) * 100;
-  var upAllocMobile = (s.mobileNew || 0) * 50;
+  var upAllocMobile = (s.mobileNew || 0) * 100;
   var upSub      = upPortLocal + upPortMobile + upPort1300 + upAlloc + upAllocMobile + upSetup + upDesk + upCordless + upAta;
   var upGst      = upSub * 0.10;
   var upTotal    = upSub + upGst;
@@ -428,7 +428,7 @@ function generateQuote() {
     if (s.portMobile > 0) upRows.push(['Port 04 mobile number', s.portMobile + ' × $100.00', '$' + upPortMobile.toFixed(2)]);
     if (s.port1300 > 0)   upRows.push(['Port 1300/1800 number', s.port1300 + ' × $100.00', '$' + upPort1300.toFixed(2)]);
     if (s.alloc > 0)      upRows.push(['New 1300/1800 number establishment fee', s.alloc + ' × $100.00', '$' + upAlloc.toFixed(2)]);
-    if (s.mobileNew > 0)  upRows.push(['New 04 mobile number establishment fee', s.mobileNew + ' × $50.00', '$' + upAllocMobile.toFixed(2)]);
+    if (s.mobileNew > 0)  upRows.push(['New 04 mobile number establishment fee', s.mobileNew + ' × $100.00', '$' + upAllocMobile.toFixed(2)]);
     if (s.setup === 'managed') upRows.push(['Done-for-you set-up', 'One-off, any team size', '$' + upSetup.toFixed(2)]);
     if (s.desk > 0)      upRows.push(['Yealink T43U desk phones', s.desk + ' × $450 (incl. config & postage)', '$' + upDesk.toFixed(2)]);
     if (s.cordless > 0)  upRows.push(['Yealink W76P cordless phones', s.cordless + ' × $400 (incl. config & postage)', '$' + upCordless.toFixed(2)]);
