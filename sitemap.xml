@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.click2call.com.au/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.click2call.com.au/cloud-pbx/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://www.click2call.com.au/microsoft-teams-calling/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://www.click2call.com.au/pricing/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -80,19 +80,19 @@
   </url>
   <url>
     <loc>https://www.click2call.com.au/compare/click2call-vs-telstra/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.click2call.com.au/compare/click2call-vs-zoom-phone/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.click2call.com.au/compare/click2call-vs-microsoft-calling-plan/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -230,7 +230,7 @@
   </url>
   <url>
     <loc>https://www.click2call.com.au/case-studies/sole-trader-business-mobile-app/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -290,7 +290,7 @@
   </url>
   <url>
     <loc>https://www.click2call.com.au/blog/telstra-dot-t-biz-voice-ending</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -314,7 +314,7 @@
   </url>
   <url>
     <loc>https://www.click2call.com.au/blog/australian-voip-api-getting-started</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -326,7 +326,7 @@
   </url>
   <url>
     <loc>https://www.click2call.com.au/about/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -830,7 +830,7 @@
   </url>
   <url>
     <loc>https://www.click2call.com.au/terms/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -848,7 +848,7 @@
   </url>
   <url>
     <loc>https://www.click2call.com.au/blog/telstra-calling-for-office-365-ending</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -866,55 +866,55 @@
   </url>
   <url>
     <loc>https://www.click2call.com.au/help/how-to-connect-elevenlabs</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.click2call.com.au/help/how-to-connect-openai</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.click2call.com.au/help/how-to-connect-retell-ai</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.click2call.com.au/help/how-to-connect-synthflow</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.click2call.com.au/help/how-to-connect-vapi</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.click2call.com.au/help/how-to-connect-livekit</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.click2call.com.au/help/how-to-connect-xai</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.click2call.com.au/help/how-to-connect-twilio</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.click2call.com.au/help/how-to-connect-cloudonix</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -926,13 +926,13 @@
   </url>
   <url>
     <loc>https://www.click2call.com.au/blog/ai-voice-agent-australian-phone-number</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.click2call.com.au/blog/simpro-voip-integration-australia</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -968,7 +968,7 @@
   </url>
   <url>
     <loc>https://www.click2call.com.au/help/ai-settings-free-vs-premium</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1004,7 +1004,7 @@
   </url>
   <url>
     <loc>https://www.click2call.com.au/press/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
