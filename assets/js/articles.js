@@ -576,8 +576,8 @@ var HELP_ARTICLES = [
   {
     url:      "/help/how-to-add-phone-number",
     title:    "Adding a Phone Number",
-    desc:     "How to add a new local or 1300 number to your account.",
-    tags:     "add phone number ddi direct dial 1300 local number 1300 number new free choose own number numbering system",
+    desc:     "How to add a new local, regional, 04 mobile, 1300 or 1800 number to your account yourself in the portal.",
+    tags:     "add phone number ddi direct dial 1300 local number 1300 number 1800 mobile 04 regional town area new free choose own number numbering system reserve payable now add credit",
     category: "phone-numbers",
     readTime: "2 min read",
     featured: true,

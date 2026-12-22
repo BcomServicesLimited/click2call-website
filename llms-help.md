@@ -501,7 +501,7 @@ A softphone app on your phone or computer, a SIP desk phone, or a mobile divert.
 
 ### Add a phone number to your account
 
-If you have not added a number yet, log in to the portal and navigate to **Account → Numbers**. Click **Add a new Number**, select **Australia** as the country, choose your city (area code), select **Voice** as the line type, and choose a plan. Numbers cost $10/month ex GST.
+If you have not added a number yet, log in to the portal and go to **Account → Numbers**. In the **Add a new number** card, select **Australia** as the country, type your city or town into **Area**, pick a number and press **Reserve**. Leave the line type on **Voice**, choose a plan, press **Select Plan**, then **Add number**. A city or regional number costs $10/month ex GST with no establishment fee.
 
 For a full walkthrough of every field, see the [Adding a Phone Number](https://www.click2call.com.au/help/how-to-add-phone-number) guide.
 
@@ -958,17 +958,19 @@ Phone Numbers
 
 ## How to Add a Phone Number
 
-Add a new Australian phone number to your Click2Call account. Choose a **Business Line** ($25 a month: makes and receives calls, with 300 minutes) or a **Business Number** ($10 a month: receives calls). Numbers are available in all major Australian cities including Sydney, Melbourne, Brisbane, Perth, Adelaide and more. Not sure which type to pick? The [business phone numbers page](https://www.click2call.com.au/business-phone-numbers/) compares local, 04 mobile, 1300 and 1800 numbers and their fees.
+Add a new Australian number to your Click2Call account yourself, in the portal: a capital-city or regional local number, an 04 mobile, a 1300 or an 1800. Choose a **Business Number** ($10 a month: receives calls) or a **Business Line** ($25 a month: makes and receives calls, with 300 minutes). Regional numbers cover 2,092 areas, from Albany and Bundaberg to Tamworth and Wagga Wagga. Not sure which type to pick? The [business phone numbers page](https://www.click2call.com.au/business-phone-numbers/) compares local, 04 mobile, 1300 and 1800 numbers and their fees.
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
 Before you begin
 
 - You must be logged in to the Click2Call portal as an account administrator.
 
-- Ensure your account has sufficient credit — a pro-rata charge applies for the current billing period.
+- A Business Number costs **$10 + GST a month**. A Business Line costs **$25 + GST a month** with 300 minutes included.
 
-- A Business Number costs **$10/month ex GST**. A Business Line costs **$25/month ex GST** with 300 minutes included.
+- A new 1300, 1800 or 04 mobile number has a one-off establishment fee of **$100 + GST ($110 inc GST)**. A new city or regional number has no establishment fee.
+
+- Your credit must cover the **Payable now** amount: any establishment fee plus the rental from today to your next bill date. The most it can be is $121 inc GST for a 1300, 1800 or mobile Business Number. See step 6.
 
 1
 
@@ -978,92 +980,101 @@ Go to portal.click2call.com.au and sign in with your administrator email and pas
 
 2
 
-### Navigate to Account → Numbers
+### Go to Account → Numbers
 
-From the top navigation bar, click **Account**, then select **Numbers** from the left sidebar. This page shows all your current VOIP numbers and the Add a new Number form at the top.
+From the top navigation bar, click **Account**, then select **Numbers** from the left sidebar. The **Add a new number** card is at the top of the page, above Your Numbers. Its **Port an existing number** button is for bringing across a number you already have; see [porting a number](https://www.click2call.com.au/help/how-to-port-number).
 
 3
 
-### Select Country: Australia
+### Choose the country and area
 
-In the **Select Country** dropdown, choose **Australia**. The **Area** dropdown will appear automatically, showing all available Australian cities.
+Set **Country** to **Australia**. Then click **Area** and start typing in the Search areas… box. The list has three groups:
+
+- **Major Cities:** Sydney, Melbourne, Brisbane, Perth, Adelaide, Canberra, Hobart and Darwin.
+
+- **Non-Geographical Numbers:** Mobile (an 04 number), 1800 Toll Free and 1300 Australia Wide.
+
+- **Other Localities:** 2,092 regional areas, from Aberfoyle to Zamia Creek. They are all listed at the end of this guide.
+
+**Want a regional number?** Type your town into the search box, for example Shepp for Shepparton, and pick it from Other Localities. Some places are listed under a nearby exchange: the Gold Coast is **Southport** and the Sunshine Coast is **Nambour**. If your town is not listed, search for the nearest larger town. A regional number costs the same $10 + GST a month as a city number, with no establishment fee. See [regional numbers](https://www.click2call.com.au/business-phone-numbers/#regional) for examples.
+
+**About prefixes:** new numbers come from each area’s current number ranges, so they can start differently from the area’s older numbers. A new Tamworth number may start 02 57 rather than 02 67, and a new Southport (Gold Coast) number 07 56 rather than 07 55. The number list shows exactly what is on offer before you choose.
 
 4
 
-### Select your Area
+### Pick a number and press Reserve
 
-Choose the city area for your new number. Available areas include **Sydney, Melbourne, Brisbane, Perth, Adelaide, Canberra, Hobart** and more. In this example we are selecting **Sydney** to get a 02 number.
+Open **Phone Number** and choose from the list. It shows up to 10 numbers for the area you picked. The list can take up to about a minute to load, and Mobile is the slowest, so give it a moment.
 
-**Need a regional number?** City areas are listed in the dropdown. For a regional town, such as Shepparton (03 58), Tamworth (02 67) or Townsville (07 47), email support@click2call.com.au with the town and our team adds the number to your account at the same $10 a month ex GST, usually within 24 hours, Monday to Friday. See [regional numbers](https://www.click2call.com.au/business-phone-numbers/#regional) for more examples.
+Press **Reserve**. The button changes to **✓ Reserved** and the number is held for you while you finish. To choose a different number, press the **↺** button beside it, which releases the reserved one.
 
-**Area code reference:**
-
-**02** — Sydney / NSW
-**03** — Melbourne / VIC
-**07** — Brisbane / QLD
-**08** — Perth / WA
-**08** — Adelaide / SA
-**02** — Canberra / ACT
+**No numbers listed, or none you like?** The portal lists a limited set of numbers at a time for each area, and for Mobile, 1300 and 1800. Email **support@click2call.com.au** with the area or number type you want and we will have more numbers listed. Then come back and add one yourself. A nearby area is another option for a local number.
 
 5
 
-### Select Line Type: Voice
+### Choose the line type and plan, then press Select Plan
 
-Choose the **Line Type** for your number. For a standard inbound/outbound phone number, select **Voice**. Other options include Faxmail, Web Conference, and Microsoft Teams.
-
-6
-
-### Select Line Plan
-
-Choose the billing plan for your number. Two options are available:
+A second row appears once the number is reserved. **Line Type** is **Voice** by default, which is right for a normal phone number. The other options are Web Conference and Microsoft Teams, plus Faxmail for a mobile number. Then choose the **Line Plan**:
 
 | Plan | Monthly Cost | Best for |
 
-| Business Number Older accounts may show Inbound Business Number | $10 / month | Receives calls, with no included minutes; extensions can call out on it at 10c a minute to landlines and 20c to mobiles |
+| Business Number Called Australian Mobile Number for a mobile | $10 + GST ($11 inc GST) | Receives calls, with no included minutes; extensions can call out on it at 10c a minute to landlines and 20c to mobiles |
 
-| Business Line | $25 / month | Makes and receives calls, with 300 minutes included each month |
+| Business Line | $25 + GST ($27.50 inc GST) | Makes and receives calls, with 300 minutes included each month |
 
 **Both plans include every feature**, including an **Auto Attendant (IVR menu)** where callers press 1 for Sales, 2 for Support, and so on. The only difference is calls out: a Business Line includes 300 minutes, and a Business Number pays per minute. You can switch a number between the two plans later.
 
+Press **Select Plan**. If the button stays greyed out, your credit doesn’t yet cover the cost: see the next step.
+
+6
+
+### If your credit is short, add credit
+
+When your credit doesn’t cover the cost, **Select Plan** stays greyed out and a red box says “You do not currently have enough funds on your account to purchase this number”. It shows **Payable Now** and your **Balance Available**. Press **Add Credit Now** to open the Payments page, [add credit](https://www.click2call.com.au/help/how-to-add-account-credit), then come back to Account → Numbers to finish. If the number is no longer reserved, pick it again.
+
+**What Payable now covers:** the establishment fee, if there is one, plus the plan’s rental from today to your account’s next bill date, including GST. After that the number is on your normal monthly bill. For example, on 22 December with a 31 December bill date:
+
+| New number | Setup fee | Payable now |
+
+| 1300, 1800 or mobile, Business Number | $110.00 inc GST | $112.84 inc GST |
+
+| 1300, 1800 or mobile, Business Line | $110.00 inc GST | $117.10 inc GST |
+
+| City or regional, Business Number | None | $2.84 inc GST |
+
+The most it can be is a full month on top of any fee: $121 inc GST for a 1300, 1800 or mobile Business Number ($110 + $11), $137.50 as a Business Line, and $11 or $27.50 for a city or regional number.
+
 7
 
-### Select your phone number
+### Check the summary and press Add number
 
-A list of available numbers for your selected area will appear in the **Select Number** dropdown. Choose the number you want — in this example we are selecting **02 7238 0358** (displayed as 61272380358 in international format).
+After Select Plan the button shows **✓ Plan selected**. Below it, **Adjust line settings** is optional: open it if you want to set any of these now. You can change them all later.
+
+| Field | Description |
+
+| CLI Name | The name shown on outbound caller ID (e.g. "Acme Support") |
+
+| Extension | Give the number a short extension |
+
+| Line Password | SIP password for signing in to this line from an app or desk phone |
+
+| Email Address | Where voicemail-to-email messages for this number go |
+
+| Billing Group, Calling Group, Profile | Leave these on Default unless you already use groups or profiles |
+
+| Label | A name for the number in your list (e.g. "Acme Dental") |
+
+The summary at the bottom shows **Your selection**, the **Monthly cost** ($11.00 inc GST for a Business Number), the **Setup fee** for a 1300, 1800 or mobile number, and **Payable now**. Press **Add number**. The portal takes the Payable now amount from your credit and adds the number to your account.
 
 8
 
-### Enter number details and confirm
+### Find your number in Voice → Numbers
 
-The **Enter Number Details** section will appear. Fill in the optional fields as needed, then review the monthly cost and click **Add Number to my Account**.
-
-| Field | Required? | Description |
-
-| CLI Name | Optional | The name shown on outbound caller ID (e.g. "Acme Support") |
-
-| Extension Number | Optional | Assign this number directly to an extension |
-
-| Line Password | Optional | SIP authentication password for this line |
-
-| Email Address | Optional | Receive voicemail-to-email notifications for this number |
-
-| Billing Group | Optional | Group this number under a billing category |
-
-9
-
-### Number added successfully
-
-A green confirmation message will appear: "Phone number 61272380358 has been successfully added to your account." Your new number is now active and ready to use.
-
-10
-
-### View your number in Voice → Numbers
-
-Navigate to **Voice → Numbers** to see your new phone number listed under **Phone Numbers**. From here you can assign it to a user, set a CLI name, configure a call flow, or add it to a ring group.
+Go to **Voice → Numbers** to see your new number listed under **Phone Numbers**. From here you can assign it to a user, set a CLI name, configure a call flow, or add it to a ring group.
 
 #### ✓ Your number is ready to use
 
-Your new Sydney number **02 7238 0358** is now active. Next steps you might want to take:
+Next steps you might want to take:
 
 - [Set up a call flow](https://www.click2call.com.au/help/how-to-set-up-call-flow) to route inbound calls to the right destination
 
@@ -1077,10 +1088,64 @@ Your new Sydney number **02 7238 0358** is now active. Next steps you might want
 
 ### 1300 numbers
 
-- **A new [1300 or 1800 number](https://www.click2call.com.au/1300-numbers/) has a one-off $100 + GST ($110 including GST) establishment fee.** It is allocated automatically, so we cannot offer a list to choose from. After the establishment fee it costs the usual monthly plan for the number. New local numbers have no establishment fee, and a new 04 mobile number is a one-off $100 + GST ($110 including GST).
-- **To choose a specific 1300 number,** search for one and register it yourself at The Numbering System (you create a login there). This costs more upfront: their number fee, plus our $100 + GST porting fee to bring it to Click2Call. See [Porting a number](https://www.click2call.com.au/help/how-to-port-number).
+- **A new [1300 or 1800 number](https://www.click2call.com.au/1300-numbers/) has a one-off $100 + GST ($110 including GST) establishment fee.** Choose 1300 Australia Wide or 1800 Toll Free in the Area box and pick from the numbers listed. The list is short at times: if none are listed, or you would like more to choose from, email support@click2call.com.au and we will have more numbers listed. After the establishment fee it costs the usual monthly plan for the number. New local numbers have no establishment fee, and a new 04 mobile number is a one-off $100 + GST ($110 including GST).
+- **To have one particular 1300 number,** search for it and register it yourself at The Numbering System (you create a login there). This costs more upfront: their number fee, plus our $100 + GST porting fee to bring it to Click2Call. See [Porting a number](https://www.click2call.com.au/help/how-to-port-number).
 
 **Good to know:** We do not recommend a 1300 number as your outgoing caller ID: some carriers do not support it and show the call as a private number. Use a local number for outgoing calls.
+
+### Regional areas you can choose, A to Z
+
+These are the 2,092 regional areas listed under Other Localities in the Area box, spelled as the portal spells them. The capital cities, Mobile, 1300 and 1800 are listed separately. Each area shows the numbers it has available when you pick it. If your area shows none, email support@click2call.com.au with the town and we will have more numbers listed.
+
+A (56 areas)Aberfoyle, Adaminaby, Adelong, Agnes Water, Aireys Inlet, Airlands, Ajana, Albany, Albert, Albury, Aldersyde, Alectown, Alexandra, Alford, Alice Springs, Alleena, Allora, Alpha, Alyangula, Amelup, Amphitheatre, Anabranch, Andamooka, Ando, Anembo, Anglesea, Annuello, Apollo Bay, Apsley, Aramac, Ararat, Arcadia Valley, Ardath, Ardlethan, Ardrossan, Ariah Park, Armadale, Armidale, Arnhem, Arno Bay, Arrowsmith, Arthur River, Arthurton, Arumpo, Atherton, Atholwood, Auburn (Qld), Auburn (SA), Augathella, Augusta, Aurukun, Avalon Beach, Avenue Range, Avoca (Tas), Avoca (Vic), Ayr.
+
+B (271 areas)Baan Baa, Baandee, Babinda, Bacchus Marsh, Baden, Badgebup, Badgebup North, Badgerin Rock, Badgingarra, Baerami, Bairnsdale, Bajool, Bakers Hill, Balaklava, Baldry, Balingup, Balkuling, Balla, Balladoran, Ballan, Ballandean, Ballarat, Balldale, Balliang, Ballidu, Ballimore, Ballina, Ballugan, Balmoral, Balonne, Balranald, Bambaroo, Bambilla, Banana, Banar, Bandon Grove, Bangerang, Bangham, Bankstown, Bannockburn, Banoon, Banyena, Baradine, Baralaba, Barcaldine, Barcoo, Barellan, Barham, Barkly, Barmedman, Barmedman East, Barmera, Barnawartha, Barraba, Barrallier, Barrier, Barrinford, Barwick, Barwon Downs, Batchelor, Batemans Bay, Bathurst, Batlow, Bauhinia, Baw Baw, Bawley Point, Bayley Plains, Beacon, Beacon North, Beaconsfield, Bealiba, Beaudesert, Beaufort, Beaufort River, Beazleys Bridge, Bedford Harbour, Bedgerebong, Beeac, Beebo, Beech Forest, Beechmont, Beechworth, Beedelup, Beenleigh, Bega, Belka East, Bell, Bellata, Bellingen, Belyando, Bemboka, Ben Lomond, Benalla, Benaraby, Benayeo, Bencubbin, Bendemeer, Bendigo, Bendoc, Berkley Downs, Berri, Berridale, Berrigan, Berriwillock, Berry, Bessiebelle, Bethungra, Beulah, Bevendale, Beverley, Beverley West, Bibby Springs, Bicheno, Bidaminna, Bidgeemia, Biggenden, Billa Billa, Biloela, Bimbadeen, Binalong, Binda, Bindogundra, Bindoon, Bingara, Bingegang, Binnaway, Birchip, Birregurra, Birriwa, Black Stump, Blackall, Blackbutt, Blacktown, Blackwater, Blanchetown, Blayney, Blessington, Blighty, Bloomfield, Blyth, Bobadah, Bobundara, Bodallin, Bodallin North, Boddington, Bogan Gate, Boggabri, Bohena, Bokerup, Bolgart, Bollon, Bombala, Bonalbo, Bonang, Bonnay, Bonnie Doon, Bonnie Rock, Bonshaw, Booborowie, Booleroo Centre, Boomi, Boona Mountain, Boonah, Boondooma, Boorolong, Boorooma, Booroorban, Boorowa, Boort, Booyal, Borah Tank, Borden, Bordertown, Boree Creek, Borroloola, Boscabel, Bothwell, Boulia, Boundary Bend, Bourke, Bow Bridge, Bow Hill, Bowen, Bowenville, Bower, Bowral, Bowraville, Box Creek, Boyup Brook, Bradfords, Braemer, Braidwood, Branxton, Brassi, Breadalbane, Bredbo, Breeza, Bremer Bay, Brewarrina, Briaba, Bribbaree, Bribie Island, Bridgetown, Bridgewater, Bridport, Brigalow, Bright, Brighton, Bringalily, Brinkworth, Broadford, Broadsound, Broke, Broken Hill, Brooklands, Brookstead, Brookton, Broome, Broomehill, Brooweena, Broughton, Bruce Rock, Bruie Plains, Brunswick Junction, Bruthen, Brymaroo, Buangor, Buchan, Buckinguy, Buckland, Buckrabanyule, Buffalo, Buffalo River, Bulahdelah, Bullaring, Bullfinch, Bullsbrook East, Bunbury, Bunda, Bundaberg, Bundanoon, Bundarra, Bundella, Bundure, Bungendore, Bungonia, Buninyong, Bunker, Bunnan, Bunnor, Bunya Mountains, Bunyip, Burakin, Burcher, Burdekin, Burketown, Burnett, Burnie, Burra (NSW), Burra (SA), Burracoppin, Burracoppin South, Burraga, Burren Junction, Burrinjuck, Busselton, Bute, Byabarra, Byfield, Byford, Bylong.
+
+C (202 areas)Cabbage Tree Creek, Caboolture, Cabramurra, Cadoux, Cairlocup, Cairns, Caldwell, Calen, Calingiri, Callington, Calliope, Caloundra, Caltowie, Cambooya, Camden, Camooweal, Campbell Town, Campbelltown, Camperdown, Candelo, Cann River, Cannawigara, Cannon Valley, Canowindra, Cape River, Capel, Capella, Captains Flat, Carabost, Caragabal, Caramut, Carbine Creek, Careunga, Carinda, Carisbrook, Carmila, Carnamah, Carnamah West, Carnarvon, Caroda, Carpentaria, Carrathool, Carrieton, Cascade, Casino, Cassilis, Casterton, Castle Rock, Castlemaine, Cathcart, Cavan, Cavendish, Cecil Plains, Ceduna, Cessnock, Chahpingah, Charleville, Charlton, Charters Towers, Cheshunt, Chetwynd, Childers, Chillagoe, Chiltern, Chinchilla, Chittinup, Christmas Island, Clare, Clarence Town, Clarke, Clayton, Clear Lake, Cleary North, Clermont, Cleve, Cleveland, Clifton, Cloncurry, Club Terrace, Clydebank, Coalbaggie, Cobar, Cobargo, Cobden, Cobram, Cockatoo, Cocos (Keeling) Island, Coen, Coffin Bay, Coffs Harbour, Cohuna, Colac, Colane, Colbinabbin, Coleambally, Colebatch, Colebrook, Coleraine, Collarenebri, Collie (NSW), Collie (WA), Collinsville, Collurabbie, Colo Heights, Colston Park, Comara, Combienbar, Comboyne, Comet, Conargo, Condamine, Condingup, Condobolin, Congee, Conmurra, Connors Range, Coober Pedy, Coojar, Cooktown, Coolabah, Coolac, Coolah, Coolamon, Coolatai, Cooma, Coomalbidgup, Coomallo, Coomberdale, Coominya, Coonabarabran, Coonalpyn, Coonamble, Coonawarra, Coondarra, Coopernook, Coorabie, Coorow, Coorow West, Cooroy, Cootamundra, Cooyar, Copeton Dam, Copeville, Copmanhurst, Coppabella, Corackerup, Cornalla, Corowa, Corrigin, Corrigin West, Corryong, Cottonvale, Coulta, Courela, Coutts Crossing, Cowabbie, Cowangie, Cowell, Cowes, Cowra, Cracow, Craigieburn, Craigleigh, Cranbourne, Cranbrook, Creightons Creek, Cressy, Creswick, Crookwell, Croppa Creek, Crossdale, Crows Nest, Croydon, Croydon (Qld), Crymelon, Crystal Brook, Cuballing, Cudal, Cudgewa, Cue, Culburra, Culcairn, Culgoa (Qld), Culgoa (Vic), Cumborah, Cummins, Cumnock, Cunderdin, Cunderdin North, Cundinup, Cunnamulla, Cunningham, Cunninyeuk, Curban, Curlewis, Currabubula, Curramulka, Currawarna, Currie, Curyo, Cuttabri, Cuttaburra.
+
+D (85 areas)Dadswells Bridge, Daintree, Dalbeg, Dalby, Dale River, Dalgety, Dalwallinu, Dalwallinu West, Daly, Dampier, Dandaloo, Dandaragan, Dandenong, Dangin, Dardanup, Dargo, Darkan, Darke Peak, Darlington, Darlington Point, Darr Creek, Dartmoor, Dartmouth, Davenport, Dayboro, Daylesford, De Grey, Deepwater, Delegate, Deloraine, Delungra, Denbarker, Denham, Deniliquin, Denman, Denmark, Derby, Derrinallum, Devlins Bridge, Devonport, Diamantina, Diamondy, Dimboola, Dimbulah, Dingee, Dingo, Dingo Beach, Dinner Plain, Dinninup, Dinninup North, Dirranbandi, Dolo, Donald, Dongara, Dongolocking, Donnybrook, Dookie, Doomadgee, Dorodong, Dorrigo, Double Peaks, Dover, Dowerin, Drake, Duaringa, Dubbo, Dudinin, Dukin, Dulacca, Dulyalbin, Dumbleyung, Dunalley, Dundas, Dundonnell, Dunedoo, Dungog, Dunkeld, Dunmore, Dunolly, Dunwich, Dural, Durham Downs, Dwellingup, Dyraaba, Dysart.
+
+E (49 areas)East Gresford, Ebor, Eccleston, Echuca, Ecklin, Eddington, Eden, Edenhope, Edward River, Egansford, Eidsvold, Eildon, Ejanding, Elbow Valley, Elcombe, Ellenborough, Ellerston, Elliott (NT), Elliston, Elmhurst, Elmore, Eltham, Emerald (Qld), Emerald (Vic), Emita, Emmaville, Eneabba, Eneabba North, Eneabba South, Engadine, Ensay, Erica, Eschol, Esk, Eskdale, Esperance, Etheridge, Ettrick, Euchareena, Eucumbene, Eudunda, Eugowra, Euramo, Euroa, Evandale, Everard, Exeter, Exmouth, Eyre.
+
+F (23 areas)Fairholme, Falls Creek, Farnsfield, Farrendale, Finch Hatton, Fingal, Finley, Fitzgerald, Fitzroy Crossing, Fitzroy West, Flinders, Flowerdale, Forbes, Forster, Foster, Frances, Fraser Island, Frazers Creek, Freeling, Freestone, Fremantle, Frogmore, Frome.
+
+G (131 areas)Gabbin, Gabbin North, Gaeta, Gairdner (SA), Gairdner (WA), Gala Vale, Galilee, Galong, Galore, Ganmain, Garah, Gargett, Garnant, Gatton, Gawler, Gayfield, Gayndah, Gearys Gap, Geelong, Geeveston, Gelantipy, Gemfields, Genoa, George Town, Georgetown, Georgetown (Qld), Georgina, Geraldton, Gerang Gerung, Geranium, Gerogery, Geurie, Gibson, Gidgegannup, Gilgandra, Gilgooma, Gillingarra, Gin Gin, Ginghet, Gingin, Gingkin, Girilambone, Giru, Gisborne, Gladstone (Qld), Gladstone (SA), Gladstone (Tas), Glen Davis, Glen Elgin, Glen Innes, Glencoe, Glendambo, Glenden, Glendonbrook, Glengarry, Glenhope, Glenisla, Glenorchy, Glenreagh, Glenthompson, Gloucester, Gnowangerup, Gnowellen, Golden Beach, Goldfields, Gollan, Golspie, Goodlands, Goodooga, Goolgowi, Goolhi, Gooloogong, Goolwa, Goomalling, Goomarin, Goombi, Goombungee, Goondiwindi, Goongerah, Goorianawa, Goornong, Gooroolba, Goovigen, Gordon, Gordonvale, Gormandale, Goroke, Gosford, Goulburn, Gowar East, Grafton, Graman, Grass Patch, Grawin, Graytown, Great Bight, Great Sandy, Great Victoria, Greenethorpe, Greenmount, Greenvale, Greenways, Grenfell, Gretna, Griffith, Grong Grong, Guilderton, Gulargambone, Gulf, Gulgong, Guluguba, Gumlu, Gunalda, Gunbar, Gunbower, Gundabloui, Gundagai, Gundaroo, Gundillion, Gunnedah, Gunning, Gunpowder, Gununa, Gunyerwarildi, Guranu, Gurley, Gurrai, Gutha West, Guyra, Gwabegar, Gympie.
+
+H (60 areas)Haddon, Haden, Halbury, Halidon, Halifax, Hall's Creek (WA), Hallett, Halls Creek, Halls Gap, Hamilton, Hamley Bridge, Hampton, Harcourt, Harden, Harrietville, Harrismith, Harrisville, Harrow, Hartley, Hartville, Harvey, Hawker, Hawkesdale, Hay, Healesville, Heathcote, Helensburgh, Helidon, Henty, Herbert, Herberton, Hermidale, Hermitage, Hernani, Herne Hill, Heyfield, Heywood, Hill End (NSW), Hill End (Vic), Hillston, Hodgson Range, Holbrook, Holland Rocks, Holleton, Home Hill, Hopetoun (Vic), Hopetoun (WA), Hopevale (Qld), Horsham, Howard, Howatharra, Howes Valley, Howlong, Hughenden, Humula, Hunter Springs, Huonville, Huskisson, Hyden, Hyden East.
+
+I (19 areas)Icy Creek, Idaville, Imbil, Indian Pacific, Ingham, Ingleba, Inglewood (Qld), Inglewood (Vic), Injune, Innisfail, Innot Hot Springs, Inverell, Inverleigh, Ipswich, Iron Baron, Iron Knob, Isaac River, Isisford, Ivanhoe.
+
+J (30 areas)Jabiru, Jacup, Jaloran, Jamestown, Jamieson, Jandowae, Jangardup, Jarklin, Jelkobine, Jennacubbine, Jeparit, Jerdacuttup, Jericho, Jerilderie, Jerramungup, Jerrys Plains, Jilliga, Jimaringle, Jimboomba, Jimbour, Jimna, Jindabyne South, Jingalup, Johnstown West, Jondaryan, Julia Creek, Jundah, Junee, Junee Reefs, Jurien.
+
+K (97 areas)Kadina, Kalamunda, Kalangadoo, Kalannie, Kalannie East, Kalbar, Kalbarri, Kalgoorlie, Kalkadoon, Kalkallo, Kalkee, Kambalda, Kandos, Kaniva, Kapinnie, Kapunda, Karatta, Karawinna, Karlgarin, Karloning, Karoonda, Karratha, Karuah, Karumba, Katamatite, Katandra West, Katanning, Katherine, Katoomba, Keilira, Keith, Kellerberrin, Kelly, Kelvin, Kempsey, Kempton, Kenilworth, Kennedys Creek, Kerang, Kerry, Kia Ora, Kiacatoo, Kialla East, Kiama, Kidston, Kikoira, Kilbeggan, Kilcoy, Kilkivan, Killarney, Killawarra, Killongbutta, Kilmore, Kimba, King Valley, Kingaroy, Kinglake, Kingscote, Kingston SE, Kingstown, Kirk, Kobyboyn, Koetong, Kojaneerup, Kojonup, Kondinin, Kongorong, Konnongorring, Koo Wee Rup, Koongawa, Koorawatha, Koorda, Kooringal, Koppio, Korbelka, Korong Vale, Korumburra, Koumala, Kowanyama, Krambach, Kronkup, Kukerin, Kulin, Kulin West, Kumbarilla, Kumbia, Kununurra, Kupunn, Kuranda, Kuringup, Kurrajong Heights, Kyabram, Kyalite, Kyancutta, Kyeamba, Kyneton, Kyogle.
+
+L (93 areas)Lachlan, Laen, Laffer, Laguna, Laharum, Laheys Creek, Laidley, Lake Bolac, Lake Cargelligo, Lake Clifton, Lake Grace, Lake King, Lake Magenta, Lake Mason, Lake Meran, Lake Mundi, Lake Oconnor, Lake Toolbrunup, Lakeland, Lakes Entrance, Lalalty, Lalbert, Lameroo, Lancelin, Landervale, Landsborough, Langhorne Creek, Lara, Latham, Launceston, Laura, Lavers Hill, Laverton, Lawrence, Lawson, Leadville, Learmonth, Leeman, Leeton, Leeville, Legume, Leicester Park, Leichhardt Range, Leigh Creek South, Leinster, Leongatha, Leonora, Leopold, Lethebrook, Leyburn, Licola, Lightning Ridge, Lilydale, Limbri, Limekilns, Lindenow, Linton, Lismore (NSW), Lismore (Vic), Liston, Lithgow, Little Billabong, Little Swanport, Liverpool, Llanelly, Loch Sport, Lochaber, Lochiel, Lock, Lockhart, Lockhart River, Lockington, Logan, Logie Brae, Long Pocket, Longford, Longreach, Longwood, Lord Howe Island, Lorne, Lorquon, Lost River, Lowbank, Lowmead, Lowood, Loxton, Lucindale, Lucindale South, Lue, Lumeah, Lynd Range, Lyndhurst, Lynton.
+
+M (225 areas)Mabins Well, Macalister, Macarthur, Mackay, Macksville, Maclean, Maffra, Magitup, Magometon, Maidenwell, Maimuru, Maitland (NSW), Maitland (SA), Makin, Malanda, Maldon, Maleny, Malinong, Mallacoota, Mallala, Mallan, Mallanganee, Mambray Creek, Manangatang, Mandagery, Mandurah, Mangoplah, Mangrove Mountain, Manildra, Manilla, Manjimup, Mannum, Mannus, Mansfield, Mantung, Manumbar, Manypeaks, Manypeaks North, Marama, Maranoa, Marble Bar, Marchagee, Marcollat, Mardale, Mareeba, Margaret River, Margate, Marion Bay, Marla, Marlborough, Marnoo, Marong, Maroon, Maroona, Marple, Marrawah, Marsden, Marulan, Marvel Loch, Maryborough (Qld), Maryborough (Vic), Marybrook, Maryfarms, Marysville, Mathinna, Mathoura, Maude, Maydena, McLaren Vale, Meadow Flat, Meandarra, Meckering, Meekatharra, Meerlieu, Melbergen, Melrose, Mendel, Mendooran, Menindee, Meningie, Meningie East, Meredith, Merimbula, Merino, Merredin, Merriganowry, Merriwa, Merriwagga, Mettler, Miamba, Michelago, Miclere, Middlemount, Miena, Milang, Milbrulong, Mildura, Miles, Miling, Millaa Millaa, Millaroo, Millicent, Millmerran, Millstream, Millthorpe, Miltalie, Milton-Ulladulla, Milvale, Mingenew, Minimay, Minlaton, Minnamoolka, Minnipa, Mintabie, Minyip, Mirboo North, Miriam Vale, Mirriadool, Mitchell (Qld), Mitchell (WA), Mitiamo, Mittyack, Mole Creek, Molloy, Molong, Moltema, Monkoora, Monogorilby, Monteagle, Monto, Moodiarrup, Moona Plains, Moonambel, Moonan Flat, Moonford, Moonie, Moonta, Moora, Moore, Moranbah, Morawa, Morchard, Moree, Morgan, Mornington, Mortlake, Morundah, Moruya, Morven (Qld), Morwell, Mossman, Moulamein, Moulyinning, Mount Barker (SA), Mount Barker (WA), Mount Beaumont, Mount Beauty, Mount Bruce, Mount Buller, Mount Coolon, Mount Foster, Mount Fox, Mount Gambier, Mount Gardiner, Mount Garnet, Mount George (NSW), Mount George (WA), Mount Hampton, Mount Helena, Mount Herring, Mount Hope, Mount Isa, Mount Larcom, Mount Madden, Mount Magnet, Mount Merivale, Mount Morgan, Mount Olive, Mount Perry, Mount Pleasant, Mount Richmond, Mount Stirling, Mount Surprise, Mount Taylor, Mount Tyson, Mount Walker South, Mount Wallace, Mount Wells, Mount Wilson, Moura, Moyhu, Moyston, Mudamuckla, Mudgee, Mukinbudin, Mulbring, Mulgildie, Mulgoa, Mullaley, Mullengudgery, Mullewa, Mullumbimby, Mundubbera, Mungery, Mungindi, Munglinup, Munro, Muntadgin East, Muradup, Murgon, Murrabit, Murray Bridge, Murrayville, Murringo, Murrurundi, Murtoa, Murwillumbah, Muswellbrook, Mutarnee, Mutchilba, Muttaburra, Myalup, Myamley, Mypolonga, Myrtleford.
+
+N (78 areas)Nabawa, Nagambie, Nalyerlup, Nambour, Nanango, Nandaly, Nangetty, Nangiloc, Nangus, Nannup, Nantawarra, Naracoorte, Naradhan, Narembeen, Narembeen East, Nariel, Narooma, Narrabri, Narraburra, Narrakine, Narran, Narrandera, Narrogin, Narromine, Narrung, Nathalia, Nathan Gorge, Natimuk, Natya, Navarre, Nebo, Neerim South, Neilrex, Nelshaby, Nelson Bay, Neridup, Nerriga, Neville, New Norfolk, New Well, Newcastle, Newdegate, Newdegate East, Newdegate North, Newman, Newstead, Nhill, Nhulunbuy, Nimbin, Nimmitabel, Nirranda, Nobby, Nogoa, Nomans Lake, Noonamah, Noosaville, Normanton, Norseman, North Star, Northam, Northampton, Northern Gully, Nowa Nowa, Nowendoc, Nowra, Nubeena, Nullamanna, Nullarbor, Nullawil, Numeralla, Numurkah, Nundle, Nungarin, Nunjikompita, Nyabing, Nyah, Nyamup, Nyngan.
+
+O (24 areas)Oakey, Oakey Creek, Oaklands, Oatlands, Oban, Oberon, Ogunbil, Omanama, Omeo, Ongerup North, Onslow, Ooma, Oombabeer, Orange, Orbost, Ord, Orford, Orion, Ormeau, Orroroo, Ournie, Ouse, Ouyen, Ozenkadnook.
+
+P (93 areas)Pacific Palms, Paddys River, Padthaway, Pakenham, Palinyewah, Pallamallawa, Palm Island, Pan Ban, Panmure, Pannawonica, Pantapin, Paraburdoo, Parkes, Parndana, Paroo, Parramatta, Paruna, Paskeville, Patchewollock, Paynes Find, Peak Hill, Peake, Peebinga, Pegunny, Pemberton, Peninsula, Penneshaw, Penola, Penong, Penrith, Penshurst, Pentland, Perenjori, Perenjori East, Perillup, Perponda, Peterborough, Petermann, Pialba, Picola, Picton, Pikedale, Pilliga, Pimpara, Pindar South, Pine Creek, Pine Point, Pine Ridge, Pingaring, Pingelly, Pingelly East, Pingrup, Pingrup East, Pinjarra, Pinkett, Pinnaroo, Pittsworth, Plenty, Plumthorpe, Point Cook, Policemans Point, Polkemmet, Pomborneit, Pomona, Poochera, Poolaijelo, Pooncarie, Poowong, Porongurup, Port Augusta, Port Broughton, Port Fairy, Port Hedland, Port Kenny, Port Lincoln, Port MacDonnell, Port Macquarie, Port Neill, Port Pirie, Port Victoria, Port Wakefield, Portland (NSW), Portland (Vic), Prairie, Proserpine, Proston, Puckapunyal, Pumphreys, Purlewaugh, Putty, Pyalong, Pyengana, Pyramid Hill.
+
+Q (10 areas)Quairading, Quambatook, Quambone, Quandialla, Queenscliff, Queenstown, Quilpie, Quindanning, Quirindi, Quorn.
+
+R (71 areas)Rainbow, Rand, Ranken River, Rankins Springs, Rannock, Rappville, Rathdowney, Ravensbourne, Ravenshoe, Ravensthorpe, Ravensthorpe West, Ravenswood, Ravensworth, Rawdon Vale, Raymond Terrace, Raywood, Red Hill, Redcliffe, Redesdale, Redhill, Redridge, Reedy Creek, Regans Ford, Reids Flat, Reidsdale, Rendelsham, Renmark, Rennie, Richmond (Qld), Richmond (Tas), Ringarooma, Ringwood, Riverton, Robe, Robertson, Robertstown, Robinson Gorge, Robinvale, Rochester, Rockhampton, Rockingham, Rockley, Rocky Creek, Rocky Glen, Rocky Gully, Rodinga, Roebuck, Rokewood, Rolleston, Rollingstone, Roma, Romsey, Rookhurst, Roper River, Rosebery, Rosebud, Rosedale (Qld), Rosedale (Vic), Rosevale, Rosewood, Rossarden, Rottnest, Rowena, Roxby Downs, Rudall, Rufus River, Rugby, Running Stream, Rushworth, Russell Island, Rye Park.
+
+S (92 areas)Sale, Salisbury, Salmon Gums, Samford, San Remo, Sanderston, Sandfire, Sandgate, Sandigo, Sandleton, Sandy Flat, Sarina, Savage River, Scaddan West, Scarsdale, Scone, Scotia, Scottsdale, Sea Lake, Seaspray, Sedan, Serviceton, Seymour, Shackleton, Shannons Flat, Sheffield, Shepparton, Sheringa, Short, Silkwood, Simpson, Singleton, Skipton, Sleaford Mere, Smithton, Smithtown, Snowtown, Somerton, Sorell, South Bruny, South Hummocks, South Johnstone, South Kumminin, South Purrumbete, South Quairading, Southern Cross, Southport, Southwest, Southwood, Spalding, Spearwood, Speddingup East, Spier, Spilsby, Spring Plains, Springdale, Springsure, St Albans, St Arnaud, St George, St Helens, St James, St Lawrence, St Marys, Stanbridge, Stanley, Stanthorpe, Stawell, Stockinbingal, Stoneleigh, Strathalbyn, Strathbogie, Strathdownie, Strathfieldsaye, Strathgordon, Streaky Bay, Streatham, Stroud, Stuart Town, Stuarts Point, Studleigh, Sunbury, Surat, Sutherland, Swan Hill, Swan Marsh, Swan Reach, Swanpool, Swansea (NSW), Swansea (Tas), Swifts Creek, Sydenham.
+
+T (141 areas)Tabers, Tablelands, Tabulam, Taggerty, Tahara, Tailem Bend, Talbingo, Talbot, Talbot Brook, Taldra, Talgarno, Tallangatta, Tallangatta Valley, Tallimba, Talmalmo, Talwood, Tambar Springs, Tambellup, Tambo, Tamborine Mountain, Tammin, Tamworth, Tanami, Tandora, Tankerton, Tansey, Tantanoola, Tanunda, Taplan, Tara, Tarago, Taralga, Taratap, Tarcoola, Tarcutta, Taree, Targa, Tarin Rock, Taroom, Tarpeena, Tarraleah, Tarwonga, Tathra, Tatong, Tatura, Taylors Arm, Taylorville, Tea Gardens, Teelba, Telegraph Point, Telfer, Telopea Downs, Temora, Tempy, Tenindewa, Tennant Creek, Tennyson, Tenterden (NSW), Tenterden (WA), Tenterfield, Tepco, Terang, Teridgerie, Terowie, Terrey Hills, Texas, Thallon, Thargomindah, The Caves, The Darling, The Gums, The Monument, The Mullion, The Ranges, The Rock, Theodore, Thistle, Thomson, Thoona, Thora, Thornlea, Thornton, Thredbo Village, Three Springs, Thursday Island, Tiaro, Tibooburra, Tidal River, Tieri, Tilley Swamp, Timboon, Tingha, Tintinara, Tipton, Tiwi, Tocumwal, Tom Price, Tonebridge, Tongala, Toobeah, Toodyay, Toogoolawah, Tooligie Hill, Tooma, Toora, Tooraweenah, Toorooka, Toowoomba, Torquay, Torres, Tottenham, Townsville, Trafalgar, Trangie, Traralgon, Trayning, Traynors Lagoon, Trentham, Trundle, Truro, Tuena, Tullakool, Tullamore, Tullibigeal, Tully, Tumbarumba, Tumby Bay, Tumorrama, Tumut, Tungamah, Tungamull, Turkey Beach, Turriff, Tweed Heads, Twelve Mile, Two Wells, Tyagong, Tyalgum, Tyrendarra, Tyrie, Tyringham.
+
+U (18 areas)Ubobo, Ulong, Ultima, Ulverstone, Undera, Underbool, Ungarie, Ungarra, Unicup, Upper Gascoyne, Upper Horton, Upper Preston, Upper Stone, Upper Widgee, Uralla, Urana, Urbenville, Uriarra Forest.
+
+V (6 areas)Valley Downs, Varley, Victor Harbor, Victoria River, Victoria Valley, Violet Town.
+
+W (168 areas)Wagga Wagga, Wagin, Wagoora, Waikerie, Waitchie, Wakool, Walcha, Walcha Road, Walgett, Walkaway, Walker, Walker Flat, Walkerston, Walla Walla, Wallacedale, Wallanthery, Wallendbeen, Wallumbilla, Walpole, Walsh River, Walwa, Walyurin, Wanbi, Wandearah East, Wandoan, Wanganella, Wangaratta, Wanilla, Wannamal, Wanneroo, Wantabadgery, Waratah, Warburton, Wards River, Warialda, Warooka, Waroona, Warra, Warracknabeal, Warradarge, Warragul, Warralakin, Warralonga, Warrawidgee, Warrego, Warren, Warrington, Warrnambool, Warrumbungle, Warwick, Watchem, Waterhouse, Watheroo, Wedderburn, Wedge, Wee Elwah, Wee Waa, Weelong, Weemelah, Weetaliba, Weethalle, Weipa, Wellingrove, Wellington, Wemen, Wenna, Wentworth, Werribee, Werrimull, West River, West Wyalong, Westbury, Western Flat, Westgrove, Westmar, Westonia, Westwood, Whaleback, Wharminda, Whiporie, White Cliffs, Whitemark, Whittlesea, Whorouly, Whyalla, Wialki North, Wiangaree, Wickepin, Wickepin East, Widden Valley, Widgeland, Wilcannia, Wilga, Wilgoyne, Wilkur, Willalooka, Willandra Lakes, Willaura, Williams, Willow Tree, Willowie, Willows, Willunga, Wilmington, Wilpena, Wiluna, Winchelsea South, Winchendon Vale, Windera, Windeyer, Windsor (NSW), Windsor (SA), Wingeel, Winnaleah, Winton (Qld), Winton (Vic), Wirrega, Wirrinya, Wirrulla, Wisemans Ferry, Wittenoom, Wollar, Wollomombi, Wollongong, Wolvi, Wombelano, Wombeyan Caves, Womboota, Wonboyn Lake, Wondai, Wongan Hills, Wonthaggi, Woodanilling, Woodbine, Woodburn, Woodbury, Woodenbong, Woodend, Woodford, Woodhouse, Woodhouselee, Woods Point, Woodside (SA), Woodside (Vic), Woodstock (NSW), Woodstock (Qld), Woogenilup, Wooli, Woolooga, Woolsthorpe, Woomelang, Woomera, Woorabinda, Wootton, Wowan, Wrattonbully, Wubin, Wubin West, Wudinna, Wunkar, Wyaga, Wyalkatchem, Wyanga, Wycheproof, Wynarka, Wyndham, Wynyard, Wyong.
+
+Y (49 areas)Yaapeet, Yabmana, Yabulu, Yackandandah, Yakapari, Yalca, Yalgoo, Yallalong, Yambacoona, Yanchep, Yandanooka, Yandaran, Yankalilla, Yarck, Yaringa, Yarrabandai, Yarragrin, Yarram, Yarraman, Yarrawonga, Yarrie Lake, Yarrowitch, Yass, Yaven Creek, Yea, Yealering, Yeelanna, Yelarbon, Yelbeni, Yenda, Yeoval, Yeppoon, Yerecoin, Yerrinbool, Yetholme, Yetman, Yilgarn South, Yinnar, Yolla, York, Yorketown, Yorkrakine, Young, Yulara, Yuleba, Yumali, Yuna, Yuna East, Yunta.
+
+Z (1 area)Zamia Creek.
 
 ## Porting an Existing Number
 
@@ -6950,9 +7015,9 @@ Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Upd
 | Teams Line | $25 + GST a month ($27.50) | A number used for calling inside Microsoft Teams. Each Teams user needs this line: a Business Number can’t be used with Teams. Done-for-you set-up is a one-off $300 + GST, whatever the size of your team. |
 | Internal extension | Free | A short extension on your phone system, for a person, a voicemail box or a feature. |
 
-New 04 mobile numbers have a one-off $100 + GST ($110 including GST) establishment fee, which new local numbers don’t. After that they cost the same as a local number: $10 + GST a month to receive calls, or $25 + GST a month as a Business Line with 300 outbound minutes included. We add a new mobile number to your account by hand, usually within 24 hours, Monday to Friday, and we email you when the number is active.
+New 04 mobile, 1300 and 1800 numbers have a one-off $100 + GST ($110 including GST) establishment fee, which new city and regional numbers don’t. After that a mobile costs the same as a local number: $10 + GST a month to receive calls (the plan is called Australian Mobile Number), or $25 + GST a month as a Business Line with 300 outbound minutes included. You add any new number yourself in the portal under **Account → Numbers**, and the portal takes the fee from your credit; the [add a phone number guide](https://www.click2call.com.au/help/how-to-add-phone-number) shows each step. If no numbers are listed for the type or area you want, email support@click2call.com.au and we will have more listed.
 
-When you add a number partway through a month, you first pay for the part of the month that is left. After that it is charged in full each month.
+When you add a number partway through a month, you first pay for the part of the month that is left. After that it is charged in full each month. The portal shows this as **Payable now** before you add the number: any establishment fee plus the rental to your next bill date, including GST.
 
 ### Included minutes belong to one number
 
