@@ -45,7 +45,7 @@ Arumpo
 Atherton
 Atholwood
 Auburn (Qld)
-Auburn (Sa)
+Auburn (SA)
 Augathella
 Augusta
 Aurukun
@@ -313,7 +313,7 @@ Burketown
 Burnett
 Burnie
 Burra (NSW)
-Burra (Sa)
+Burra (SA)
 Burracoppin
 Burracoppin South
 Burraga
@@ -425,7 +425,7 @@ Colebrook
 Coleraine
 Collarenebri
 Collie (NSW)
-Collie (Wa)
+Collie (WA)
 Collinsville
 Collurabbie
 Colo Heights
@@ -629,7 +629,7 @@ Elbow Valley
 Elcombe
 Ellenborough
 Ellerston
-Elliott (Nt)
+Elliott (NT)
 Elliston
 Elmhurst
 Elmore
@@ -687,8 +687,8 @@ Frome
 Gabbin
 Gabbin North
 Gaeta
-Gairdner (Sa)
-Gairdner (Wa)
+Gairdner (SA)
+Gairdner (WA)
 Gala Vale
 Galilee
 Galong
@@ -729,7 +729,7 @@ Girilambone
 Giru
 Gisborne
 Gladstone (Qld)
-Gladstone (Sa)
+Gladstone (SA)
 Gladstone (Tas)
 Glen Davis
 Glen Elgin
@@ -820,7 +820,7 @@ Haden
 Halbury
 Halidon
 Halifax
-Hall'S Creek (Wa)
+Hall's Creek (WA)
 Hallett
 Halls Creek
 Halls Gap
@@ -861,7 +861,7 @@ Holland Rocks
 Holleton
 Home Hill
 Hopetoun (Vic)
-Hopetoun (Wa)
+Hopetoun (WA)
 Hopevale (Qld)
 Horsham
 Howard
@@ -1126,7 +1126,7 @@ Magometon
 Maidenwell
 Maimuru
 Maitland (NSW)
-Maitland (Sa)
+Maitland (SA)
 Makin
 Malanda
 Maldon
@@ -1233,7 +1233,7 @@ Mirboo North
 Miriam Vale
 Mirriadool
 Mitchell (Qld)
-Mitchell (Wa)
+Mitchell (WA)
 Mitiamo
 Mittyack
 Mole Creek
@@ -1267,8 +1267,8 @@ Morwell
 Mossman
 Moulamein
 Moulyinning
-Mount Barker (Sa)
-Mount Barker (Wa)
+Mount Barker (SA)
+Mount Barker (WA)
 Mount Beaumont
 Mount Beauty
 Mount Bruce
@@ -1280,7 +1280,7 @@ Mount Gambier
 Mount Gardiner
 Mount Garnet
 Mount George (NSW)
-Mount George (Wa)
+Mount George (WA)
 Mount Hampton
 Mount Helena
 Mount Herring
@@ -1765,7 +1765,7 @@ Tenindewa
 Tennant Creek
 Tennyson
 Tenterden (NSW)
-Tenterden (Wa)
+Tenterden (WA)
 Tenterfield
 Tepco
 Terang
@@ -1983,7 +1983,7 @@ Winchendon Vale
 Windera
 Windeyer
 Windsor (NSW)
-Windsor (Sa)
+Windsor (SA)
 Wingeel
 Winnaleah
 Winton (Qld)
@@ -2014,7 +2014,7 @@ Woodford
 Woodhouse
 Woodhouselee
 Woods Point
-Woodside (Sa)
+Woodside (SA)
 Woodside (Vic)
 Woodstock (NSW)
 Woodstock (Qld)

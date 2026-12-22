@@ -1101,2172 +1101,2174 @@ Find your town
 
 A · 56 areas
 
-- Aberfoyle
-- Adaminaby
-- Adelong
-- Agnes Water
-- Aireys Inlet
-- Airlands
-- Ajana
-- Albany
-- Albert
-- Albury
-- Aldersyde
-- Alectown
-- Alexandra
-- Alford
-- Alice Springs
-- Alleena
-- Allora
-- Alpha
-- Alyangula
-- Amelup
-- Amphitheatre
-- Anabranch
-- Andamooka
-- Ando
-- Anembo
-- Anglesea
-- Annuello
-- Apollo Bay
-- Apsley
-- Aramac
-- Ararat
-- Arcadia Valley
-- Ardath
-- Ardlethan
-- Ardrossan
-- Ariah Park
-- Armadale
-- Armidale
-- Arnhem
-- Arno Bay
-- Arrowsmith
-- Arthur River
-- Arthurton
-- Arumpo
-- Atherton
-- Atholwood
-- Auburn (Qld)
-- Auburn (Sa)
-- Augathella
-- Augusta
-- Aurukun
-- Avalon Beach
-- Avenue Range
-- Avoca (Tas)
-- Avoca (Vic)
-- Ayr
+- Aberfoyle 02 67 · 57
+- Adaminaby 02 64
+- Adelong 02 69 · 59
+- Agnes Water 07 49 · 48
+- Aireys Inlet 03 52 · 42
+- Airlands 02 68 · 58
+- Ajana 08 99
+- Albany 08 98 · 68
+- Albert 02 68 · 58
+- Albury 02 60 · 50
+- Aldersyde 08 96 · 66
+- Alectown 02 68 · 58
+- Alexandra 03 57 · 47
+- Alford 08 88 · 78
+- Alice Springs 08 89 · 79
+- Alleena 02 69 · 59
+- Allora 07 46 · 45 · 75
+- Alpha 07 49 · 48
+- Alyangula 08 89 · 79
+- Amelup 08 98 · 68
+- Amphitheatre 03 54 · 44
+- Anabranch 03 50 · 40
+- Andamooka 08 86 · 76
+- Ando 02 64
+- Anembo 02 62 · 61 · 51
+- Anglesea 03 52 · 42
+- Annuello 03 50 · 40
+- Apollo Bay 03 52 · 42
+- Apsley 03 55 · 45
+- Aramac 07 46 · 45 · 75
+- Ararat 03 53 · 43
+- Arcadia Valley 07 46 · 45 · 75
+- Ardath 08 90 · 60
+- Ardlethan 02 69 · 59
+- Ardrossan 08 88 · 78
+- Ariah Park 02 69 · 59
+- Armadale 08 93 · 94 · 92 +5
+- Armidale 02 67 · 57
+- Arnhem 08 89 · 79
+- Arno Bay 08 86 · 76
+- Arrowsmith 08 99 · 89
+- Arthur River 08 98 · 68
+- Arthurton 08 88 · 78
+- Arumpo 03 50 · 40
+- Atherton 07 40 · 42 · 70
+- Atholwood 07 46 · 45 · 75
+- Auburn (Qld) 07 46 · 45 · 75
+- Auburn (SA) 08 88 · 85 · 75 +1
+- Augathella 07 46 · 45 · 75
+- Augusta 08 97 · 67
+- Aurukun 07 40 · 42 · 70
+- Avalon Beach 02 99 · 94 · 98 +2
+- Avenue Range 08 87 · 77
+- Avoca (Tas) 03 63 · 67
+- Avoca (Vic) 03 54 · 44
+- Ayr 07 47 · 44
 
 B · 271 areas
 
-- Baan Baa
-- Baandee
-- Babinda
-- Bacchus Marsh
-- Baden
-- Badgebup
-- Badgebup North
-- Badgerin Rock
-- Badgingarra
-- Baerami
-- Bairnsdale
-- Bajool
-- Bakers Hill
-- Balaklava
-- Baldry
-- Balingup
-- Balkuling
-- Balla
-- Balladoran
-- Ballan
-- Ballandean
-- Ballarat
-- Balldale
-- Balliang
-- Ballidu
-- Ballimore
-- Ballina
-- Ballugan
-- Balmoral
-- Balonne
-- Balranald
-- Bambaroo
-- Bambilla
-- Banana
-- Banar
-- Bandon Grove
-- Bangerang
-- Bangham
-- Bankstown
-- Bannockburn
-- Banoon
-- Banyena
-- Baradine
-- Baralaba
-- Barcaldine
-- Barcoo
-- Barellan
-- Barham
-- Barkly
-- Barmedman
-- Barmedman East
-- Barmera
-- Barnawartha
-- Barraba
-- Barrallier
-- Barrier
-- Barrinford
-- Barwick
-- Barwon Downs
-- Batchelor
-- Batemans Bay
-- Bathurst
-- Batlow
-- Bauhinia
-- Baw Baw
-- Bawley Point
-- Bayley Plains
-- Beacon
-- Beacon North
-- Beaconsfield
-- Bealiba
-- Beaudesert
-- Beaufort
-- Beaufort River
-- Beazleys Bridge
-- Bedford Harbour
-- Bedgerebong
-- Beeac
-- Beebo
-- Beech Forest
-- Beechmont
-- Beechworth
-- Beedelup
-- Beenleigh
-- Bega
-- Belka East
-- Bell
-- Bellata
-- Bellingen
-- Belyando
-- Bemboka
-- Ben Lomond
-- Benalla
-- Benaraby
-- Benayeo
-- Bencubbin
-- Bendemeer
-- Bendigo
-- Bendoc
-- Berkley Downs
-- Berri
-- Berridale
-- Berrigan
-- Berriwillock
-- Berry
-- Bessiebelle
-- Bethungra
-- Beulah
-- Bevendale
-- Beverley
-- Beverley West
-- Bibby Springs
-- Bicheno
-- Bidaminna
-- Bidgeemia
-- Biggenden
-- Billa Billa
-- Biloela
-- Bimbadeen
-- Binalong
-- Binda
-- Bindogundra
-- Bindoon
-- Bingara
-- Bingegang
-- Binnaway
-- Birchip
-- Birregurra
-- Birriwa
-- Black Stump
-- Blackall
-- Blackbutt
-- Blacktown
-- Blackwater
-- Blanchetown
-- Blayney
-- Blessington
-- Blighty
-- Bloomfield
-- Blyth
-- Bobadah
-- Bobundara
-- Bodallin
-- Bodallin North
-- Boddington
-- Bogan Gate
-- Boggabri
-- Bohena
-- Bokerup
-- Bolgart
-- Bollon
-- Bombala
-- Bonalbo
-- Bonang
-- Bonnay
-- Bonnie Doon
-- Bonnie Rock
-- Bonshaw
-- Booborowie
-- Booleroo Centre
-- Boomi
-- Boona Mountain
-- Boonah
-- Boondooma
-- Boorolong
-- Boorooma
-- Booroorban
-- Boorowa
-- Boort
-- Booyal
-- Borah Tank
-- Borden
-- Bordertown
-- Boree Creek
-- Borroloola
-- Boscabel
-- Bothwell
-- Boulia
-- Boundary Bend
-- Bourke
-- Bow Bridge
-- Bow Hill
-- Bowen
-- Bowenville
-- Bower
-- Bowral
-- Bowraville
-- Box Creek
-- Boyup Brook
-- Bradfords
-- Braemer
-- Braidwood
-- Branxton
-- Brassi
-- Breadalbane
-- Bredbo
-- Breeza
-- Bremer Bay
-- Brewarrina
-- Briaba
-- Bribbaree
-- Bribie Island
-- Bridgetown
-- Bridgewater
-- Bridport
-- Brigalow
-- Bright
-- Brighton
-- Bringalily
-- Brinkworth
-- Broadford
-- Broadsound
-- Broke
-- Broken Hill
-- Brooklands
-- Brookstead
-- Brookton
-- Broome
-- Broomehill
-- Brooweena
-- Broughton
-- Bruce Rock
-- Bruie Plains
-- Brunswick Junction
-- Bruthen
-- Brymaroo
-- Buangor
-- Buchan
-- Buckinguy
-- Buckland
-- Buckrabanyule
-- Buffalo
-- Buffalo River
-- Bulahdelah
-- Bullaring
-- Bullfinch
-- Bullsbrook East
-- Bunbury
-- Bunda
-- Bundaberg
-- Bundanoon
-- Bundarra
-- Bundella
-- Bundure
-- Bungendore
-- Bungonia
-- Buninyong
-- Bunker
-- Bunnan
-- Bunnor
-- Bunya Mountains
-- Bunyip
-- Burakin
-- Burcher
-- Burdekin
-- Burketown
-- Burnett
-- Burnie
-- Burra (NSW)
-- Burra (Sa)
-- Burracoppin
-- Burracoppin South
-- Burraga
-- Burren Junction
-- Burrinjuck
-- Busselton
-- Bute
-- Byabarra
-- Byfield
-- Byford
-- Bylong
+- Baan Baa 02 67 · 57
+- Baandee 08 90 · 60
+- Babinda 07 40 · 42 · 70
+- Bacchus Marsh 03 53 · 43
+- Baden 03 62 · 61
+- Badgebup 08 98 · 68
+- Badgebup North 08 98 · 68
+- Badgerin Rock 08 96 · 66
+- Badgingarra 08 96 · 66
+- Baerami 02 65 · 55 · 35
+- Bairnsdale 03 51 · 41
+- Bajool 07 49 · 48
+- Bakers Hill 08 95 · 55
+- Balaklava 08 88 · 78
+- Baldry 02 63 · 53
+- Balingup 08 97 · 67
+- Balkuling 08 96 · 66
+- Balla 08 99
+- Balladoran 02 68 · 58
+- Ballan 03 53 · 43
+- Ballandean 07 46 · 45 · 75
+- Ballarat 03 53 · 43
+- Balldale 02 60 · 50
+- Balliang 03 53 · 43
+- Ballidu 08 96 · 66
+- Ballimore 02 68 · 58
+- Ballina 02 66 · 56
+- Ballugan 07 54 · 53 · 52
+- Balmoral 03 55 · 45
+- Balonne 07 46 · 45 · 75
+- Balranald 03 50 · 40
+- Bambaroo 07 47 · 44
+- Bambilla 02 69 · 59
+- Banana 07 49 · 48
+- Banar 02 68 · 58
+- Bandon Grove 02 49 · 40 · 41
+- Bangerang 03 53 · 43
+- Bangham 08 87 · 77
+- Bankstown 02 97 · 96 · 98 +4
+- Bannockburn 03 52 · 42
+- Banoon 02 67 · 57
+- Banyena 03 53 · 43
+- Baradine 02 68 · 58
+- Baralaba 07 49 · 48
+- Barcaldine 07 46 · 45 · 75
+- Barcoo 07 46 · 45 · 75
+- Barellan 02 69 · 59
+- Barham 03 54 · 44
+- Barkly 07 47 · 44
+- Barmedman 02 69 · 59
+- Barmedman East 02 69 · 59
+- Barmera 08 85 · 75
+- Barnawartha 02 60 · 50
+- Barraba 02 67 · 57
+- Barrallier 02 48 · 38
+- Barrier 02 68 · 58
+- Barrinford 02 68 · 58
+- Barwick 02 67 · 57
+- Barwon Downs 03 52 · 42
+- Batchelor 08 89 · 79
+- Batemans Bay 02 44
+- Bathurst 02 63 · 53
+- Batlow 02 69 · 59
+- Bauhinia 07 49 · 48
+- Baw Baw 03 51 · 41
+- Bawley Point 02 44
+- Bayley Plains 08 86 · 76
+- Beacon 08 96 · 66
+- Beacon North 08 96 · 66
+- Beaconsfield 03 63 · 67
+- Bealiba 03 54 · 44
+- Beaudesert 07 55 · 56
+- Beaufort 03 53 · 43
+- Beaufort River 08 98 · 68
+- Beazleys Bridge 03 54 · 44
+- Bedford Harbour 08 98 · 68
+- Bedgerebong 02 68 · 58
+- Beeac 03 52 · 42
+- Beebo 07 46 · 45 · 75
+- Beech Forest 03 52 · 42
+- Beechmont 07 55 · 56
+- Beechworth 03 57 · 47
+- Beedelup 08 97 · 67
+- Beenleigh 07 38 · 32 · 33 +4
+- Bega 02 64
+- Belka East 08 90 · 60
+- Bell 07 46 · 45 · 75
+- Bellata 02 67 · 57
+- Bellingen 02 66 · 56
+- Belyando 07 49 · 48
+- Bemboka 02 64
+- Ben Lomond 02 67 · 57
+- Benalla 03 57 · 47
+- Benaraby 07 49 · 48
+- Benayeo 03 55 · 45
+- Bencubbin 08 96 · 66
+- Bendemeer 02 67 · 57
+- Bendigo 03 54 · 44
+- Bendoc 02 64
+- Berkley Downs 02 68 · 58
+- Berri 08 85 · 75
+- Berridale 02 64
+- Berrigan 03 58 · 48
+- Berriwillock 03 50 · 40
+- Berry 02 44
+- Bessiebelle 03 55 · 45
+- Bethungra 02 69 · 59
+- Beulah 03 53 · 43
+- Bevendale 02 48 · 38
+- Beverley 08 96 · 66
+- Beverley West 08 96 · 66
+- Bibby Springs 08 96 · 66
+- Bicheno 03 63 · 67
+- Bidaminna 08 96 · 66
+- Bidgeemia 02 69 · 59
+- Biggenden 07 41 · 43
+- Billa Billa 07 46 · 45 · 75
+- Biloela 07 49 · 48
+- Bimbadeen 07 46 · 45 · 75
+- Binalong 02 62 · 61 · 51
+- Binda 02 48 · 38
+- Bindogundra 02 68 · 58
+- Bindoon 08 95 · 55
+- Bingara 02 67 · 57
+- Bingegang 07 49 · 48
+- Binnaway 02 68 · 58
+- Birchip 03 54 · 44
+- Birregurra 03 52 · 42
+- Birriwa 02 63 · 53
+- Black Stump 02 69 · 59
+- Blackall 07 46 · 45 · 75
+- Blackbutt 07 41 · 43
+- Blacktown 02 96 · 98 · 99 +4
+- Blackwater 07 49 · 48
+- Blanchetown 08 85 · 75
+- Blayney 02 63 · 53
+- Blessington 03 63 · 67
+- Blighty 03 58 · 48
+- Bloomfield 07 40 · 42 · 70
+- Blyth 08 88 · 78
+- Bobadah 02 68 · 58
+- Bobundara 02 64
+- Bodallin 08 90 · 60
+- Bodallin North 08 90 · 60
+- Boddington 08 98 · 68
+- Bogan Gate 02 68 · 58
+- Boggabri 02 67 · 57
+- Bohena 02 67 · 57
+- Bokerup 08 98 · 68
+- Bolgart 08 96 · 66
+- Bollon 07 46 · 45 · 75
+- Bombala 02 64
+- Bonalbo 02 66 · 56
+- Bonang 02 64
+- Bonnay 02 68 · 58
+- Bonnie Doon 03 57 · 47
+- Bonnie Rock 08 90 · 60
+- Bonshaw 07 46 · 45 · 75
+- Booborowie 08 88 · 78
+- Booleroo Centre 08 86 · 76
+- Boomi 02 67 · 57
+- Boona Mountain 02 68 · 58
+- Boonah 07 54 · 53 · 52
+- Boondooma 07 41 · 43
+- Boorolong 02 67 · 57
+- Boorooma 02 68 · 58
+- Booroorban 02 69 · 59
+- Boorowa 02 63 · 53
+- Boort 03 54 · 44
+- Booyal 07 41 · 43
+- Borah Tank 02 68 · 58
+- Borden 08 98 · 68
+- Bordertown 08 87 · 77
+- Boree Creek 02 69 · 59
+- Borroloola 08 89 · 79
+- Boscabel 08 98 · 68
+- Bothwell 03 62 · 61
+- Boulia 07 47 · 44
+- Boundary Bend 03 50 · 40
+- Bourke 02 68 · 58
+- Bow Bridge 08 98 · 68
+- Bow Hill 08 85 · 75
+- Bowen 07 47 · 44
+- Bowenville 07 46 · 45 · 75
+- Bower 08 85 · 75
+- Bowral 02 48 · 38
+- Bowraville 02 65 · 55 · 35
+- Box Creek 03 50 · 40
+- Boyup Brook 08 97 · 67
+- Bradfords 08 98 · 68
+- Braemer 08 88 · 78
+- Braidwood 02 48 · 38
+- Branxton 02 49 · 40 · 41
+- Brassi 03 58 · 48
+- Breadalbane 02 48 · 38
+- Bredbo 02 64
+- Breeza 02 67 · 57
+- Bremer Bay 08 98 · 68
+- Brewarrina 02 68 · 58
+- Briaba 07 47 · 44
+- Bribbaree 02 63 · 53
+- Bribie Island 07 34 · 30 · 31 +1
+- Bridgetown 08 97 · 67
+- Bridgewater 03 54 · 44
+- Bridport 03 63 · 67
+- Brigalow 07 46 · 45 · 75
+- Bright 03 57 · 47
+- Brighton 03 62 · 61
+- Bringalily 07 46 · 45 · 75
+- Brinkworth 08 88 · 78
+- Broadford 03 57 · 47
+- Broadsound 07 49 · 48
+- Broke 02 65 · 55 · 35
+- Broken Hill 08 80
+- Brooklands 07 41 · 43
+- Brookstead 07 46 · 45 · 75
+- Brookton 08 96 · 66
+- Broome 08 91 · 51
+- Broomehill 08 98 · 68
+- Brooweena 07 41 · 43
+- Broughton 03 53 · 43
+- Bruce Rock 08 90 · 60
+- Bruie Plains 02 68 · 58
+- Brunswick Junction 08 97 · 67
+- Bruthen 03 51 · 41
+- Brymaroo 07 46 · 45 · 75
+- Buangor 03 53 · 43
+- Buchan 03 51 · 41
+- Buckinguy 02 68 · 58
+- Buckland 07 49 · 48
+- Buckrabanyule 03 54 · 44
+- Buffalo 03 56
+- Buffalo River 03 57 · 47
+- Bulahdelah 02 49 · 40 · 41
+- Bullaring 08 90 · 60
+- Bullfinch 08 90 · 60
+- Bullsbrook East 08 95 · 55
+- Bunbury 08 97 · 67
+- Bunda 02 69 · 59
+- Bundaberg 07 41 · 43
+- Bundanoon 02 48 · 38
+- Bundarra 02 67 · 57
+- Bundella 02 67 · 57
+- Bundure 02 69 · 59
+- Bungendore 02 62 · 61 · 51
+- Bungonia 02 48 · 38
+- Buninyong 03 53 · 43
+- Bunker 07 41 · 43
+- Bunnan 02 65 · 55 · 35
+- Bunnor 02 67 · 65 · 57
+- Bunya Mountains 07 46 · 45 · 75
+- Bunyip 03 56
+- Burakin 08 96 · 66
+- Burcher 02 69 · 59
+- Burdekin 07 47 · 44
+- Burketown 07 47 · 44
+- Burnett 07 41 · 43
+- Burnie 03 64
+- Burra (NSW) 02 69 · 59
+- Burra (SA) 08 88 · 78
+- Burracoppin 08 90 · 60
+- Burracoppin South 08 90 · 60
+- Burraga 02 63 · 53
+- Burren Junction 02 67 · 57
+- Burrinjuck 02 62 · 61 · 51
+- Busselton 08 97 · 67
+- Bute 08 88 · 78
+- Byabarra 02 65 · 55 · 35
+- Byfield 07 49 · 48
+- Byford 08 95 · 55
+- Bylong 02 63 · 53
 
 C · 202 areas
 
-- Cabbage Tree Creek
-- Caboolture
-- Cabramurra
-- Cadoux
-- Cairlocup
-- Cairns
-- Caldwell
-- Calen
-- Calingiri
-- Callington
-- Calliope
-- Caloundra
-- Caltowie
-- Cambooya
-- Camden
-- Camooweal
-- Campbell Town
-- Campbelltown
-- Camperdown
-- Candelo
-- Cann River
-- Cannawigara
-- Cannon Valley
-- Canowindra
-- Cape River
-- Capel
-- Capella
-- Captains Flat
-- Carabost
-- Caragabal
-- Caramut
-- Carbine Creek
-- Careunga
-- Carinda
-- Carisbrook
-- Carmila
-- Carnamah
-- Carnamah West
-- Carnarvon
-- Caroda
-- Carpentaria
-- Carrathool
-- Carrieton
-- Cascade
-- Casino
-- Cassilis
-- Casterton
-- Castle Rock
-- Castlemaine
-- Cathcart
-- Cavan
-- Cavendish
-- Cecil Plains
-- Ceduna
-- Cessnock
-- Chahpingah
-- Charleville
-- Charlton
-- Charters Towers
-- Cheshunt
-- Chetwynd
-- Childers
-- Chillagoe
-- Chiltern
-- Chinchilla
-- Chittinup
-- Christmas Island
-- Clare
-- Clarence Town
-- Clarke
-- Clayton
-- Clear Lake
-- Cleary North
-- Clermont
-- Cleve
-- Cleveland
-- Clifton
-- Cloncurry
-- Club Terrace
-- Clydebank
-- Coalbaggie
-- Cobar
-- Cobargo
-- Cobden
-- Cobram
-- Cockatoo
-- Cocos (Keeling) Island
-- Coen
-- Coffin Bay
-- Coffs Harbour
-- Cohuna
-- Colac
-- Colane
-- Colbinabbin
-- Coleambally
-- Colebatch
-- Colebrook
-- Coleraine
-- Collarenebri
-- Collie (NSW)
-- Collie (Wa)
-- Collinsville
-- Collurabbie
-- Colo Heights
-- Colston Park
-- Comara
-- Combienbar
-- Comboyne
-- Comet
-- Conargo
-- Condamine
-- Condingup
-- Condobolin
-- Congee
-- Conmurra
-- Connors Range
-- Coober Pedy
-- Coojar
-- Cooktown
-- Coolabah
-- Coolac
-- Coolah
-- Coolamon
-- Coolatai
-- Cooma
-- Coomalbidgup
-- Coomallo
-- Coomberdale
-- Coominya
-- Coonabarabran
-- Coonalpyn
-- Coonamble
-- Coonawarra
-- Coondarra
-- Coopernook
-- Coorabie
-- Coorow
-- Coorow West
-- Cooroy
-- Cootamundra
-- Cooyar
-- Copeton Dam
-- Copeville
-- Copmanhurst
-- Coppabella
-- Corackerup
-- Cornalla
-- Corowa
-- Corrigin
-- Corrigin West
-- Corryong
-- Cottonvale
-- Coulta
-- Courela
-- Coutts Crossing
-- Cowabbie
-- Cowangie
-- Cowell
-- Cowes
-- Cowra
-- Cracow
-- Craigieburn
-- Craigleigh
-- Cranbourne
-- Cranbrook
-- Creightons Creek
-- Cressy
-- Creswick
-- Crookwell
-- Croppa Creek
-- Crossdale
-- Crows Nest
-- Croydon
-- Croydon (Qld)
-- Crymelon
-- Crystal Brook
-- Cuballing
-- Cudal
-- Cudgewa
-- Cue
-- Culburra
-- Culcairn
-- Culgoa (Qld)
-- Culgoa (Vic)
-- Cumborah
-- Cummins
-- Cumnock
-- Cunderdin
-- Cunderdin North
-- Cundinup
-- Cunnamulla
-- Cunningham
-- Cunninyeuk
-- Curban
-- Curlewis
-- Currabubula
-- Curramulka
-- Currawarna
-- Currie
-- Curyo
-- Cuttabri
-- Cuttaburra
+- Cabbage Tree Creek 03 51 · 41
+- Caboolture 07 54 · 53 · 52
+- Cabramurra 02 64
+- Cadoux 08 96 · 66
+- Cairlocup 08 98 · 68
+- Cairns 07 40 · 42 · 70
+- Caldwell 03 58 · 48
+- Calen 07 49 · 48
+- Calingiri 08 96 · 66
+- Callington 08 85 · 75
+- Calliope 07 49 · 48
+- Caloundra 07 54 · 53 · 52
+- Caltowie 08 86 · 76
+- Cambooya 07 46 · 45 · 75
+- Camden 02 46
+- Camooweal 07 47 · 44
+- Campbell Town 02 46
+- Campbelltown 02 46
+- Camperdown 03 55 · 45
+- Candelo 02 64
+- Cann River 03 51 · 41
+- Cannawigara 08 87 · 77
+- Cannon Valley 07 49 · 48
+- Canowindra 02 63 · 53
+- Cape River 07 47 · 44
+- Capel 08 97 · 67
+- Capella 07 49 · 48
+- Captains Flat 02 62 · 61 · 51
+- Carabost 02 69 · 59
+- Caragabal 02 63 · 53
+- Caramut 03 55 · 45
+- Carbine Creek 07 49 · 48
+- Careunga 02 67 · 57
+- Carinda 02 68 · 58
+- Carisbrook 03 54 · 44
+- Carmila 07 49 · 48
+- Carnamah 08 99
+- Carnamah West 08 99
+- Carnarvon 08 99
+- Caroda 02 67 · 57
+- Carpentaria 08 89 · 79
+- Carrathool 02 69 · 59
+- Carrieton 08 86 · 76
+- Cascade 08 90 · 60
+- Casino 02 66 · 56
+- Cassilis 02 63 · 53
+- Casterton 03 55 · 45
+- Castle Rock 02 65 · 55 · 35
+- Castlemaine 03 54 · 44
+- Cathcart 02 64
+- Cavan 02 62 · 61 · 51
+- Cavendish 03 55 · 45
+- Cecil Plains 07 46 · 45 · 75
+- Ceduna 08 86 · 76
+- Cessnock 02 49 · 40 · 41
+- Chahpingah 07 41 · 43
+- Charleville 07 46 · 45 · 75
+- Charlton 03 54 · 44
+- Charters Towers 07 47 · 44
+- Cheshunt 03 57 · 47
+- Chetwynd 03 55 · 45
+- Childers 07 41 · 43
+- Chillagoe 07 40 · 42 · 70
+- Chiltern 03 57 · 47
+- Chinchilla 07 46 · 45 · 75
+- Chittinup 08 98 · 68
+- Christmas Island 08 91 · 51
+- Clare 08 88 · 78
+- Clarence Town 02 49 · 40 · 41
+- Clarke 07 47 · 44
+- Clayton 03 95 · 92 · 99 +2
+- Clear Lake 03 53 · 43
+- Cleary North 08 96 · 66
+- Clermont 07 49 · 48
+- Cleve 08 86 · 76
+- Cleveland 07 38 · 32 · 33 +4
+- Clifton 07 46 · 45 · 75
+- Cloncurry 07 47 · 44
+- Club Terrace 03 51 · 41
+- Clydebank 03 51 · 41
+- Coalbaggie 02 68 · 58
+- Cobar 02 68 · 58
+- Cobargo 02 64
+- Cobden 03 55 · 45
+- Cobram 03 58 · 48
+- Cockatoo 07 46 · 45 · 75
+- Cocos (Keeling) Island 08 91 · 51
+- Coen 07 40 · 42 · 70
+- Coffin Bay 08 86 · 76
+- Coffs Harbour 02 66 · 56
+- Cohuna 03 54 · 44
+- Colac 03 52 · 42
+- Colane 02 68 · 58
+- Colbinabbin 03 54 · 44
+- Coleambally 02 69 · 59
+- Colebatch 08 87 · 77
+- Colebrook 03 62 · 61
+- Coleraine 03 55 · 45
+- Collarenebri 02 67 · 57
+- Collie (NSW) 02 68 · 58
+- Collie (WA) 08 97 · 67
+- Collinsville 07 47 · 44
+- Collurabbie 08 90 · 60
+- Colo Heights 02 45
+- Colston Park 07 49 · 48
+- Comara 02 65 · 55 · 35
+- Combienbar 03 51 · 41
+- Comboyne 02 65 · 55 · 35
+- Comet 07 49 · 48
+- Conargo 03 58 · 48
+- Condamine 07 46 · 45 · 75
+- Condingup 08 90 · 60
+- Condobolin 02 68 · 58
+- Congee 08 98 · 68
+- Conmurra 08 87 · 77
+- Connors Range 07 49 · 48
+- Coober Pedy 08 86 · 76
+- Coojar 03 55 · 45
+- Cooktown 07 40 · 42 · 70
+- Coolabah 02 68 · 58
+- Coolac 02 69 · 59
+- Coolah 02 63 · 53
+- Coolamon 02 69 · 59
+- Coolatai 02 67 · 57
+- Cooma 02 64
+- Coomalbidgup 08 90 · 60
+- Coomallo 08 96 · 66
+- Coomberdale 08 96 · 66
+- Coominya 07 54 · 53 · 52
+- Coonabarabran 02 68 · 58
+- Coonalpyn 08 85 · 75
+- Coonamble 02 68 · 58
+- Coonawarra 08 87 · 77
+- Coondarra 07 46 · 45 · 75
+- Coopernook 02 65 · 55 · 35
+- Coorabie 08 86 · 76
+- Coorow 08 99
+- Coorow West 08 99
+- Cooroy 07 54 · 53 · 52
+- Cootamundra 02 69 · 59
+- Cooyar 07 46 · 45 · 75
+- Copeton Dam 02 67 · 57
+- Copeville 08 85 · 75
+- Copmanhurst 02 66 · 56
+- Coppabella 02 60 · 50
+- Corackerup 08 98 · 68
+- Cornalla 03 58 · 48
+- Corowa 02 60 · 50
+- Corrigin 08 90 · 60
+- Corrigin West 08 90 · 60
+- Corryong 02 60 · 50
+- Cottonvale 07 46 · 45 · 75
+- Coulta 08 86 · 76
+- Courela 08 86 · 76
+- Coutts Crossing 02 66 · 56
+- Cowabbie 02 69 · 59
+- Cowangie 03 50 · 40
+- Cowell 08 86 · 76
+- Cowes 03 59 · 49
+- Cowra 02 63 · 53
+- Cracow 07 49 · 48
+- Craigieburn 03 93 · 92 · 99 +2
+- Craigleigh 02 67 · 57
+- Cranbourne 03 59 · 49
+- Cranbrook 08 98 · 68
+- Creightons Creek 03 57 · 47
+- Cressy 03 52 · 42
+- Creswick 03 53 · 43
+- Crookwell 02 48 · 38
+- Croppa Creek 02 67 · 57
+- Crossdale 07 54 · 53 · 52
+- Crows Nest 07 46 · 45 · 75
+- Croydon 03 97 · 92 · 98 +2
+- Croydon (Qld) 07 47 · 44
+- Crymelon 03 53 · 43
+- Crystal Brook 08 86 · 76
+- Cuballing 08 98 · 68
+- Cudal 02 63 · 53
+- Cudgewa 02 60 · 50
+- Cue 08 99
+- Culburra 08 85 · 75
+- Culcairn 02 60 · 50
+- Culgoa (Qld) 07 46 · 45 · 75
+- Culgoa (Vic) 03 50 · 40
+- Cumborah 02 68 · 58
+- Cummins 08 86 · 76
+- Cumnock 02 63 · 53
+- Cunderdin 08 96 · 66
+- Cunderdin North 08 96 · 66
+- Cundinup 08 97 · 67
+- Cunnamulla 07 46 · 45 · 75
+- Cunningham 07 46 · 45 · 75
+- Cunninyeuk 03 50 · 40
+- Curban 02 68 · 58
+- Curlewis 02 67 · 57
+- Currabubula 02 67 · 57
+- Curramulka 08 88 · 78
+- Currawarna 02 69 · 59
+- Currie 03 64
+- Curyo 03 50 · 40
+- Cuttabri 02 67 · 57
+- Cuttaburra 02 68 · 58
 
 D · 85 areas
 
-- Dadswells Bridge
-- Daintree
-- Dalbeg
-- Dalby
-- Dale River
-- Dalgety
-- Dalwallinu
-- Dalwallinu West
-- Daly
-- Dampier
-- Dandaloo
-- Dandaragan
-- Dandenong
-- Dangin
-- Dardanup
-- Dargo
-- Darkan
-- Darke Peak
-- Darlington
-- Darlington Point
-- Darr Creek
-- Dartmoor
-- Dartmouth
-- Davenport
-- Dayboro
-- Daylesford
-- De Grey
-- Deepwater
-- Delegate
-- Deloraine
-- Delungra
-- Denbarker
-- Denham
-- Deniliquin
-- Denman
-- Denmark
-- Derby
-- Derrinallum
-- Devlins Bridge
-- Devonport
-- Diamantina
-- Diamondy
-- Dimboola
-- Dimbulah
-- Dingee
-- Dingo
-- Dingo Beach
-- Dinner Plain
-- Dinninup
-- Dinninup North
-- Dirranbandi
-- Dolo
-- Donald
-- Dongara
-- Dongolocking
-- Donnybrook
-- Dookie
-- Doomadgee
-- Dorodong
-- Dorrigo
-- Double Peaks
-- Dover
-- Dowerin
-- Drake
-- Duaringa
-- Dubbo
-- Dudinin
-- Dukin
-- Dulacca
-- Dulyalbin
-- Dumbleyung
-- Dunalley
-- Dundas
-- Dundonnell
-- Dunedoo
-- Dungog
-- Dunkeld
-- Dunmore
-- Dunolly
-- Dunwich
-- Dural
-- Durham Downs
-- Dwellingup
-- Dyraaba
-- Dysart
+- Dadswells Bridge 03 53 · 43
+- Daintree 07 40 · 42 · 70
+- Dalbeg 07 47 · 44
+- Dalby 07 46 · 45 · 75
+- Dale River 08 96 · 66
+- Dalgety 02 64
+- Dalwallinu 08 96 · 66
+- Dalwallinu West 08 96 · 66
+- Daly 08 89 · 79
+- Dampier 08 91 · 51
+- Dandaloo 02 68 · 58
+- Dandaragan 08 96 · 66
+- Dandenong 03 97 · 92 · 99 +4
+- Dangin 08 96 · 66
+- Dardanup 08 97 · 67
+- Dargo 03 51 · 41
+- Darkan 08 97 · 67
+- Darke Peak 08 86 · 76
+- Darlington 03 55 · 45
+- Darlington Point 02 69 · 59
+- Darr Creek 07 46 · 45 · 75
+- Dartmoor 03 55 · 45
+- Dartmouth 02 60 · 50
+- Davenport 08 89 · 79
+- Dayboro 07 34 · 53 · 30 +2
+- Daylesford 03 53 · 43
+- De Grey 08 91 · 51
+- Deepwater 02 67 · 57
+- Delegate 02 64
+- Deloraine 03 63 · 67
+- Delungra 02 67 · 57
+- Denbarker 08 98 · 68
+- Denham 08 99
+- Deniliquin 03 58 · 48
+- Denman 02 65 · 55 · 35
+- Denmark 08 98 · 68
+- Derby 08 91 · 51
+- Derrinallum 03 55 · 45
+- Devlins Bridge 03 57 · 47
+- Devonport 03 64
+- Diamantina 07 46 · 45 · 75
+- Diamondy 07 46 · 45 · 75
+- Dimboola 03 53 · 43
+- Dimbulah 07 40 · 42 · 70
+- Dingee 03 54 · 44
+- Dingo 07 49 · 48
+- Dingo Beach 07 49 · 48
+- Dinner Plain 03 51 · 41
+- Dinninup 08 97 · 67
+- Dinninup North 08 97 · 67
+- Dirranbandi 07 46 · 45 · 75
+- Dolo 08 80
+- Donald 03 54 · 44
+- Dongara 08 99
+- Dongolocking 08 98 · 68
+- Donnybrook 08 97 · 67
+- Dookie 03 58 · 48
+- Doomadgee 07 47 · 44
+- Dorodong 03 55 · 45
+- Dorrigo 02 66 · 56
+- Double Peaks 02 68 · 58
+- Dover 03 62 · 61
+- Dowerin 08 96 · 66
+- Drake 02 67 · 57
+- Duaringa 07 49 · 48
+- Dubbo 02 68 · 58
+- Dudinin 08 98 · 68
+- Dukin 08 96 · 66
+- Dulacca 07 46 · 45 · 75
+- Dulyalbin 08 90 · 60
+- Dumbleyung 08 98 · 68
+- Dunalley 03 62 · 61
+- Dundas 08 90 · 60
+- Dundonnell 03 55 · 45
+- Dunedoo 02 63 · 53
+- Dungog 02 49 · 40 · 41
+- Dunkeld 03 55 · 45
+- Dunmore 07 46 · 45 · 75
+- Dunolly 03 54 · 44
+- Dunwich 07 34 · 30 · 31 +1
+- Dural 02 96 · 99 · 84 +2
+- Durham Downs 07 46 · 45 · 75
+- Dwellingup 08 95 · 55
+- Dyraaba 02 66 · 56
+- Dysart 07 49 · 48
 
 E · 49 areas
 
-- East Gresford
-- Ebor
-- Eccleston
-- Echuca
-- Ecklin
-- Eddington
-- Eden
-- Edenhope
-- Edward River
-- Egansford
-- Eidsvold
-- Eildon
-- Ejanding
-- Elbow Valley
-- Elcombe
-- Ellenborough
-- Ellerston
-- Elliott (Nt)
-- Elliston
-- Elmhurst
-- Elmore
-- Eltham
-- Emerald (Qld)
-- Emerald (Vic)
-- Emita
-- Emmaville
-- Eneabba
-- Eneabba North
-- Eneabba South
-- Engadine
-- Ensay
-- Erica
-- Eschol
-- Esk
-- Eskdale
-- Esperance
-- Etheridge
-- Ettrick
-- Euchareena
-- Eucumbene
-- Eudunda
-- Eugowra
-- Euramo
-- Euroa
-- Evandale
-- Everard
-- Exeter
-- Exmouth
-- Eyre
+- East Gresford 02 49 · 40 · 41
+- Ebor 02 67 · 57
+- Eccleston 02 49 · 40 · 41
+- Echuca 03 54 · 44
+- Ecklin 03 55 · 45
+- Eddington 07 47 · 44
+- Eden 02 64
+- Edenhope 03 55 · 45
+- Edward River 07 40 · 42 · 70
+- Egansford 02 69 · 59
+- Eidsvold 07 41 · 43
+- Eildon 03 57 · 47
+- Ejanding 08 96 · 66
+- Elbow Valley 07 46 · 45 · 75
+- Elcombe 02 67 · 57
+- Ellenborough 02 65 · 55 · 35
+- Ellerston 02 65 · 55 · 35
+- Elliott (NT) 08 89 · 79
+- Elliston 08 86 · 76
+- Elmhurst 03 53 · 43
+- Elmore 03 54 · 44
+- Eltham 03 94 · 92 · 90 +1
+- Emerald (Qld) 07 49 · 48
+- Emerald (Vic) 03 59 · 49
+- Emita 03 63 · 67
+- Emmaville 02 67 · 57
+- Eneabba 08 99
+- Eneabba North 08 99
+- Eneabba South 08 99
+- Engadine 02 95 · 99 · 85 +1
+- Ensay 03 51 · 41
+- Erica 03 51 · 41
+- Eschol 07 46 · 45 · 75
+- Esk 07 54 · 53 · 52
+- Eskdale 02 60 · 50
+- Esperance 08 90 · 60
+- Etheridge 07 40 · 42 · 70
+- Ettrick 02 66 · 56
+- Euchareena 02 63 · 53
+- Eucumbene 02 64
+- Eudunda 08 85 · 75
+- Eugowra 02 68 · 58
+- Euramo 07 40 · 42 · 70
+- Euroa 03 57 · 47
+- Evandale 03 63 · 67
+- Everard 08 86 · 76
+- Exeter 03 63 · 67
+- Exmouth 08 99
+- Eyre 08 90 · 60
 
 F · 23 areas
 
-- Fairholme
-- Falls Creek
-- Farnsfield
-- Farrendale
-- Finch Hatton
-- Fingal
-- Finley
-- Fitzgerald
-- Fitzroy Crossing
-- Fitzroy West
-- Flinders
-- Flowerdale
-- Forbes
-- Forster
-- Foster
-- Frances
-- Fraser Island
-- Frazers Creek
-- Freeling
-- Freestone
-- Fremantle
-- Frogmore
-- Frome
+- Fairholme 02 68 · 58
+- Falls Creek 03 57 · 47
+- Farnsfield 07 41 · 43
+- Farrendale 02 68 · 58
+- Finch Hatton 07 49 · 48
+- Fingal 03 63 · 67
+- Finley 03 58 · 48
+- Fitzgerald 08 98 · 68
+- Fitzroy Crossing 08 91 · 51
+- Fitzroy West 07 49 · 48
+- Flinders 07 47 · 44
+- Flowerdale 03 57 · 47
+- Forbes 02 68 · 58
+- Forster 02 65 · 55 · 35
+- Foster 03 56
+- Frances 08 87 · 77
+- Fraser Island 07 41 · 43
+- Frazers Creek 02 67 · 57
+- Freeling 08 85 · 75 · 78
+- Freestone 07 46 · 45 · 75
+- Fremantle 08 94 · 93 · 92 +3
+- Frogmore 02 63 · 53
+- Frome 08 86 · 76
 
 G · 131 areas
 
-- Gabbin
-- Gabbin North
-- Gaeta
-- Gairdner (Sa)
-- Gairdner (Wa)
-- Gala Vale
-- Galilee
-- Galong
-- Galore
-- Ganmain
-- Garah
-- Gargett
-- Garnant
-- Gatton
-- Gawler
-- Gayfield
-- Gayndah
-- Gearys Gap
-- Geelong
-- Geeveston
-- Gelantipy
-- Gemfields
-- Genoa
-- George Town
-- Georgetown
-- Georgetown (Qld)
-- Georgina
-- Geraldton
-- Gerang Gerung
-- Geranium
-- Gerogery
-- Geurie
-- Gibson
-- Gidgegannup
-- Gilgandra
-- Gilgooma
-- Gillingarra
-- Gin Gin
-- Ginghet
-- Gingin
-- Gingkin
-- Girilambone
-- Giru
-- Gisborne
-- Gladstone (Qld)
-- Gladstone (Sa)
-- Gladstone (Tas)
-- Glen Davis
-- Glen Elgin
-- Glen Innes
-- Glencoe
-- Glendambo
-- Glenden
-- Glendonbrook
-- Glengarry
-- Glenhope
-- Glenisla
-- Glenorchy
-- Glenreagh
-- Glenthompson
-- Gloucester
-- Gnowangerup
-- Gnowellen
-- Golden Beach
-- Goldfields
-- Gollan
-- Golspie
-- Goodlands
-- Goodooga
-- Goolgowi
-- Goolhi
-- Gooloogong
-- Goolwa
-- Goomalling
-- Goomarin
-- Goombi
-- Goombungee
-- Goondiwindi
-- Goongerah
-- Goorianawa
-- Goornong
-- Gooroolba
-- Goovigen
-- Gordon
-- Gordonvale
-- Gormandale
-- Goroke
-- Gosford
-- Goulburn
-- Gowar East
-- Grafton
-- Graman
-- Grass Patch
-- Grawin
-- Graytown
-- Great Bight
-- Great Sandy
-- Great Victoria
-- Greenethorpe
-- Greenmount
-- Greenvale
-- Greenways
-- Grenfell
-- Gretna
-- Griffith
-- Grong Grong
-- Guilderton
-- Gulargambone
-- Gulf
-- Gulgong
-- Guluguba
-- Gumlu
-- Gunalda
-- Gunbar
-- Gunbower
-- Gundabloui
-- Gundagai
-- Gundaroo
-- Gundillion
-- Gunnedah
-- Gunning
-- Gunpowder
-- Gununa
-- Gunyerwarildi
-- Guranu
-- Gurley
-- Gurrai
-- Gutha West
-- Guyra
-- Gwabegar
-- Gympie
+- Gabbin 08 96 · 66
+- Gabbin North 08 96 · 66
+- Gaeta 07 41 · 43
+- Gairdner (SA) 08 86 · 76
+- Gairdner (WA) 08 98 · 68
+- Gala Vale 02 69 · 59
+- Galilee 07 46 · 45 · 75
+- Galong 02 63 · 53
+- Galore 02 69 · 59
+- Ganmain 02 69 · 59
+- Garah 02 67 · 57
+- Gargett 07 49 · 48
+- Garnant 07 49 · 48
+- Gatton 07 54 · 53 · 52
+- Gawler 08 85 · 75 · 78
+- Gayfield 07 49 · 48
+- Gayndah 07 41 · 43
+- Gearys Gap 02 62 · 61 · 51
+- Geelong 03 52 · 42
+- Geeveston 03 62 · 61
+- Gelantipy 03 51 · 41
+- Gemfields 07 49 · 48
+- Genoa 03 51 · 41
+- George Town 08 86 · 76
+- Georgetown 08 86 · 76
+- Georgetown (Qld) 07 40 · 42 · 70
+- Georgina 07 47 · 44
+- Geraldton 08 99
+- Gerang Gerung 03 53 · 43
+- Geranium 08 85 · 75
+- Gerogery 02 60 · 50
+- Geurie 02 68 · 58
+- Gibson 08 90 · 60
+- Gidgegannup 08 95 · 55
+- Gilgandra 02 68 · 58
+- Gilgooma 02 68 · 58
+- Gillingarra 08 96 · 66
+- Gin Gin 08 95 · 55
+- Ginghet 02 68 · 58
+- Gingin 08 95 · 55
+- Gingkin 02 63 · 53
+- Girilambone 02 68 · 58
+- Giru 07 47 · 44
+- Gisborne 03 54 · 44
+- Gladstone (Qld) 07 49 · 48
+- Gladstone (SA) 08 86 · 76
+- Gladstone (Tas) 03 63 · 67
+- Glen Davis 02 63 · 53
+- Glen Elgin 02 67 · 57
+- Glen Innes 02 67 · 57
+- Glencoe 02 67 · 57
+- Glendambo 08 86 · 76
+- Glenden 07 49 · 48
+- Glendonbrook 02 65 · 55 · 35
+- Glengarry 03 63 · 67
+- Glenhope 07 46 · 45 · 75
+- Glenisla 03 53 · 43
+- Glenorchy 03 53 · 43
+- Glenreagh 02 66 · 56
+- Glenthompson 03 55 · 45
+- Gloucester 02 65 · 55 · 35
+- Gnowangerup 08 98 · 68
+- Gnowellen 08 98 · 68
+- Golden Beach 03 51 · 41
+- Goldfields 08 90 · 60
+- Gollan 02 68 · 58
+- Golspie 02 48 · 38
+- Goodlands 08 96 · 66
+- Goodooga 02 68 · 58
+- Goolgowi 02 69 · 59
+- Goolhi 02 67 · 57
+- Gooloogong 02 63 · 53
+- Goolwa 08 85 · 75
+- Goomalling 08 96 · 66
+- Goomarin 08 90 · 60
+- Goombi 07 46 · 45 · 75
+- Goombungee 07 46 · 45 · 75
+- Goondiwindi 07 46 · 45 · 75
+- Goongerah 03 51 · 41
+- Goorianawa 02 68 · 58
+- Goornong 03 54 · 44
+- Gooroolba 07 41 · 43
+- Goovigen 07 49 · 48
+- Gordon 03 64
+- Gordonvale 07 40 · 42 · 70
+- Gormandale 03 51 · 41
+- Goroke 03 53 · 43
+- Gosford 02 43
+- Goulburn 02 48 · 38
+- Gowar East 03 54 · 44
+- Grafton 02 66 · 56
+- Graman 02 67 · 57
+- Grass Patch 08 90 · 60
+- Grawin 02 68 · 58
+- Graytown 03 57 · 47
+- Great Bight 08 86 · 76
+- Great Sandy 08 91 · 51
+- Great Victoria 08 90 · 60
+- Greenethorpe 02 63 · 53
+- Greenmount 07 46 · 45 · 75
+- Greenvale 07 47 · 44
+- Greenways 08 87 · 77
+- Grenfell 02 63 · 53
+- Gretna 03 62 · 61
+- Griffith 02 69 · 59
+- Grong Grong 02 69 · 59
+- Guilderton 08 95 · 55
+- Gulargambone 02 68 · 58
+- Gulf 07 47 · 44
+- Gulgong 02 63 · 53
+- Guluguba 07 46 · 45 · 75
+- Gumlu 07 47 · 44
+- Gunalda 07 54 · 53 · 52
+- Gunbar 02 69 · 59
+- Gunbower 03 54 · 44
+- Gundabloui 02 67 · 57
+- Gundagai 02 69 · 59
+- Gundaroo 02 62 · 61 · 51
+- Gundillion 02 48 · 38
+- Gunnedah 02 67 · 57
+- Gunning 02 48 · 38
+- Gunpowder 07 47 · 44
+- Gununa 07 47 · 44
+- Gunyerwarildi 02 67 · 57
+- Guranu 08 99
+- Gurley 02 67 · 57
+- Gurrai 08 85 · 75
+- Gutha West 08 99
+- Guyra 02 67 · 57
+- Gwabegar 02 68 · 58
+- Gympie 07 54 · 53 · 52
 
 H · 60 areas
 
-- Haddon
-- Haden
-- Halbury
-- Halidon
-- Halifax
-- Hall'S Creek (Wa)
-- Hallett
-- Halls Creek
-- Halls Gap
-- Hamilton
-- Hamley Bridge
-- Hampton
-- Harcourt
-- Harden
-- Harrietville
-- Harrismith
-- Harrisville
-- Harrow
-- Hartley
-- Hartville
-- Harvey
-- Hawker
-- Hawkesdale
-- Hay
-- Healesville
-- Heathcote
-- Helensburgh
-- Helidon
-- Henty
-- Herbert
-- Herberton
-- Hermidale
-- Hermitage
-- Hernani
-- Herne Hill
-- Heyfield
-- Heywood
-- Hill End (NSW)
-- Hill End (Vic)
-- Hillston
-- Hodgson Range
-- Holbrook
-- Holland Rocks
-- Holleton
-- Home Hill
-- Hopetoun (Vic)
-- Hopetoun (Wa)
-- Hopevale (Qld)
-- Horsham
-- Howard
-- Howatharra
-- Howes Valley
-- Howlong
-- Hughenden
-- Humula
-- Hunter Springs
-- Huonville
-- Huskisson
-- Hyden
-- Hyden East
+- Haddon 07 46 · 45 · 75
+- Haden 07 46 · 45 · 75
+- Halbury 08 88 · 78
+- Halidon 08 85 · 75
+- Halifax 07 47 · 44
+- Hall's Creek (WA) 08 91 · 51
+- Hallett 08 88 · 78
+- Halls Creek 02 67 · 57
+- Halls Gap 03 53 · 43
+- Hamilton 03 55 · 45
+- Hamley Bridge 08 85 · 75 · 78
+- Hampton 02 63 · 53
+- Harcourt 03 54 · 44
+- Harden 02 63 · 53
+- Harrietville 03 57 · 47
+- Harrismith 08 98 · 68
+- Harrisville 07 54 · 53 · 52
+- Harrow 03 55 · 45
+- Hartley 08 85 · 75
+- Hartville 08 98 · 68
+- Harvey 08 97 · 67
+- Hawker 08 86 · 76
+- Hawkesdale 03 55 · 45
+- Hay 02 69 · 59
+- Healesville 03 59 · 49
+- Heathcote 03 54 · 44
+- Helensburgh 02 42
+- Helidon 07 46 · 45 · 75
+- Henty 02 69 · 59
+- Herbert 08 86 · 76
+- Herberton 07 40 · 42 · 70
+- Hermidale 02 68 · 58
+- Hermitage 03 62 · 61
+- Hernani 02 66 · 56
+- Herne Hill 08 62 · 92 · 64 +3
+- Heyfield 03 51 · 41
+- Heywood 03 55 · 45
+- Hill End (NSW) 02 63 · 53
+- Hill End (Vic) 03 56
+- Hillston 02 69 · 59
+- Hodgson Range 07 49 · 48
+- Holbrook 02 60 · 50
+- Holland Rocks 08 98 · 68
+- Holleton 08 90 · 60
+- Home Hill 07 47 · 44
+- Hopetoun (Vic) 03 50 · 40
+- Hopetoun (WA) 08 98 · 68
+- Hopevale (Qld) 07 40 · 42 · 70
+- Horsham 03 53 · 43
+- Howard 07 41 · 43
+- Howatharra 08 99
+- Howes Valley 02 65 · 55 · 35
+- Howlong 02 60 · 50
+- Hughenden 07 47 · 44
+- Humula 02 69 · 59
+- Hunter Springs 02 65 · 55 · 35
+- Huonville 03 62 · 61
+- Huskisson 02 44
+- Hyden 08 98 · 68
+- Hyden East 08 98 · 68
 
 I · 19 areas
 
-- Icy Creek
-- Idaville
-- Imbil
-- Indian Pacific
-- Ingham
-- Ingleba
-- Inglewood (Qld)
-- Inglewood (Vic)
-- Injune
-- Innisfail
-- Innot Hot Springs
-- Inverell
-- Inverleigh
-- Ipswich
-- Iron Baron
-- Iron Knob
-- Isaac River
-- Isisford
-- Ivanhoe
+- Icy Creek 03 56
+- Idaville 02 65 · 55 · 35
+- Imbil 07 54 · 53 · 52
+- Indian Pacific 08 86 · 76
+- Ingham 07 47 · 44
+- Ingleba 02 67 · 57
+- Inglewood (Qld) 07 46 · 45 · 75
+- Inglewood (Vic) 03 54 · 44
+- Injune 07 46 · 45 · 75
+- Innisfail 07 40 · 42 · 70
+- Innot Hot Springs 07 40 · 42 · 70
+- Inverell 02 67 · 57
+- Inverleigh 03 52 · 42
+- Ipswich 07 38 · 32 · 33 +4
+- Iron Baron 08 86 · 76
+- Iron Knob 08 86 · 76
+- Isaac River 07 49 · 48
+- Isisford 07 46 · 45 · 75
+- Ivanhoe 02 69 · 59
 
 J · 30 areas
 
-- Jabiru
-- Jacup
-- Jaloran
-- Jamestown
-- Jamieson
-- Jandowae
-- Jangardup
-- Jarklin
-- Jelkobine
-- Jennacubbine
-- Jeparit
-- Jerdacuttup
-- Jericho
-- Jerilderie
-- Jerramungup
-- Jerrys Plains
-- Jilliga
-- Jimaringle
-- Jimboomba
-- Jimbour
-- Jimna
-- Jindabyne South
-- Jingalup
-- Johnstown West
-- Jondaryan
-- Julia Creek
-- Jundah
-- Junee
-- Junee Reefs
-- Jurien
+- Jabiru 08 89 · 79
+- Jacup 08 98 · 68
+- Jaloran 08 98 · 68
+- Jamestown 08 86 · 76
+- Jamieson 03 57 · 47
+- Jandowae 07 46 · 45 · 75
+- Jangardup 08 97 · 67
+- Jarklin 03 54 · 44
+- Jelkobine 08 96 · 66
+- Jennacubbine 08 96 · 66
+- Jeparit 03 53 · 43
+- Jerdacuttup 08 98 · 68
+- Jericho 07 46 · 45 · 75
+- Jerilderie 03 58 · 48
+- Jerramungup 08 98 · 68
+- Jerrys Plains 02 65 · 55 · 35
+- Jilliga 02 44
+- Jimaringle 03 58 · 48
+- Jimboomba 07 55 · 56
+- Jimbour 07 46 · 45 · 75
+- Jimna 07 54 · 53 · 52
+- Jindabyne South 02 64
+- Jingalup 08 98 · 68
+- Johnstown West 07 41 · 43
+- Jondaryan 07 46 · 45 · 75
+- Julia Creek 07 47 · 44
+- Jundah 07 46 · 45 · 75
+- Junee 02 69 · 59
+- Junee Reefs 02 69 · 59
+- Jurien 08 96 · 66
 
 K · 97 areas
 
-- Kadina
-- Kalamunda
-- Kalangadoo
-- Kalannie
-- Kalannie East
-- Kalbar
-- Kalbarri
-- Kalgoorlie
-- Kalkadoon
-- Kalkallo
-- Kalkee
-- Kambalda
-- Kandos
-- Kaniva
-- Kapinnie
-- Kapunda
-- Karatta
-- Karawinna
-- Karlgarin
-- Karloning
-- Karoonda
-- Karratha
-- Karuah
-- Karumba
-- Katamatite
-- Katandra West
-- Katanning
-- Katherine
-- Katoomba
-- Keilira
-- Keith
-- Kellerberrin
-- Kelly
-- Kelvin
-- Kempsey
-- Kempton
-- Kenilworth
-- Kennedys Creek
-- Kerang
-- Kerry
-- Kia Ora
-- Kiacatoo
-- Kialla East
-- Kiama
-- Kidston
-- Kikoira
-- Kilbeggan
-- Kilcoy
-- Kilkivan
-- Killarney
-- Killawarra
-- Killongbutta
-- Kilmore
-- Kimba
-- King Valley
-- Kingaroy
-- Kinglake
-- Kingscote
-- Kingston Se
-- Kingstown
-- Kirk
-- Kobyboyn
-- Koetong
-- Kojaneerup
-- Kojonup
-- Kondinin
-- Kongorong
-- Konnongorring
-- Koo Wee Rup
-- Koongawa
-- Koorawatha
-- Koorda
-- Kooringal
-- Koppio
-- Korbelka
-- Korong Vale
-- Korumburra
-- Koumala
-- Kowanyama
-- Krambach
-- Kronkup
-- Kukerin
-- Kulin
-- Kulin West
-- Kumbarilla
-- Kumbia
-- Kununurra
-- Kupunn
-- Kuranda
-- Kuringup
-- Kurrajong Heights
-- Kyabram
-- Kyalite
-- Kyancutta
-- Kyeamba
-- Kyneton
-- Kyogle
+- Kadina 08 88 · 78
+- Kalamunda 08 92 · 62 · 64 +3
+- Kalangadoo 08 87 · 77
+- Kalannie 08 96 · 66
+- Kalannie East 08 96 · 66
+- Kalbar 07 54 · 53 · 52
+- Kalbarri 08 99
+- Kalgoorlie 08 90 · 60
+- Kalkadoon 07 47 · 44
+- Kalkallo 03 97 · 92 · 87 +1
+- Kalkee 03 53 · 43
+- Kambalda 08 90 · 60
+- Kandos 02 63 · 53
+- Kaniva 03 53 · 43
+- Kapinnie 08 86 · 76
+- Kapunda 08 85 · 75
+- Karatta 08 85 · 75
+- Karawinna 03 50 · 40
+- Karlgarin 08 98 · 68
+- Karloning 08 90 · 60
+- Karoonda 08 85 · 75
+- Karratha 08 91 · 51
+- Karuah 02 49 · 40 · 41
+- Karumba 07 47 · 44
+- Katamatite 03 58 · 48
+- Katandra West 03 58 · 48
+- Katanning 08 98 · 68
+- Katherine 08 89 · 79
+- Katoomba 02 47
+- Keilira 08 87 · 77
+- Keith 08 87 · 77
+- Kellerberrin 08 90 · 60
+- Kelly 08 86 · 76
+- Kelvin 02 67 · 57
+- Kempsey 02 65 · 55 · 35
+- Kempton 03 62 · 61
+- Kenilworth 07 54 · 53 · 52
+- Kennedys Creek 03 52 · 42
+- Kerang 03 54 · 44
+- Kerry 07 55 · 56
+- Kia Ora 07 54 · 53 · 52
+- Kiacatoo 02 68 · 58
+- Kialla East 03 58 · 48
+- Kiama 02 42
+- Kidston 07 40 · 42 · 70
+- Kikoira 02 69 · 59
+- Kilbeggan 07 46 · 45 · 75
+- Kilcoy 07 54 · 53 · 52
+- Kilkivan 07 54 · 53 · 52
+- Killarney 07 46 · 45 · 75
+- Killawarra 03 57 · 47
+- Killongbutta 02 63 · 53
+- Kilmore 03 57 · 47
+- Kimba 08 86 · 76
+- King Valley 03 57 · 47
+- Kingaroy 07 41 · 43
+- Kinglake 03 57 · 47
+- Kingscote 08 85 · 75
+- Kingston Se 08 87 · 77
+- Kingstown 02 67 · 57
+- Kirk 07 47 · 44
+- Kobyboyn 03 57 · 47
+- Koetong 02 60 · 50
+- Kojaneerup 08 98 · 68
+- Kojonup 08 98 · 68
+- Kondinin 08 98 · 68
+- Kongorong 08 87 · 77
+- Konnongorring 08 96 · 66
+- Koo Wee Rup 03 59 · 49
+- Koongawa 08 86 · 76
+- Koorawatha 02 63 · 53
+- Koorda 08 96 · 66
+- Kooringal 07 34 · 30 · 31 +1
+- Koppio 08 86 · 76
+- Korbelka 08 90 · 60
+- Korong Vale 03 54 · 44
+- Korumburra 03 56
+- Koumala 07 49 · 48
+- Kowanyama 07 40 · 42 · 70
+- Krambach 02 65 · 55 · 35
+- Kronkup 08 98 · 68
+- Kukerin 08 98 · 68
+- Kulin 08 98 · 68
+- Kulin West 08 98 · 68
+- Kumbarilla 07 46 · 45 · 75
+- Kumbia 07 41 · 43
+- Kununurra 08 91 · 51
+- Kupunn 07 46 · 45 · 75
+- Kuranda 07 40 · 42 · 70
+- Kuringup 08 98 · 68
+- Kurrajong Heights 02 45
+- Kyabram 03 58 · 48
+- Kyalite 03 50 · 40
+- Kyancutta 08 86 · 76
+- Kyeamba 02 69 · 59
+- Kyneton 03 54 · 44
+- Kyogle 02 66 · 56
 
 L · 93 areas
 
-- Lachlan
-- Laen
-- Laffer
-- Laguna
-- Laharum
-- Laheys Creek
-- Laidley
-- Lake Bolac
-- Lake Cargelligo
-- Lake Clifton
-- Lake Grace
-- Lake King
-- Lake Magenta
-- Lake Mason
-- Lake Meran
-- Lake Mundi
-- Lake Oconnor
-- Lake Toolbrunup
-- Lakeland
-- Lakes Entrance
-- Lalalty
-- Lalbert
-- Lameroo
-- Lancelin
-- Landervale
-- Landsborough
-- Langhorne Creek
-- Lara
-- Latham
-- Launceston
-- Laura
-- Lavers Hill
-- Laverton
-- Lawrence
-- Lawson
-- Leadville
-- Learmonth
-- Leeman
-- Leeton
-- Leeville
-- Legume
-- Leicester Park
-- Leichhardt Range
-- Leigh Creek South
-- Leinster
-- Leongatha
-- Leonora
-- Leopold
-- Lethebrook
-- Leyburn
-- Licola
-- Lightning Ridge
-- Lilydale
-- Limbri
-- Limekilns
-- Lindenow
-- Linton
-- Lismore (NSW)
-- Lismore (Vic)
-- Liston
-- Lithgow
-- Little Billabong
-- Little Swanport
-- Liverpool
-- Llanelly
-- Loch Sport
-- Lochaber
-- Lochiel
-- Lock
-- Lockhart
-- Lockhart River
-- Lockington
-- Logan
-- Logie Brae
-- Long Pocket
-- Longford
-- Longreach
-- Longwood
-- Lord Howe Island
-- Lorne
-- Lorquon
-- Lost River
-- Lowbank
-- Lowmead
-- Lowood
-- Loxton
-- Lucindale
-- Lucindale South
-- Lue
-- Lumeah
-- Lynd Range
-- Lyndhurst
-- Lynton
+- Lachlan 02 69 · 59
+- Laen 03 54 · 44
+- Laffer 08 87 · 77
+- Laguna 02 49 · 40 · 41
+- Laharum 03 53 · 43
+- Laheys Creek 02 63 · 53
+- Laidley 07 54 · 53 · 52
+- Lake Bolac 03 53 · 43
+- Lake Cargelligo 02 68 · 58
+- Lake Clifton 08 97 · 95 · 67
+- Lake Grace 08 98 · 68
+- Lake King 08 98 · 68
+- Lake Magenta 08 98 · 68
+- Lake Mason 08 99
+- Lake Meran 03 54 · 44
+- Lake Mundi 03 55 · 45
+- Lake Oconnor 08 98 · 68
+- Lake Toolbrunup 08 98 · 68
+- Lakeland 07 40 · 42 · 70
+- Lakes Entrance 03 51 · 41
+- Lalalty 03 58 · 48
+- Lalbert 03 54 · 44
+- Lameroo 08 85 · 75
+- Lancelin 08 96 · 66
+- Landervale 02 69 · 59
+- Landsborough 03 53 · 43
+- Langhorne Creek 08 85 · 75
+- Lara 03 52 · 42
+- Latham 08 99
+- Launceston 03 63 · 67
+- Laura 08 86 · 76
+- Lavers Hill 03 52 · 42
+- Laverton 08 90 · 60
+- Lawrence 02 66 · 56
+- Lawson 02 47
+- Leadville 02 63 · 53
+- Learmonth 03 53 · 43
+- Leeman 08 99
+- Leeton 02 69 · 59
+- Leeville 02 66 · 56
+- Legume 07 46 · 45 · 75
+- Leicester Park 02 60 · 50
+- Leichhardt Range 07 47 · 44
+- Leigh Creek South 08 86 · 76
+- Leinster 08 90 · 60
+- Leongatha 03 56
+- Leonora 08 90 · 60
+- Leopold 08 91 · 51
+- Lethebrook 07 49 · 48
+- Leyburn 07 46 · 45 · 75
+- Licola 03 51 · 41
+- Lightning Ridge 02 68 · 58
+- Lilydale 03 63 · 67
+- Limbri 02 67 · 57
+- Limekilns 02 63 · 53
+- Lindenow 03 51 · 41
+- Linton 03 53 · 43
+- Lismore (NSW) 02 66 · 56
+- Lismore (Vic) 03 55 · 45
+- Liston 07 46 · 45 · 75
+- Lithgow 02 63 · 53
+- Little Billabong 02 60 · 50
+- Little Swanport 03 62 · 61
+- Liverpool 02 96 · 97 · 98 +5
+- Llanelly 03 54 · 44
+- Loch Sport 03 51 · 41
+- Lochaber 08 87 · 77
+- Lochiel 08 88 · 78
+- Lock 08 86 · 76
+- Lockhart 02 69 · 59
+- Lockhart River 07 40 · 42 · 70
+- Lockington 03 54 · 44
+- Logan 03 54 · 44
+- Logie Brae 03 58 · 48
+- Long Pocket 07 47 · 44
+- Longford 03 63 · 67
+- Longreach 07 46 · 45 · 75
+- Longwood 03 57 · 47
+- Lord Howe Island 02 65 · 55 · 35
+- Lorne 03 52 · 42
+- Lorquon 03 53 · 43
+- Lost River 02 48 · 38
+- Lowbank 08 85 · 75
+- Lowmead 07 41 · 43
+- Lowood 07 54 · 53 · 52
+- Loxton 08 85 · 75
+- Lucindale 08 87 · 77
+- Lucindale South 08 87 · 77
+- Lue 02 63 · 53
+- Lumeah 08 98 · 68
+- Lynd Range 07 46 · 45 · 75
+- Lyndhurst 02 63 · 53
+- Lynton 08 99
 
 M · 225 areas
 
-- Mabins Well
-- Macalister
-- Macarthur
-- Mackay
-- Macksville
-- Maclean
-- Maffra
-- Magitup
-- Magometon
-- Maidenwell
-- Maimuru
-- Maitland (NSW)
-- Maitland (Sa)
-- Makin
-- Malanda
-- Maldon
-- Maleny
-- Malinong
-- Mallacoota
-- Mallala
-- Mallan
-- Mallanganee
-- Mambray Creek
-- Manangatang
-- Mandagery
-- Mandurah
-- Mangoplah
-- Mangrove Mountain
-- Manildra
-- Manilla
-- Manjimup
-- Mannum
-- Mannus
-- Mansfield
-- Mantung
-- Manumbar
-- Manypeaks
-- Manypeaks North
-- Marama
-- Maranoa
-- Marble Bar
-- Marchagee
-- Marcollat
-- Mardale
-- Mareeba
-- Margaret River
-- Margate
-- Marion Bay
-- Marla
-- Marlborough
-- Marnoo
-- Marong
-- Maroon
-- Maroona
-- Marple
-- Marrawah
-- Marsden
-- Marulan
-- Marvel Loch
-- Maryborough (Qld)
-- Maryborough (Vic)
-- Marybrook
-- Maryfarms
-- Marysville
-- Mathinna
-- Mathoura
-- Maude
-- Maydena
-- Mclaren Vale
-- Meadow Flat
-- Meandarra
-- Meckering
-- Meekatharra
-- Meerlieu
-- Melbergen
-- Melrose
-- Mendel
-- Mendooran
-- Menindee
-- Meningie
-- Meningie East
-- Meredith
-- Merimbula
-- Merino
-- Merredin
-- Merriganowry
-- Merriwa
-- Merriwagga
-- Mettler
-- Miamba
-- Michelago
-- Miclere
-- Middlemount
-- Miena
-- Milang
-- Milbrulong
-- Mildura
-- Miles
-- Miling
-- Millaa Millaa
-- Millaroo
-- Millicent
-- Millmerran
-- Millstream
-- Millthorpe
-- Miltalie
-- Milton-Ulladulla
-- Milvale
-- Mingenew
-- Minimay
-- Minlaton
-- Minnamoolka
-- Minnipa
-- Mintabie
-- Minyip
-- Mirboo North
-- Miriam Vale
-- Mirriadool
-- Mitchell (Qld)
-- Mitchell (Wa)
-- Mitiamo
-- Mittyack
-- Mole Creek
-- Molloy
-- Molong
-- Moltema
-- Monkoora
-- Monogorilby
-- Monteagle
-- Monto
-- Moodiarrup
-- Moona Plains
-- Moonambel
-- Moonan Flat
-- Moonford
-- Moonie
-- Moonta
-- Moora
-- Moore
-- Moranbah
-- Morawa
-- Morchard
-- Moree
-- Morgan
-- Mornington
-- Mortlake
-- Morundah
-- Moruya
-- Morven (Qld)
-- Morwell
-- Mossman
-- Moulamein
-- Moulyinning
-- Mount Barker (Sa)
-- Mount Barker (Wa)
-- Mount Beaumont
-- Mount Beauty
-- Mount Bruce
-- Mount Buller
-- Mount Coolon
-- Mount Foster
-- Mount Fox
-- Mount Gambier
-- Mount Gardiner
-- Mount Garnet
-- Mount George (NSW)
-- Mount George (Wa)
-- Mount Hampton
-- Mount Helena
-- Mount Herring
-- Mount Hope
-- Mount Isa
-- Mount Larcom
-- Mount Madden
-- Mount Magnet
-- Mount Merivale
-- Mount Morgan
-- Mount Olive
-- Mount Perry
-- Mount Pleasant
-- Mount Richmond
-- Mount Stirling
-- Mount Surprise
-- Mount Taylor
-- Mount Tyson
-- Mount Walker South
-- Mount Wallace
-- Mount Wells
-- Mount Wilson
-- Moura
-- Moyhu
-- Moyston
-- Mudamuckla
-- Mudgee
-- Mukinbudin
-- Mulbring
-- Mulgildie
-- Mulgoa
-- Mullaley
-- Mullengudgery
-- Mullewa
-- Mullumbimby
-- Mundubbera
-- Mungery
-- Mungindi
-- Munglinup
-- Munro
-- Muntadgin East
-- Muradup
-- Murgon
-- Murrabit
-- Murray Bridge
-- Murrayville
-- Murringo
-- Murrurundi
-- Murtoa
-- Murwillumbah
-- Muswellbrook
-- Mutarnee
-- Mutchilba
-- Muttaburra
-- Myalup
-- Myamley
-- Mypolonga
-- Myrtleford
+- Mabins Well 03 58 · 48
+- Macalister 07 46 · 45 · 75
+- Macarthur 03 55 · 45
+- Mackay 07 49 · 48
+- Macksville 02 65 · 55 · 35
+- Maclean 02 66 · 56
+- Maffra 03 51 · 41
+- Magitup 08 98 · 68
+- Magometon 02 68 · 58
+- Maidenwell 07 41 · 43
+- Maimuru 02 63 · 53
+- Maitland (NSW) 02 49 · 40 · 41
+- Maitland (SA) 08 88 · 78
+- Makin 08 87 · 77
+- Malanda 07 40 · 42 · 70
+- Maldon 03 54 · 44
+- Maleny 07 54 · 53 · 52
+- Malinong 08 85 · 75
+- Mallacoota 03 51 · 41
+- Mallala 08 85 · 75
+- Mallan 03 50 · 40
+- Mallanganee 02 66 · 56
+- Mambray Creek 08 86 · 76
+- Manangatang 03 50 · 40
+- Mandagery 02 68 · 58
+- Mandurah 08 95 · 55
+- Mangoplah 02 69 · 59
+- Mangrove Mountain 02 43
+- Manildra 02 63 · 53
+- Manilla 02 67 · 57
+- Manjimup 08 97 · 67
+- Mannum 08 85 · 75
+- Mannus 02 69 · 59
+- Mansfield 03 57 · 47
+- Mantung 08 85 · 75
+- Manumbar 07 41 · 43
+- Manypeaks 08 98 · 68
+- Manypeaks North 08 98 · 68
+- Marama 08 85 · 75
+- Maranoa 07 46 · 45 · 75
+- Marble Bar 08 91 · 51
+- Marchagee 08 99
+- Marcollat 08 87 · 77
+- Mardale 07 49 · 48
+- Mareeba 07 40 · 42 · 70
+- Margaret River 08 97 · 67
+- Margate 03 62 · 61
+- Marion Bay 08 88 · 78
+- Marla 08 86 · 76
+- Marlborough 07 49 · 48
+- Marnoo 03 53 · 43
+- Marong 03 54 · 44
+- Maroon 07 54 · 53 · 52
+- Maroona 03 53 · 43
+- Marple 02 67 · 57
+- Marrawah 03 64
+- Marsden 02 69 · 59
+- Marulan 02 48 · 38
+- Marvel Loch 08 90 · 60
+- Maryborough (Qld) 07 41 · 43
+- Maryborough (Vic) 03 54 · 44
+- Marybrook 08 97 · 67
+- Maryfarms 07 40 · 42 · 70
+- Marysville 03 59 · 49
+- Mathinna 03 63 · 67
+- Mathoura 03 58 · 48
+- Maude 02 69 · 59
+- Maydena 03 62 · 61
+- Mclaren Vale 08 83 · 84 · 82 +4
+- Meadow Flat 02 63 · 53
+- Meandarra 07 46 · 45 · 75
+- Meckering 08 96 · 66
+- Meekatharra 08 99
+- Meerlieu 03 51 · 41
+- Melbergen 02 69 · 59
+- Melrose 08 86 · 76
+- Mendel 08 99
+- Mendooran 02 68 · 58
+- Menindee 08 80
+- Meningie 08 85 · 75
+- Meningie East 08 85 · 75
+- Meredith 03 52 · 42
+- Merimbula 02 64
+- Merino 03 55 · 45
+- Merredin 08 90 · 60
+- Merriganowry 02 63 · 53
+- Merriwa 02 65 · 55 · 35
+- Merriwagga 02 69 · 59
+- Mettler 08 98 · 68
+- Miamba 07 46 · 45 · 75
+- Michelago 02 62 · 61 · 51
+- Miclere 07 49 · 48
+- Middlemount 07 49 · 48
+- Miena 03 62 · 61
+- Milang 08 85 · 75
+- Milbrulong 02 69 · 59
+- Mildura 03 50 · 40
+- Miles 07 46 · 45 · 75
+- Miling 08 96 · 66
+- Millaa Millaa 07 40 · 42 · 70
+- Millaroo 07 47 · 44
+- Millicent 08 87 · 77
+- Millmerran 07 46 · 45 · 75
+- Millstream 08 91 · 51
+- Millthorpe 02 63 · 53
+- Miltalie 08 86 · 76
+- Milton-Ulladulla 02 44
+- Milvale 02 63 · 53
+- Mingenew 08 99
+- Minimay 03 53 · 43
+- Minlaton 08 88 · 78
+- Minnamoolka 07 40 · 42 · 70
+- Minnipa 08 86 · 76
+- Mintabie 08 86 · 76
+- Minyip 03 53 · 43
+- Mirboo North 03 56
+- Miriam Vale 07 49 · 48
+- Mirriadool 02 67 · 57
+- Mitchell (Qld) 07 46 · 45 · 75
+- Mitchell (WA) 08 91 · 51
+- Mitiamo 03 54 · 44
+- Mittyack 03 50 · 40
+- Mole Creek 03 63 · 67
+- Molloy 07 40 · 42 · 70
+- Molong 02 63 · 53
+- Moltema 03 63 · 67
+- Monkoora 08 87 · 77
+- Monogorilby 07 41 · 43
+- Monteagle 02 63 · 53
+- Monto 07 41 · 43
+- Moodiarrup 08 98 · 68
+- Moona Plains 02 67 · 57
+- Moonambel 03 54 · 44
+- Moonan Flat 02 65 · 55 · 35
+- Moonford 07 41 · 43
+- Moonie 07 46 · 45 · 75
+- Moonta 08 88 · 78
+- Moora 08 96 · 66
+- Moore 07 54 · 53 · 52
+- Moranbah 07 49 · 48
+- Morawa 08 99
+- Morchard 08 86 · 76
+- Moree 02 67 · 57
+- Morgan 08 85 · 75
+- Mornington 03 59 · 49
+- Mortlake 03 55 · 45
+- Morundah 02 69 · 59
+- Moruya 02 44
+- Morven (Qld) 07 46 · 45 · 75
+- Morwell 03 51 · 41
+- Mossman 07 40 · 42 · 70
+- Moulamein 03 58 · 48
+- Moulyinning 08 98 · 68
+- Mount Barker (SA) 08 83 · 84 · 81 +3
+- Mount Barker (WA) 08 98 · 68
+- Mount Beaumont 08 90 · 60
+- Mount Beauty 03 57 · 47
+- Mount Bruce 08 91 · 51
+- Mount Buller 03 57 · 47
+- Mount Coolon 07 49 · 48
+- Mount Foster 02 68 · 58
+- Mount Fox 07 47 · 44
+- Mount Gambier 08 87 · 77
+- Mount Gardiner 07 49 · 48
+- Mount Garnet 07 40 · 42 · 70
+- Mount George (NSW) 02 65 · 55 · 35
+- Mount George (WA) 08 99
+- Mount Hampton 08 90 · 60
+- Mount Helena 08 95 · 55
+- Mount Herring 02 68 · 58
+- Mount Hope 08 86 · 76
+- Mount Isa 07 47 · 44
+- Mount Larcom 07 49 · 48
+- Mount Madden 08 98 · 68
+- Mount Magnet 08 99
+- Mount Merivale 08 90 · 60
+- Mount Morgan 07 49 · 48
+- Mount Olive 02 65 · 55 · 35
+- Mount Perry 07 41 · 43
+- Mount Pleasant 08 85 · 75
+- Mount Richmond 03 55 · 45
+- Mount Stirling 08 90 · 60
+- Mount Surprise 07 40 · 42 · 70
+- Mount Taylor 03 51 · 41
+- Mount Tyson 07 46 · 45 · 75
+- Mount Walker South 08 90 · 60
+- Mount Wallace 03 53 · 43
+- Mount Wells 08 95 · 55
+- Mount Wilson 02 47
+- Moura 07 49 · 48
+- Moyhu 03 57 · 47
+- Moyston 03 53 · 43
+- Mudamuckla 08 86 · 76
+- Mudgee 02 63 · 53
+- Mukinbudin 08 90 · 60
+- Mulbring 02 49 · 40 · 41
+- Mulgildie 07 41 · 43
+- Mulgoa 02 47
+- Mullaley 02 67 · 57
+- Mullengudgery 02 68 · 58
+- Mullewa 08 99
+- Mullumbimby 02 66 · 56
+- Mundubbera 07 41 · 43
+- Mungery 02 68 · 58
+- Mungindi 02 67 · 57
+- Munglinup 08 90 · 60
+- Munro 03 51 · 41
+- Muntadgin East 08 90 · 60
+- Muradup 08 98 · 68
+- Murgon 07 41 · 43
+- Murrabit 03 54 · 44
+- Murray Bridge 08 85 · 75
+- Murrayville 03 50 · 40
+- Murringo 02 63 · 53
+- Murrurundi 02 65 · 55 · 35
+- Murtoa 03 53 · 43
+- Murwillumbah 02 66 · 56
+- Muswellbrook 02 65 · 55 · 35
+- Mutarnee 07 47 · 44
+- Mutchilba 07 40 · 42 · 70
+- Muttaburra 07 46 · 45 · 75
+- Myalup 08 97 · 67
+- Myamley 02 68 · 58
+- Mypolonga 08 85 · 75
+- Myrtleford 03 57 · 47
 
 N · 78 areas
 
-- Nabawa
-- Nagambie
-- Nalyerlup
-- Nambour
-- Nanango
-- Nandaly
-- Nangetty
-- Nangiloc
-- Nangus
-- Nannup
-- Nantawarra
-- Naracoorte
-- Naradhan
-- Narembeen
-- Narembeen East
-- Nariel
-- Narooma
-- Narrabri
-- Narraburra
-- Narrakine
-- Narran
-- Narrandera
-- Narrogin
-- Narromine
-- Narrung
-- Nathalia
-- Nathan Gorge
-- Natimuk
-- Natya
-- Navarre
-- Nebo
-- Neerim South
-- Neilrex
-- Nelshaby
-- Nelson Bay
-- Neridup
-- Nerriga
-- Neville
-- New Norfolk
-- New Well
-- Newcastle
-- Newdegate
-- Newdegate East
-- Newdegate North
-- Newman
-- Newstead
-- Nhill
-- Nhulunbuy
-- Nimbin
-- Nimmitabel
-- Nirranda
-- Nobby
-- Nogoa
-- Nomans Lake
-- Noonamah
-- Noosaville
-- Normanton
-- Norseman
-- North Star
-- Northam
-- Northampton
-- Northern Gully
-- Nowa Nowa
-- Nowendoc
-- Nowra
-- Nubeena
-- Nullamanna
-- Nullarbor
-- Nullawil
-- Numeralla
-- Numurkah
-- Nundle
-- Nungarin
-- Nunjikompita
-- Nyabing
-- Nyah
-- Nyamup
-- Nyngan
+- Nabawa 08 99
+- Nagambie 03 57 · 47
+- Nalyerlup 08 98 · 68
+- Nambour 07 54 · 53 · 52
+- Nanango 07 41 · 43
+- Nandaly 03 50 · 40
+- Nangetty 08 99
+- Nangiloc 03 50 · 40
+- Nangus 02 69 · 59
+- Nannup 08 97 · 67
+- Nantawarra 08 88 · 78
+- Naracoorte 08 87 · 77
+- Naradhan 02 68 · 58
+- Narembeen 08 90 · 60
+- Narembeen East 08 90 · 60
+- Nariel 02 60 · 50
+- Narooma 02 44
+- Narrabri 02 67 · 57
+- Narraburra 02 69 · 59
+- Narrakine 08 98 · 68
+- Narran 02 68 · 58
+- Narrandera 02 69 · 59
+- Narrogin 08 98 · 68
+- Narromine 02 68 · 58
+- Narrung 08 85 · 75
+- Nathalia 03 58 · 48
+- Nathan Gorge 07 49 · 48
+- Natimuk 03 53 · 43
+- Natya 03 50 · 40
+- Navarre 03 53 · 43
+- Nebo 07 49 · 48
+- Neerim South 03 56
+- Neilrex 02 68 · 58
+- Nelshaby 08 86 · 76
+- Nelson Bay 02 49 · 40 · 41
+- Neridup 08 90 · 60
+- Nerriga 02 48 · 38
+- Neville 02 63 · 53
+- New Norfolk 03 62 · 61
+- New Well 08 85 · 75
+- Newcastle 02 49 · 40 · 41
+- Newdegate 08 98 · 68
+- Newdegate East 08 98 · 68
+- Newdegate North 08 98 · 68
+- Newman 08 91 · 51
+- Newstead 03 54 · 44
+- Nhill 03 53 · 43
+- Nhulunbuy 08 89 · 79
+- Nimbin 02 66 · 56
+- Nimmitabel 02 64
+- Nirranda 03 55 · 45
+- Nobby 07 46 · 45 · 75
+- Nogoa 07 49 · 48
+- Nomans Lake 08 98 · 68
+- Noonamah 08 89 · 79
+- Noosaville 07 54 · 53 · 52
+- Normanton 07 47 · 44
+- Norseman 08 90 · 60
+- North Star 07 46 · 45 · 75
+- Northam 08 96 · 66
+- Northampton 08 99
+- Northern Gully 08 99
+- Nowa Nowa 03 51 · 41
+- Nowendoc 02 67 · 57
+- Nowra 02 44
+- Nubeena 03 62 · 61
+- Nullamanna 02 67 · 57
+- Nullarbor 08 90 · 60
+- Nullawil 03 54 · 44
+- Numeralla 02 64
+- Numurkah 03 58 · 48
+- Nundle 02 67 · 57
+- Nungarin 08 90 · 60
+- Nunjikompita 08 86 · 76
+- Nyabing 08 98 · 68
+- Nyah 03 50 · 40
+- Nyamup 08 97 · 67
+- Nyngan 02 68 · 58
 
 O · 24 areas
 
-- Oakey
-- Oakey Creek
-- Oaklands
-- Oatlands
-- Oban
-- Oberon
-- Ogunbil
-- Omanama
-- Omeo
-- Ongerup North
-- Onslow
-- Ooma
-- Oombabeer
-- Orange
-- Orbost
-- Ord
-- Orford
-- Orion
-- Ormeau
-- Orroroo
-- Ournie
-- Ouse
-- Ouyen
-- Ozenkadnook
+- Oakey 07 46 · 45 · 75
+- Oakey Creek 02 67 · 57
+- Oaklands 02 60 · 50
+- Oatlands 03 62 · 61
+- Oban 02 67 · 57
+- Oberon 02 63 · 53
+- Ogunbil 02 67 · 57
+- Omanama 07 46 · 45 · 75
+- Omeo 03 51 · 41
+- Ongerup North 08 98 · 68
+- Onslow 08 91 · 51
+- Ooma 02 63 · 53
+- Oombabeer 07 49 · 48
+- Orange 02 63 · 53
+- Orbost 03 51 · 41
+- Ord 08 91 · 51
+- Orford 03 62 · 61
+- Orion 07 49 · 48
+- Ormeau 07 55 · 56
+- Orroroo 08 86 · 76
+- Ournie 02 60 · 50
+- Ouse 03 62 · 61
+- Ouyen 03 50 · 40
+- Ozenkadnook 03 55 · 45
 
 P · 93 areas
 
-- Pacific Palms
-- Paddys River
-- Padthaway
-- Pakenham
-- Palinyewah
-- Pallamallawa
-- Palm Island
-- Pan Ban
-- Panmure
-- Pannawonica
-- Pantapin
-- Paraburdoo
-- Parkes
-- Parndana
-- Paroo
-- Parramatta
-- Paruna
-- Paskeville
-- Patchewollock
-- Paynes Find
-- Peak Hill
-- Peake
-- Peebinga
-- Pegunny
-- Pemberton
-- Peninsula
-- Penneshaw
-- Penola
-- Penong
-- Penrith
-- Penshurst
-- Pentland
-- Perenjori
-- Perenjori East
-- Perillup
-- Perponda
-- Peterborough
-- Petermann
-- Pialba
-- Picola
-- Picton
-- Pikedale
-- Pilliga
-- Pimpara
-- Pindar South
-- Pine Creek
-- Pine Point
-- Pine Ridge
-- Pingaring
-- Pingelly
-- Pingelly East
-- Pingrup
-- Pingrup East
-- Pinjarra
-- Pinkett
-- Pinnaroo
-- Pittsworth
-- Plenty
-- Plumthorpe
-- Point Cook
-- Policemans Point
-- Polkemmet
-- Pomborneit
-- Pomona
-- Poochera
-- Poolaijelo
-- Pooncarie
-- Poowong
-- Porongurup
-- Port Augusta
-- Port Broughton
-- Port Fairy
-- Port Hedland
-- Port Kenny
-- Port Lincoln
-- Port Macdonnell
-- Port Macquarie
-- Port Neill
-- Port Pirie
-- Port Victoria
-- Port Wakefield
-- Portland (NSW)
-- Portland (Vic)
-- Prairie
-- Proserpine
-- Proston
-- Puckapunyal
-- Pumphreys
-- Purlewaugh
-- Putty
-- Pyalong
-- Pyengana
-- Pyramid Hill
+- Pacific Palms 02 65 · 55 · 35
+- Paddys River 02 48 · 38
+- Padthaway 08 87 · 77
+- Pakenham 03 59 · 49
+- Palinyewah 03 50 · 40
+- Pallamallawa 02 67 · 57
+- Palm Island 07 47 · 44
+- Pan Ban 03 50 · 40
+- Panmure 03 55 · 45
+- Pannawonica 08 91 · 51
+- Pantapin 08 96 · 66
+- Paraburdoo 08 91 · 51
+- Parkes 02 68 · 58
+- Parndana 08 85 · 75
+- Paroo 07 46 · 45 · 75
+- Parramatta 02 96 · 98 · 97 +7
+- Paruna 08 85 · 75
+- Paskeville 08 88 · 78
+- Patchewollock 03 50 · 40
+- Paynes Find 08 99 · 96 · 66
+- Peak Hill 02 68 · 58
+- Peake 08 85 · 75
+- Peebinga 08 85 · 75
+- Pegunny 07 49 · 48
+- Pemberton 08 97 · 67
+- Peninsula 07 40 · 42 · 70
+- Penneshaw 08 85 · 75
+- Penola 08 87 · 77
+- Penong 08 86 · 76
+- Penrith 02 47
+- Penshurst 03 55 · 45
+- Pentland 07 47 · 44
+- Perenjori 08 99
+- Perenjori East 08 99
+- Perillup 08 98 · 68
+- Perponda 08 85 · 75
+- Peterborough 08 86 · 76
+- Petermann 08 89 · 79
+- Pialba 07 41 · 43
+- Picola 03 58 · 48
+- Picton 02 46
+- Pikedale 07 46 · 45 · 75
+- Pilliga 02 67 · 57
+- Pimpara 08 80
+- Pindar South 08 99
+- Pine Creek 08 89 · 79
+- Pine Point 08 88 · 78
+- Pine Ridge 02 67 · 57
+- Pingaring 08 98 · 68
+- Pingelly 08 98 · 68
+- Pingelly East 08 98 · 68
+- Pingrup 08 98 · 68
+- Pingrup East 08 98 · 68
+- Pinjarra 08 95 · 55
+- Pinkett 02 67 · 57
+- Pinnaroo 08 85 · 75
+- Pittsworth 07 46 · 45 · 75
+- Plenty 08 89 · 79
+- Plumthorpe 02 67 · 57
+- Point Cook 03 93 · 92 · 83 +2
+- Policemans Point 08 85 · 75
+- Polkemmet 03 53 · 43
+- Pomborneit 03 55 · 45
+- Pomona 07 54 · 53 · 52
+- Poochera 08 86 · 76
+- Poolaijelo 03 55 · 45
+- Pooncarie 03 50 · 40
+- Poowong 03 56
+- Porongurup 08 98 · 68
+- Port Augusta 08 86 · 76
+- Port Broughton 08 86 · 76
+- Port Fairy 03 55 · 45
+- Port Hedland 08 91 · 51
+- Port Kenny 08 86 · 76
+- Port Lincoln 08 86 · 76
+- Port Macdonnell 08 87 · 77
+- Port Macquarie 02 65 · 55 · 35
+- Port Neill 08 86 · 76
+- Port Pirie 08 86 · 76
+- Port Victoria 08 88 · 78
+- Port Wakefield 08 88 · 78
+- Portland (NSW) 02 63 · 53
+- Portland (Vic) 03 55 · 45
+- Prairie 07 47 · 44
+- Proserpine 07 49 · 48
+- Proston 07 41 · 43
+- Puckapunyal 03 57 · 47
+- Pumphreys 08 98 · 68
+- Purlewaugh 02 68 · 58
+- Putty 02 65 · 55 · 35
+- Pyalong 03 57 · 47
+- Pyengana 03 63 · 67
+- Pyramid Hill 03 54 · 44
 
 Q · 10 areas
 
-- Quairading
-- Quambatook
-- Quambone
-- Quandialla
-- Queenscliff
-- Queenstown
-- Quilpie
-- Quindanning
-- Quirindi
-- Quorn
+- Quairading 08 96 · 66
+- Quambatook 03 54 · 44
+- Quambone 02 68 · 58
+- Quandialla 02 63 · 53
+- Queenscliff 03 52 · 42
+- Queenstown 03 64
+- Quilpie 07 46 · 45 · 75
+- Quindanning 08 98 · 68
+- Quirindi 02 67 · 57
+- Quorn 08 86 · 76
 
 R · 71 areas
 
-- Rainbow
-- Rand
-- Ranken River
-- Rankins Springs
-- Rannock
-- Rappville
-- Rathdowney
-- Ravensbourne
-- Ravenshoe
-- Ravensthorpe
-- Ravensthorpe West
-- Ravenswood
-- Ravensworth
-- Rawdon Vale
-- Raymond Terrace
-- Raywood
-- Red Hill
-- Redcliffe
-- Redesdale
-- Redhill
-- Redridge
-- Reedy Creek
-- Regans Ford
-- Reids Flat
-- Reidsdale
-- Rendelsham
-- Renmark
-- Rennie
-- Richmond (Qld)
-- Richmond (Tas)
-- Ringarooma
-- Ringwood
-- Riverton
-- Robe
-- Robertson
-- Robertstown
-- Robinson Gorge
-- Robinvale
-- Rochester
-- Rockhampton
-- Rockingham
-- Rockley
-- Rocky Creek
-- Rocky Glen
-- Rocky Gully
-- Rodinga
-- Roebuck
-- Rokewood
-- Rolleston
-- Rollingstone
-- Roma
-- Romsey
-- Rookhurst
-- Roper River
-- Rosebery
-- Rosebud
-- Rosedale (Qld)
-- Rosedale (Vic)
-- Rosevale
-- Rosewood
-- Rossarden
-- Rottnest
-- Rowena
-- Roxby Downs
-- Rudall
-- Rufus River
-- Rugby
-- Running Stream
-- Rushworth
-- Russell Island
-- Rye Park
+- Rainbow 03 53 · 43
+- Rand 02 60 · 50
+- Ranken River 08 89 · 79
+- Rankins Springs 02 69 · 59
+- Rannock 02 69 · 59
+- Rappville 02 66 · 56
+- Rathdowney 07 55 · 56
+- Ravensbourne 07 46 · 45 · 75
+- Ravenshoe 07 40 · 42 · 70
+- Ravensthorpe 08 98 · 68
+- Ravensthorpe West 08 98 · 68
+- Ravenswood 07 47 · 44
+- Ravensworth 02 65 · 55 · 35
+- Rawdon Vale 02 65 · 55 · 35
+- Raymond Terrace 02 49 · 40 · 41
+- Raywood 03 54 · 44
+- Red Hill 08 86 · 76
+- Redcliffe 07 38 · 32 · 34 +4
+- Redesdale 03 54 · 44
+- Redhill 08 86 · 76
+- Redridge 07 41 · 43
+- Reedy Creek 08 87 · 77
+- Regans Ford 08 96 · 66
+- Reids Flat 02 63 · 53
+- Reidsdale 02 48 · 38
+- Rendelsham 08 87 · 77
+- Renmark 08 85 · 75
+- Rennie 02 60 · 50
+- Richmond (Qld) 07 47 · 44
+- Richmond (Tas) 03 62 · 61
+- Ringarooma 03 63 · 67
+- Ringwood 03 98 · 92 · 88 +1
+- Riverton 08 88 · 85 · 75 +1
+- Robe 08 87 · 77
+- Robertson 02 48 · 38
+- Robertstown 08 85 · 75
+- Robinson Gorge 07 46 · 45 · 75
+- Robinvale 03 50 · 40
+- Rochester 03 54 · 44
+- Rockhampton 07 49 · 48
+- Rockingham 08 95 · 55
+- Rockley 02 63 · 53
+- Rocky Creek 02 67 · 57
+- Rocky Glen 02 68 · 58
+- Rocky Gully 08 98 · 68
+- Rodinga 08 89 · 79
+- Roebuck 08 91 · 51
+- Rokewood 03 53 · 43
+- Rolleston 07 49 · 48
+- Rollingstone 07 47 · 44
+- Roma 07 46 · 45 · 75
+- Romsey 03 54 · 44
+- Rookhurst 02 65 · 55 · 35
+- Roper River 08 89 · 79
+- Rosebery 03 64
+- Rosebud 03 59 · 49
+- Rosedale (Qld) 07 41 · 43
+- Rosedale (Vic) 03 51 · 41
+- Rosevale 07 54 · 53 · 52
+- Rosewood 07 54 · 53 · 52
+- Rossarden 03 63 · 67
+- Rottnest 08 92 · 93 · 63 +3
+- Rowena 02 67 · 57
+- Roxby Downs 08 86 · 76
+- Rudall 08 86 · 76
+- Rufus River 03 50 · 40
+- Rugby 02 48 · 38
+- Running Stream 02 63 · 53
+- Rushworth 03 58 · 48
+- Russell Island 07 34 · 30 · 31 +1
+- Rye Park 02 62 · 61 · 51
 
 S · 92 areas
 
-- Sale
-- Salisbury
-- Salmon Gums
-- Samford
-- San Remo
-- Sanderston
-- Sandfire
-- Sandgate
-- Sandigo
-- Sandleton
-- Sandy Flat
-- Sarina
-- Savage River
-- Scaddan West
-- Scarsdale
-- Scone
-- Scotia
-- Scottsdale
-- Sea Lake
-- Seaspray
-- Sedan
-- Serviceton
-- Seymour
-- Shackleton
-- Shannons Flat
-- Sheffield
-- Shepparton
-- Sheringa
-- Short
-- Silkwood
-- Simpson
-- Singleton
-- Skipton
-- Sleaford Mere
-- Smithton
-- Smithtown
-- Snowtown
-- Somerton
-- Sorell
-- South Bruny
-- South Hummocks
-- South Johnstone
-- South Kumminin
-- South Purrumbete
-- South Quairading
-- Southern Cross
-- Southport
-- Southwest
-- Southwood
-- Spalding
-- Spearwood
-- Speddingup East
-- Spier
-- Spilsby
-- Spring Plains
-- Springdale
-- Springsure
-- St Albans
-- St Arnaud
-- St George
-- St Helens
-- St James
-- St Lawrence
-- St Marys
-- Stanbridge
-- Stanley
-- Stanthorpe
-- Stawell
-- Stockinbingal
-- Stoneleigh
-- Strathalbyn
-- Strathbogie
-- Strathdownie
-- Strathfieldsaye
-- Strathgordon
-- Streaky Bay
-- Streatham
-- Stroud
-- Stuart Town
-- Stuarts Point
-- Studleigh
-- Sunbury
-- Surat
-- Sutherland
-- Swan Hill
-- Swan Marsh
-- Swan Reach
-- Swanpool
-- Swansea (NSW)
-- Swansea (Tas)
-- Swifts Creek
-- Sydenham
+- Sale 03 51 · 41
+- Salisbury 08 82 · 84 · 83 +5
+- Salmon Gums 08 90 · 60
+- Samford 07 32 · 38 · 34 +3
+- San Remo 03 56
+- Sanderston 08 85 · 75
+- Sandfire 08 91 · 51
+- Sandgate 07 32 · 38 · 36 +2
+- Sandigo 02 69 · 59
+- Sandleton 08 85 · 75
+- Sandy Flat 02 67 · 57
+- Sarina 07 49 · 48
+- Savage River 03 64
+- Scaddan West 08 90 · 60
+- Scarsdale 03 53 · 43
+- Scone 02 65 · 55 · 35
+- Scotia 03 50 · 40
+- Scottsdale 03 63 · 67
+- Sea Lake 03 50 · 40
+- Seaspray 03 51 · 41
+- Sedan 08 85 · 75
+- Serviceton 03 53 · 43
+- Seymour 03 57 · 47
+- Shackleton 08 90 · 60
+- Shannons Flat 02 64
+- Sheffield 03 64
+- Shepparton 03 58 · 48
+- Sheringa 08 86 · 76
+- Short 08 87 · 77
+- Silkwood 07 40 · 42 · 70
+- Simpson 08 89 · 79
+- Singleton 02 65 · 55 · 35
+- Skipton 03 53 · 43
+- Sleaford Mere 08 86 · 76
+- Smithton 03 64
+- Smithtown 02 65 · 55 · 35
+- Snowtown 08 88 · 78
+- Somerton 02 67 · 57
+- Sorell 03 62 · 61
+- South Bruny 03 62 · 61
+- South Hummocks 08 88 · 78
+- South Johnstone 07 40 · 42 · 70
+- South Kumminin 08 90 · 60
+- South Purrumbete 03 55 · 45
+- South Quairading 08 96 · 66
+- Southern Cross 08 90 · 60
+- Southport 07 55 · 56
+- Southwest 03 62 · 61
+- Southwood 07 46 · 45 · 75
+- Spalding 08 88 · 78
+- Spearwood 08 94 · 92 · 64 +5
+- Speddingup East 08 90 · 60
+- Spier 07 49 · 48
+- Spilsby 08 86 · 76
+- Spring Plains 02 67 · 57
+- Springdale 02 69 · 59
+- Springsure 07 49 · 48
+- St Albans 02 45
+- St Arnaud 03 54 · 44
+- St George 07 46 · 45 · 75
+- St Helens 03 63 · 67
+- St James 03 57 · 47
+- St Lawrence 07 49 · 48
+- St Marys 03 63 · 67
+- Stanbridge 02 69 · 59
+- Stanley 03 64
+- Stanthorpe 07 46 · 45 · 75
+- Stawell 03 53 · 43
+- Stockinbingal 02 69 · 59
+- Stoneleigh 03 53 · 43
+- Strathalbyn 08 85 · 75
+- Strathbogie 03 57 · 47
+- Strathdownie 03 55 · 45
+- Strathfieldsaye 03 54 · 44
+- Strathgordon 03 62 · 61
+- Streaky Bay 08 86 · 76
+- Streatham 03 53 · 43
+- Stroud 02 49 · 40 · 41
+- Stuart Town 02 68 · 58
+- Stuarts Point 02 65 · 55 · 35
+- Studleigh 08 96 · 66
+- Sunbury 03 97 · 92 · 99 +2
+- Surat 07 46 · 45 · 75
+- Sutherland 02 95 · 97 · 96 +5
+- Swan Hill 03 50 · 40
+- Swan Marsh 03 52 · 42
+- Swan Reach 08 85 · 75
+- Swanpool 03 57 · 47
+- Swansea (NSW) 02 49 · 40 · 41
+- Swansea (Tas) 03 62 · 61
+- Swifts Creek 03 51 · 41
+- Sydenham 03 93 · 92 · 94 +3
 
 T · 141 areas
 
-- Tabers
-- Tablelands
-- Tabulam
-- Taggerty
-- Tahara
-- Tailem Bend
-- Talbingo
-- Talbot
-- Talbot Brook
-- Taldra
-- Talgarno
-- Tallangatta
-- Tallangatta Valley
-- Tallimba
-- Talmalmo
-- Talwood
-- Tambar Springs
-- Tambellup
-- Tambo
-- Tamborine Mountain
-- Tammin
-- Tamworth
-- Tanami
-- Tandora
-- Tankerton
-- Tansey
-- Tantanoola
-- Tanunda
-- Taplan
-- Tara
-- Tarago
-- Taralga
-- Taratap
-- Tarcoola
-- Tarcutta
-- Taree
-- Targa
-- Tarin Rock
-- Taroom
-- Tarpeena
-- Tarraleah
-- Tarwonga
-- Tathra
-- Tatong
-- Tatura
-- Taylors Arm
-- Taylorville
-- Tea Gardens
-- Teelba
-- Telegraph Point
-- Telfer
-- Telopea Downs
-- Temora
-- Tempy
-- Tenindewa
-- Tennant Creek
-- Tennyson
-- Tenterden (NSW)
-- Tenterden (Wa)
-- Tenterfield
-- Tepco
-- Terang
-- Teridgerie
-- Terowie
-- Terrey Hills
-- Texas
-- Thallon
-- Thargomindah
-- The Caves
-- The Darling
-- The Gums
-- The Monument
-- The Mullion
-- The Ranges
-- The Rock
-- Theodore
-- Thistle
-- Thomson
-- Thoona
-- Thora
-- Thornlea
-- Thornton
-- Thredbo Village
-- Three Springs
-- Thursday Island
-- Tiaro
-- Tibooburra
-- Tidal River
-- Tieri
-- Tilley Swamp
-- Timboon
-- Tingha
-- Tintinara
-- Tipton
-- Tiwi
-- Tocumwal
-- Tom Price
-- Tonebridge
-- Tongala
-- Toobeah
-- Toodyay
-- Toogoolawah
-- Tooligie Hill
-- Tooma
-- Toora
-- Tooraweenah
-- Toorooka
-- Toowoomba
-- Torquay
-- Torres
-- Tottenham
-- Townsville
-- Trafalgar
-- Trangie
-- Traralgon
-- Trayning
-- Traynors Lagoon
-- Trentham
-- Trundle
-- Truro
-- Tuena
-- Tullakool
-- Tullamore
-- Tullibigeal
-- Tully
-- Tumbarumba
-- Tumby Bay
-- Tumorrama
-- Tumut
-- Tungamah
-- Tungamull
-- Turkey Beach
-- Turriff
-- Tweed Heads
-- Twelve Mile
-- Two Wells
-- Tyagong
-- Tyalgum
-- Tyrendarra
-- Tyrie
-- Tyringham
+- Tabers 07 46 · 45 · 75
+- Tablelands 08 89 · 79
+- Tabulam 02 66 · 56
+- Taggerty 03 57 · 47
+- Tahara 03 55 · 45
+- Tailem Bend 08 85 · 75
+- Talbingo 02 69 · 59
+- Talbot 03 54 · 44
+- Talbot Brook 08 96 · 66
+- Taldra 08 85 · 75
+- Talgarno 02 60 · 50
+- Tallangatta 02 60 · 50
+- Tallangatta Valley 02 60 · 50
+- Tallimba 02 69 · 59
+- Talmalmo 02 60 · 50
+- Talwood 07 46 · 45 · 75
+- Tambar Springs 02 67 · 57
+- Tambellup 08 98 · 68
+- Tambo 07 46 · 45 · 75
+- Tamborine Mountain 07 55 · 56
+- Tammin 08 96 · 66
+- Tamworth 02 67 · 57
+- Tanami 08 89 · 79
+- Tandora 07 41 · 43
+- Tankerton 03 59 · 49
+- Tansey 07 41 · 43
+- Tantanoola 08 87 · 77
+- Tanunda 08 85 · 75
+- Taplan 08 85 · 75
+- Tara 07 46 · 45 · 75
+- Tarago 02 48 · 38
+- Taralga 02 48 · 38
+- Taratap 08 87 · 77
+- Tarcoola 08 86 · 76
+- Tarcutta 02 69 · 59
+- Taree 02 65 · 55 · 35
+- Targa 03 63 · 67
+- Tarin Rock 08 98 · 68
+- Taroom 07 46 · 45 · 75
+- Tarpeena 08 87 · 77
+- Tarraleah 03 62 · 61
+- Tarwonga 08 98 · 68
+- Tathra 02 64
+- Tatong 03 57 · 47
+- Tatura 03 58 · 48
+- Taylors Arm 02 65 · 55 · 35
+- Taylorville 08 85 · 75
+- Tea Gardens 02 49 · 40 · 41
+- Teelba 07 46 · 45 · 75
+- Telegraph Point 02 65 · 55 · 35
+- Telfer 08 91 · 51
+- Telopea Downs 03 53 · 43
+- Temora 02 69 · 59
+- Tempy 03 50 · 40
+- Tenindewa 08 99
+- Tennant Creek 08 89 · 79
+- Tennyson 03 54 · 44
+- Tenterden (NSW) 02 67 · 57
+- Tenterden (WA) 08 98 · 68
+- Tenterfield 02 67 · 57
+- Tepco 08 80
+- Terang 03 55 · 45
+- Teridgerie 02 68 · 58
+- Terowie 08 86 · 76
+- Terrey Hills 02 94 · 99 · 98 +3
+- Texas 07 46 · 45 · 75
+- Thallon 07 46 · 45 · 75
+- Thargomindah 07 46 · 45 · 75
+- The Caves 07 49 · 48
+- The Darling 08 80
+- The Gums 07 46 · 45 · 75
+- The Monument 07 47 · 44
+- The Mullion 02 62 · 61 · 51
+- The Ranges 08 86 · 76
+- The Rock 02 69 · 59
+- Theodore 07 49 · 48
+- Thistle 08 88 · 78
+- Thomson 07 46 · 45 · 75
+- Thoona 03 57 · 47
+- Thora 02 66 · 56
+- Thornlea 08 87 · 77
+- Thornton 07 54 · 53 · 52
+- Thredbo Village 02 64
+- Three Springs 08 99
+- Thursday Island 07 40 · 42 · 70
+- Tiaro 07 41 · 43
+- Tibooburra 08 80
+- Tidal River 03 56
+- Tieri 07 49 · 48
+- Tilley Swamp 08 87 · 77
+- Timboon 03 55 · 45
+- Tingha 02 67 · 57
+- Tintinara 08 87 · 77
+- Tipton 07 46 · 45 · 75
+- Tiwi 08 89 · 79
+- Tocumwal 03 58 · 48
+- Tom Price 08 91 · 51
+- Tonebridge 08 97 · 67
+- Tongala 03 58 · 48
+- Toobeah 07 46 · 45 · 75
+- Toodyay 08 95 · 55
+- Toogoolawah 07 54 · 53 · 52
+- Tooligie Hill 08 86 · 76
+- Tooma 02 69 · 59
+- Toora 03 56
+- Tooraweenah 02 68 · 58
+- Toorooka 02 65 · 55 · 35
+- Toowoomba 07 46 · 45 · 75
+- Torquay 03 52 · 42
+- Torres 07 40 · 42 · 70
+- Tottenham 02 68 · 58
+- Townsville 07 47 · 44
+- Trafalgar 03 56
+- Trangie 02 68 · 58
+- Traralgon 03 51 · 41
+- Trayning 08 96 · 66
+- Traynors Lagoon 03 54 · 44
+- Trentham 03 54 · 44
+- Trundle 02 68 · 58
+- Truro 08 85 · 75
+- Tuena 02 48 · 38
+- Tullakool 03 54 · 44
+- Tullamore 02 68 · 58
+- Tullibigeal 02 69 · 59
+- Tully 07 40 · 42 · 70
+- Tumbarumba 02 69 · 59
+- Tumby Bay 08 86 · 76
+- Tumorrama 02 69 · 59
+- Tumut 02 69 · 59
+- Tungamah 03 57 · 47
+- Tungamull 07 49 · 48
+- Turkey Beach 07 49 · 48
+- Turriff 03 50 · 40
+- Tweed Heads 07 55 · 56
+- Twelve Mile 02 63 · 53
+- Two Wells 08 85 · 75
+- Tyagong 02 63 · 53
+- Tyalgum 02 66 · 56
+- Tyrendarra 03 55 · 45
+- Tyrie 02 68 · 58
+- Tyringham 02 66 · 56
 
 U · 18 areas
 
-- Ubobo
-- Ulong
-- Ultima
-- Ulverstone
-- Undera
-- Underbool
-- Ungarie
-- Ungarra
-- Unicup
-- Upper Gascoyne
-- Upper Horton
-- Upper Preston
-- Upper Stone
-- Upper Widgee
-- Uralla
-- Urana
-- Urbenville
-- Uriarra Forest
+- Ubobo 07 49 · 48
+- Ulong 02 66 · 56
+- Ultima 03 50 · 40
+- Ulverstone 03 64
+- Undera 03 58 · 48
+- Underbool 03 50 · 40
+- Ungarie 02 69 · 59
+- Ungarra 08 86 · 76
+- Unicup 08 98 · 68
+- Upper Gascoyne 08 99
+- Upper Horton 02 67 · 57
+- Upper Preston 08 97 · 67
+- Upper Stone 07 47 · 44
+- Upper Widgee 07 54 · 53 · 52
+- Uralla 02 67 · 57
+- Urana 02 69 · 59
+- Urbenville 02 66 · 56
+- Uriarra Forest 02 62 · 61 · 51
 
 V · 6 areas
 
-- Valley Downs
-- Varley
-- Victor Harbor
-- Victoria River
-- Victoria Valley
-- Violet Town
+- Valley Downs 07 46 · 45 · 75
+- Varley 08 98 · 68
+- Victor Harbor 08 85 · 75
+- Victoria River 08 89 · 79
+- Victoria Valley 03 55 · 45
+- Violet Town 03 57 · 47
 
 W · 168 areas
 
-- Wagga Wagga
-- Wagin
-- Wagoora
-- Waikerie
-- Waitchie
-- Wakool
-- Walcha
-- Walcha Road
-- Walgett
-- Walkaway
-- Walker
-- Walker Flat
-- Walkerston
-- Walla Walla
-- Wallacedale
-- Wallanthery
-- Wallendbeen
-- Wallumbilla
-- Walpole
-- Walsh River
-- Walwa
-- Walyurin
-- Wanbi
-- Wandearah East
-- Wandoan
-- Wanganella
-- Wangaratta
-- Wanilla
-- Wannamal
-- Wanneroo
-- Wantabadgery
-- Waratah
-- Warburton
-- Wards River
-- Warialda
-- Warooka
-- Waroona
-- Warra
-- Warracknabeal
-- Warradarge
-- Warragul
-- Warralakin
-- Warralonga
-- Warrawidgee
-- Warrego
-- Warren
-- Warrington
-- Warrnambool
-- Warrumbungle
-- Warwick
-- Watchem
-- Waterhouse
-- Watheroo
-- Wedderburn
-- Wedge
-- Wee Elwah
-- Wee Waa
-- Weelong
-- Weemelah
-- Weetaliba
-- Weethalle
-- Weipa
-- Wellingrove
-- Wellington
-- Wemen
-- Wenna
-- Wentworth
-- Werribee
-- Werrimull
-- West River
-- West Wyalong
-- Westbury
-- Western Flat
-- Westgrove
-- Westmar
-- Westonia
-- Westwood
-- Whaleback
-- Wharminda
-- Whiporie
-- White Cliffs
-- Whitemark
-- Whittlesea
-- Whorouly
-- Whyalla
-- Wialki North
-- Wiangaree
-- Wickepin
-- Wickepin East
-- Widden Valley
-- Widgeland
-- Wilcannia
-- Wilga
-- Wilgoyne
-- Wilkur
-- Willalooka
-- Willandra Lakes
-- Willaura
-- Williams
-- Willow Tree
-- Willowie
-- Willows
-- Willunga
-- Wilmington
-- Wilpena
-- Wiluna
-- Winchelsea South
-- Winchendon Vale
-- Windera
-- Windeyer
-- Windsor (NSW)
-- Windsor (Sa)
-- Wingeel
-- Winnaleah
-- Winton (Qld)
-- Winton (Vic)
-- Wirrega
-- Wirrinya
-- Wirrulla
-- Wisemans Ferry
-- Wittenoom
-- Wollar
-- Wollomombi
-- Wollongong
-- Wolvi
-- Wombelano
-- Wombeyan Caves
-- Womboota
-- Wonboyn Lake
-- Wondai
-- Wongan Hills
-- Wonthaggi
-- Woodanilling
-- Woodbine
-- Woodburn
-- Woodbury
-- Woodenbong
-- Woodend
-- Woodford
-- Woodhouse
-- Woodhouselee
-- Woods Point
-- Woodside (Sa)
-- Woodside (Vic)
-- Woodstock (NSW)
-- Woodstock (Qld)
-- Woogenilup
-- Wooli
-- Woolooga
-- Woolsthorpe
-- Woomelang
-- Woomera
-- Woorabinda
-- Wootton
-- Wowan
-- Wrattonbully
-- Wubin
-- Wubin West
-- Wudinna
-- Wunkar
-- Wyaga
-- Wyalkatchem
-- Wyanga
-- Wycheproof
-- Wynarka
-- Wyndham
-- Wynyard
-- Wyong
+- Wagga Wagga 02 69 · 59
+- Wagin 08 98 · 68
+- Wagoora 07 49 · 48
+- Waikerie 08 85 · 75
+- Waitchie 03 50 · 40
+- Wakool 03 58 · 48
+- Walcha 02 67 · 57
+- Walcha Road 02 67 · 57
+- Walgett 02 68 · 58
+- Walkaway 08 99
+- Walker 07 47 · 44
+- Walker Flat 08 85 · 75
+- Walkerston 07 49 · 48
+- Walla Walla 02 60 · 50
+- Wallacedale 03 55 · 45
+- Wallanthery 02 69 · 59
+- Wallendbeen 02 69 · 59
+- Wallumbilla 07 46 · 45 · 75
+- Walpole 08 98 · 68
+- Walsh River 07 40 · 42 · 70
+- Walwa 02 60 · 50
+- Walyurin 08 98 · 68
+- Wanbi 08 85 · 75
+- Wandearah East 08 86 · 76
+- Wandoan 07 46 · 45 · 75
+- Wanganella 03 58 · 48
+- Wangaratta 03 57 · 47
+- Wanilla 08 86 · 76
+- Wannamal 08 96 · 66
+- Wanneroo 08 93 · 94 · 92 +4
+- Wantabadgery 02 69 · 59
+- Waratah 03 64
+- Warburton 03 59 · 49
+- Wards River 02 49 · 40 · 41
+- Warialda 02 67 · 57
+- Warooka 08 88 · 78
+- Waroona 08 97 · 95 · 67
+- Warra 07 46 · 45 · 75
+- Warracknabeal 03 53 · 43
+- Warradarge 08 99
+- Warragul 03 56
+- Warralakin 08 90 · 60
+- Warralonga 02 69 · 59
+- Warrawidgee 02 69 · 59
+- Warrego 07 46 · 45 · 75
+- Warren 02 68 · 58
+- Warrington 02 68 · 58
+- Warrnambool 03 55 · 45
+- Warrumbungle 02 68 · 58
+- Warwick 07 46 · 45 · 75
+- Watchem 03 54 · 44
+- Waterhouse 03 63 · 67
+- Watheroo 08 96 · 66
+- Wedderburn 03 54 · 44
+- Wedge 08 88 · 78
+- Wee Elwah 02 69 · 59
+- Wee Waa 02 67 · 57
+- Weelong 02 68 · 58
+- Weemelah 02 67 · 57
+- Weetaliba 02 68 · 58
+- Weethalle 02 69 · 59
+- Weipa 07 40 · 42 · 70
+- Wellingrove 02 67 · 57
+- Wellington 02 68 · 58
+- Wemen 03 50 · 40
+- Wenna 02 67 · 57
+- Wentworth 03 50 · 40
+- Werribee 03 97 · 92 · 99 +2
+- Werrimull 03 50 · 40
+- West River 08 98 · 68
+- West Wyalong 02 69 · 59
+- Westbury 03 63 · 67
+- Western Flat 08 87 · 77
+- Westgrove 07 46 · 45 · 75
+- Westmar 07 46 · 45 · 75
+- Westonia 08 90 · 60
+- Westwood 07 49 · 48
+- Whaleback 08 91 · 51
+- Wharminda 08 86 · 76
+- Whiporie 02 66 · 56
+- White Cliffs 08 80
+- Whitemark 03 63 · 67
+- Whittlesea 03 97 · 92 · 87 +1
+- Whorouly 03 57 · 47
+- Whyalla 08 86 · 76
+- Wialki North 08 90 · 60
+- Wiangaree 02 66 · 56
+- Wickepin 08 98 · 68
+- Wickepin East 08 98 · 68
+- Widden Valley 02 65 · 55 · 35
+- Widgeland 02 68 · 58
+- Wilcannia 08 80
+- Wilga 08 97 · 67
+- Wilgoyne 08 90 · 60
+- Wilkur 03 53 · 43
+- Willalooka 08 87 · 77
+- Willandra Lakes 03 50 · 40
+- Willaura 03 53 · 43
+- Williams 08 98 · 68
+- Willow Tree 02 67 · 57
+- Willowie 08 86 · 76
+- Willows 07 49 · 48
+- Willunga 08 85 · 75
+- Wilmington 08 86 · 76
+- Wilpena 08 86 · 76
+- Wiluna 08 99
+- Winchelsea South 03 52 · 42
+- Winchendon Vale 02 69 · 59
+- Windera 07 41 · 43
+- Windeyer 02 63 · 53
+- Windsor (NSW) 02 45
+- Windsor (SA) 08 85 · 75
+- Wingeel 03 52 · 42
+- Winnaleah 03 63 · 67
+- Winton (Qld) 07 46 · 45 · 75
+- Winton (Vic) 03 57 · 47
+- Wirrega 08 87 · 77
+- Wirrinya 02 68 · 58
+- Wirrulla 08 86 · 76
+- Wisemans Ferry 02 45
+- Wittenoom 08 91 · 51
+- Wollar 02 63 · 53
+- Wollomombi 02 67 · 57
+- Wollongong 02 42
+- Wolvi 07 54 · 53 · 52
+- Wombelano 03 55 · 45
+- Wombeyan Caves 02 48 · 38
+- Womboota 03 54 · 44
+- Wonboyn Lake 02 64
+- Wondai 07 41 · 43
+- Wongan Hills 08 96 · 66
+- Wonthaggi 03 56
+- Woodanilling 08 98 · 68
+- Woodbine 07 54 · 53 · 52
+- Woodburn 02 66 · 56
+- Woodbury 03 62 · 61
+- Woodenbong 02 66 · 56
+- Woodend 03 54 · 44
+- Woodford 07 54 · 53
+- Woodhouse 03 55 · 45
+- Woodhouselee 02 48 · 38
+- Woods Point 03 57 · 47
+- Woodside (SA) 08 83 · 82 · 81 +5
+- Woodside (Vic) 03 51 · 41
+- Woodstock (NSW) 02 63 · 53
+- Woodstock (Qld) 07 47 · 44
+- Woogenilup 08 98 · 68
+- Wooli 02 66 · 56
+- Woolooga 07 54 · 53 · 52
+- Woolsthorpe 03 55 · 45
+- Woomelang 03 50 · 40
+- Woomera 08 86 · 76
+- Woorabinda 07 49 · 48
+- Wootton 02 49 · 40 · 41
+- Wowan 07 49 · 48
+- Wrattonbully 08 87 · 77
+- Wubin 08 96 · 66
+- Wubin West 08 96 · 66
+- Wudinna 08 86 · 76
+- Wunkar 08 85 · 75
+- Wyaga 07 46 · 45 · 75
+- Wyalkatchem 08 96 · 66
+- Wyanga 02 68 · 58
+- Wycheproof 03 54 · 44
+- Wynarka 08 85 · 75
+- Wyndham 08 91 · 51
+- Wynyard 03 64
+- Wyong 02 43
 
 Y · 49 areas
 
-- Yaapeet
-- Yabmana
-- Yabulu
-- Yackandandah
-- Yakapari
-- Yalca
-- Yalgoo
-- Yallalong
-- Yambacoona
-- Yanchep
-- Yandanooka
-- Yandaran
-- Yankalilla
-- Yarck
-- Yaringa
-- Yarrabandai
-- Yarragrin
-- Yarram
-- Yarraman
-- Yarrawonga
-- Yarrie Lake
-- Yarrowitch
-- Yass
-- Yaven Creek
-- Yea
-- Yealering
-- Yeelanna
-- Yelarbon
-- Yelbeni
-- Yenda
-- Yeoval
-- Yeppoon
-- Yerecoin
-- Yerrinbool
-- Yetholme
-- Yetman
-- Yilgarn South
-- Yinnar
-- Yolla
-- York
-- Yorketown
-- Yorkrakine
-- Young
-- Yulara
-- Yuleba
-- Yumali
-- Yuna
-- Yuna East
-- Yunta
+- Yaapeet 03 53 · 43
+- Yabmana 08 86 · 76
+- Yabulu 07 47 · 44
+- Yackandandah 02 60 · 50
+- Yakapari 07 49 · 48
+- Yalca 03 58 · 48
+- Yalgoo 08 99
+- Yallalong 08 99
+- Yambacoona 03 64
+- Yanchep 08 95 · 55
+- Yandanooka 08 99
+- Yandaran 07 41 · 43
+- Yankalilla 08 85 · 75
+- Yarck 03 57 · 47
+- Yaringa 08 99
+- Yarrabandai 02 68 · 58
+- Yarragrin 02 68 · 58
+- Yarram 03 51 · 41
+- Yarraman 07 41 · 43
+- Yarrawonga 03 57 · 47
+- Yarrie Lake 02 67 · 57
+- Yarrowitch 02 67 · 57
+- Yass 02 62 · 61 · 51
+- Yaven Creek 02 69 · 59
+- Yea 03 57 · 47
+- Yealering 08 98 · 68
+- Yeelanna 08 86 · 76
+- Yelarbon 07 46 · 45 · 75
+- Yelbeni 08 96 · 66
+- Yenda 02 69 · 59
+- Yeoval 02 68 · 58
+- Yeppoon 07 49 · 48
+- Yerecoin 08 96 · 66
+- Yerrinbool 02 48 · 38
+- Yetholme 02 63 · 53
+- Yetman 07 46 · 45 · 75
+- Yilgarn South 08 90 · 60
+- Yinnar 03 51 · 41
+- Yolla 03 64
+- York 08 96 · 66
+- Yorketown 08 88 · 78
+- Yorkrakine 08 96 · 66
+- Young 02 63 · 53
+- Yulara 08 89 · 79
+- Yuleba 07 46 · 45 · 75
+- Yumali 08 85 · 75
+- Yuna 08 99
+- Yuna East 08 99
+- Yunta 08 86 · 76
 
 Z · 1 area
 
-- Zamia Creek
+- Zamia Creek 07 49 · 48
 
-Type a town or pick a letter to see its areas.
+Type a town or a prefix (like 02 67), or pick a letter.
+
+Prefixes are the number ranges allocated to each area in ACMA’s Register of Numbers (December 2026), oldest first. New numbers usually come from a newer range, so the digits you are offered may differ.
 
 ## Porting an Existing Number
 

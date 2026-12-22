@@ -8,6 +8,7 @@ for crawlers and the support chat; assets/js/area-finder.js only hides, shows an
     python3 scripts/build_area_finder.py           # rewrite the blocks
     python3 scripts/build_area_finder.py --check   # exit 1 if a block is stale
 """
+import csv
 import html
 import re
 import sys
@@ -16,6 +17,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'data' / 'regional-areas.txt'
+PREFIXES = ROOT / 'data' / 'regional-prefixes.csv'  # ACMA Register of Numbers, allocated local blocks (read 23 Dec 2026)
+SHOW_GROUPS = 3
 PAGES = ['help/how-to-add-phone-number.html', 'business-phone-numbers/index.html']
 START, END = '<!-- AREA FINDER', '<!-- /AREA FINDER -->'
 
@@ -37,7 +40,9 @@ STYLE = """<style>
 .af-h{margin:0 0 .5rem;font-size:.75rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#6b7280}
 .af-grid{columns:2;column-gap:1rem;margin:0;padding:0;list-style:none;font-size:.8125rem;line-height:1.45;color:#4b5563}
 .af-grid li{break-inside:avoid;padding:.05rem 0}
-@media(min-width:640px){.af-grid{columns:9rem;column-gap:1.25rem}.af-box{padding:1rem 1.25rem}}
+.af-p{margin-left:.3rem;font-size:.75rem;color:#9ca3af;white-space:nowrap;font-variant-numeric:tabular-nums}
+.af-note{margin:.6rem .25rem 0;font-size:.75rem;color:#9ca3af}
+@media(min-width:640px){.af-grid{columns:12rem;column-gap:1.25rem}.af-box{padding:1rem 1.25rem}}
 .af-grid mark{background:rgba(46,122,58,.14);color:#111827;border-radius:.2rem;padding:0 .05rem}
 .af-js .af-panel{display:none}
 .af-js .af-panel.is-open{display:block}
@@ -61,8 +66,24 @@ def areas():
     return names, groups
 
 
+def prefixes():
+    with PREFIXES.open(encoding='utf-8') as f:
+        return {r['name']: (r['area_code'], r['prefixes'].split()) for r in csv.DictReader(f)}
+
+
+def item(name, pre):
+    code, groups = pre[name]
+    shown = ' &middot; '.join(groups[:SHOW_GROUPS]) + (f' +{len(groups) - SHOW_GROUPS}' if len(groups) > SHOW_GROUPS else '')
+    digits = ' '.join(code + g for g in groups)
+    return f'<li data-p="{digits}">{html.escape(name)} <span class="af-p">{code} {shown}</span></li>'
+
+
 def block():
     names, groups = areas()
+    pre = prefixes()
+    missing = [n for n in names if n not in pre]
+    if missing:
+        sys.exit(f'no prefixes for {len(missing)} areas, e.g. {missing[:3]}')
     chips, panels = [], []
     for letter, items in groups.items():
         if not items:
@@ -70,7 +91,7 @@ def block():
             continue
         count = f'{len(items):,} area' + ('' if len(items) == 1 else 's')
         chips.append(f'<a href="#af-{letter}" data-af-letter="{letter}" title="{count}">{letter}</a>')
-        lis = ''.join(f'<li>{html.escape(n)}</li>' for n in items)
+        lis = ''.join(item(n, pre) for n in items)
         panels.append(f'<section id="af-{letter}" class="af-box af-panel" data-af-panel="{letter}">'
                       f'<p class="af-h">{letter} &middot; {count}</p><ul class="af-grid">{lis}</ul></section>')
     return '\n'.join([
@@ -84,7 +105,10 @@ def block():
         '<nav class="af-letters" aria-label="Regional areas by first letter">' + ''.join(chips) + '</nav>',
         '<div class="af-box" data-af-results hidden><ul class="af-grid"></ul></div>',
         *panels,
-        '<p class="af-hint">Type a town or pick a letter to see its areas.</p>',
+        '<p class="af-hint">Type a town or a prefix (like 02 67), or pick a letter.</p>',
+        '<p class="af-note">Prefixes are the number ranges allocated to each area in ACMA&rsquo;s Register of Numbers '
+        '(December 2026), oldest first. New numbers usually come from a newer range, so the digits you are offered '
+        'may differ.</p>',
         '</div>',
         '<script defer src="/assets/js/area-finder.js"></script>',
         END,
