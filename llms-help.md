@@ -11030,7 +11030,7 @@ Source: https://www.click2call.com.au/help/ai-settings-free-vs-premium
 
 AI Settings is where you turn on call recording for the whole account and choose what the AI does with each call: transcripts, summaries, sentiment and profanity detection. Most of it is free. AI Premium adds speed, accuracy and more.
 
-Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated November 2026
+Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
 ### Turn it on
 
@@ -11072,9 +11072,21 @@ Several other AI tools read the same transcripts, so they only work once these s
 | Transcribe older recordings | Not included | The past 12 months |
 | Custom queries | 1 | Up to 5 |
 
-AI Premium is $10 + GST per billing cycle. Click **Upgrade to AI Premium** on **AI → Settings**. The two Premium-only settings, **Identify individual speakers** and **Transcribe historical recordings**, then become available.
+AI Premium is $10 + GST per billing cycle. It changes how fast and how accurately your calls are written up after they end. The AI receptionist and the voices stay the same: all 48 voices are on every plan.
 
-**Is Premium worth it?** For many businesses the free tier is enough. A plumber who reads call summaries at the end of the day loses nothing by waiting a few hours. Premium makes more sense when someone acts on calls quickly or reviews them closely:
+**Who Premium suits:**
+
+- Tradies and service businesses who call leads back quickly.
+- Teams that review calls for quality or training.
+- Anyone who wants the last 12 months of calls searchable.
+
+**To upgrade:**
+
+- Log in to the portal and go to **AI → Settings**.
+- Click **Upgrade to AI Premium**. If the portal asks you to save or cancel your settings changes first, save them (or reload the page) and click it again.
+- Two Premium-only settings now appear: **Identify individual speakers** and **Transcribe historical recordings**. Tick the ones you want and save.
+
+**What changes with Premium:**
 
 - **Speed.** An office that uses alerts to call back unhappy customers the same morning needs transcripts within minutes, not hours. Alerts and custom query answers can only arrive once the transcript is done.
 - **Who said what.** Speaker identification splits the transcript by speaker. That matters when you check what a staff member promised a customer, or settle a dispute about a quote given on the phone.
