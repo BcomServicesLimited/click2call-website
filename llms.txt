@@ -293,7 +293,7 @@ This use case is particularly common among lawyers, accountants, real estate age
 - **Trading Name**: Click2Call
 - **ABN**: 92 636 893 108
 - **Industry scheme**: Bcom Services Pty Ltd is a member of the Telecommunications Industry Ombudsman (TIO) scheme. Complaints go to Click2Call first (support@click2call.com.au); if a complaint is not resolved, the TIO is a free and independent dispute resolution service (tio.com.au, 1800 062 058).
-- **Parent company**: bcom ICT (IT support and services, Gold Coast; established 2007)
+- **Parent company**: bcom ICT (established 2007)
 - **About page**: [https://www.click2call.com.au/about/](https://www.click2call.com.au/about/) — who runs Click2Call, how the service works (self setup, prepaid, email and AI support, recordings stored in Australia and New Zealand) and the team: Royce Clark (Director & Voice Engineer), Ollie (Director, Management & Compliance), Daniel (Systems Integrator & Customer Support)
 - **Phone**: 1300 884 879 (answered by the Click2Call AI agent)
 - **Email (support)**: support@click2call.com.au

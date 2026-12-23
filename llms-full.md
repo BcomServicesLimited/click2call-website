@@ -238,7 +238,7 @@ Click2Call provides two distinct access points depending on whether a customer i
 - **Email (support)**: support@click2call.com.au
 - **Website**: https://www.click2call.com.au
 - **About**: https://www.click2call.com.au/about/
-- **Parent company**: bcom ICT (IT support and services, Gold Coast; established 2007)
+- **Parent company**: bcom ICT (established 2007)
 - **How to start**: self sign-up online at https://join.click2call.com.au/ (7-day free trial, no credit card); no sales call needed
 - **Customer Portal**: https://portal.click2call.com.au
 - **Legal Name**: Bcom Services Pty Ltd

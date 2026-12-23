@@ -24,9 +24,7 @@ def git(*args):
 
 
 # Lines of the shared header/footer partials: a site-wide menu or footer edit isn't a page content change.
-# The help-guide footer (_help_footer.html) counts every version it has had, so editing it (e.g. showing
-# the hidden "Suggest it" line) doesn't make all 100 guides look freshly edited. Its {{NOTE}} line differs
-# per guide, so it is matched as a pattern.
+# The help-guide footer's {{NOTE}} line differs per guide, so it is matched as a pattern.
 PARTIAL = set()
 PARTIAL_RE = []
 
@@ -47,8 +45,14 @@ for _p in ('_header.html', '_footer.html', '_help_footer.html'):
         _add_partial(open(os.path.join(ROOT, _p), encoding='utf-8').read())
     except OSError:
         pass
-for _sha in git('log', '--format=%H', '--', '_help_footer.html').split():
-    _add_partial(git('show', f'{_sha}:_help_footer.html'))
+# Every past version of each partial counts too, so rewording or removing a footer or menu line
+# (24 Dec 2026: the footer company line) doesn't date every page as edited that day.
+# The header and footer count their versions from 22 Dec 2026 on: going further back would move the
+# dates of pages already published with a 21 Dec footer edit.
+for _p, _since in (('_header.html', '2026-12-22'), ('_footer.html', '2026-12-22'), ('_help_footer.html', None)):
+    _args = ['log', '--format=%H'] + ([f'--since={_since}'] if _since else []) + ['--', _p]
+    for _sha in git(*_args).split():
+        _add_partial(git('show', f'{_sha}:{_p}'))
 
 
 # Hand-written lines the guide footer replaced with identical-looking ones on 4 Dec 2026

@@ -11102,8 +11102,8 @@ AI Premium is $10 + GST per billing cycle. It changes how fast and how accuratel
 
 **To upgrade:**
 
-- Log in to the portal and go to **AI → Settings**.
-- Click **Upgrade to AI Premium**. If the portal asks you to save or cancel your settings changes first, save them (or reload the page) and click it again.
+- Log in to the portal and go to **AI → Settings**. If you have changed any settings on the page, click **Save changes** first.
+- Click **Upgrade to AI Premium**.
 - Two Premium-only settings now appear: **Identify individual speakers** and **Transcribe historical recordings**. Tick the ones you want and save.
 
 **What changes with Premium:**
