@@ -26,7 +26,7 @@
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-24",
   "headline": "Click2Call Web Phone: Calls from Your Browser",
   "description": "Make and take calls on your Click2Call number in a web browser with the Click2Call Web Phone: sign-in, features, installing it on your computer or iPhone, forwarding to your mobile, and limitations.",
   "url": "https://www.click2call.com.au/help/web-phone",
@@ -449,6 +449,19 @@
       <tr><td class="px-4 py-2.5 font-medium text-gray-800 align-top">Want to make calls from your mobile without another app</td><td class="px-4 py-2.5 text-gray-600">Add the Web Phone to your home screen for outgoing calls that show your business number.</td></tr>
     </tbody></table></div>
 
+    <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-4 scroll-mt-24" id="overseas-managed-pc">For staff working overseas or on a managed PC</h2>
+    <p class="text-gray-600 leading-relaxed mb-4">The Web Phone suits team members who work from another country, or on a computer their IT department controls. They open a browser tab, sign in to the line you give them, and make and take calls on your Australian number. There is nothing to install, and no admin rights are needed.</p>
+    <ul class="list-disc pl-6 space-y-3 text-gray-600 leading-relaxed mb-6">
+      <li><strong>Your customers see your Australian number.</strong> Calls go out through your Click2Call line wherever the person is sitting, and there is no extra charge for working from overseas. Calls are billed at your normal Australian rates.</li>
+      <li><strong>The account stays with the business.</strong> The Australian business holds the account, the numbers and the recordings. Create a line or extension for each person under <strong>Voice &rarr; Line Manager</strong> and give them that line's SIP username and password.</li>
+      <li><strong>It works on networks that only allow web traffic.</strong> Sign-in and call audio both run over secure web connections on port 443, the same port every website uses. When a firewall blocks direct audio, the Web Phone switches to its relay on port 443 by itself.</li>
+      <li><strong>What IT needs to allow.</strong> Usually nothing. If the network only lets listed addresses through, ask IT to allow HTTPS (port 443) to <code class="px-1.5 py-0.5 rounded bg-gray-100 text-gray-800 text-[0.9em]">phone.click2call.com.au</code>, <code class="px-1.5 py-0.5 rounded bg-gray-100 text-gray-800 text-[0.9em]">gw1.webphone.click2call.com.au</code> and <code class="px-1.5 py-0.5 rounded bg-gray-100 text-gray-800 text-[0.9em]">relay.webphone.click2call.com.au</code>. <em>Ring me when the app is closed</em> also uses port 8443 on <code class="px-1.5 py-0.5 rounded bg-gray-100 text-gray-800 text-[0.9em]">gw1.webphone.click2call.com.au</code>; calls work without it.</li>
+      <li><strong>Internet.</strong> A call needs about 100 kbps each way, held steady. A wired connection is better than Wi-Fi. If calls sound choppy, run <strong>Settings &rarr; Run self-test</strong> and see <a href="/help/call-quality-and-starlink" class="text-[#2E7A3A] hover:underline">our call quality guide</a>.</li>
+      <li><strong>Headset.</strong> Use a USB headset rather than laptop speakers, and choose it in Settings. It cuts echo and background noise in a shared office or at home.</li>
+      <li><strong>Plan for outages.</strong> Turn on <strong>Forward when Offline</strong> (next section) to a mobile in Australia, so calls still reach someone when the power or internet drops where your team member is.</li>
+      <li><strong>Not for 000.</strong> The Web Phone can't be used for emergency calls, in Australia or overseas.</li>
+    </ul>
+
     <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-4">Forward calls to your mobile when the Web Phone isn't open</h2>
     <p class="text-gray-600 leading-relaxed mb-4">When the Web Phone is closed, your computer is asleep, or you've lost internet, it can't ring. Set a forward so those calls go to your mobile instead of being missed:</p>
     <ol class="list-decimal pl-6 space-y-2 text-gray-600 leading-relaxed mb-6">
@@ -476,7 +489,7 @@
       <li><strong>Speaker choice needs Chrome or Edge.</strong> Safari and Firefox always play through your computer's default speaker.</li>
       <li><strong>Firefox can't install it as an app.</strong> Use a pinned tab, or Chrome, Edge or Safari.</li>
       <li><strong>Call quality depends on your internet.</strong> Weak Wi-Fi or a congested connection can cause choppy audio. You'll see a <em>Poor connection</em> warning. A wired connection or headset helps, and <a href="/help/call-quality-and-starlink" class="text-[#2E7A3A] hover:underline">our call quality guide</a> has more tips.</li>
-      <li><strong>Strict workplace networks.</strong> The Web Phone uses secure web connections and switches to a relay automatically when a firewall blocks direct audio, so it works on most business networks. Very locked-down networks may need IT to allow <code class="px-1.5 py-0.5 rounded bg-gray-100 text-gray-800 text-[0.9em]">phone.click2call.com.au</code> and <code class="px-1.5 py-0.5 rounded bg-gray-100 text-gray-800 text-[0.9em]">gw1.webphone.click2call.com.au</code>.</li>
+      <li><strong>Strict workplace networks.</strong> The Web Phone uses secure web connections and switches to a relay automatically when a firewall blocks direct audio, so it works on most business networks. Very locked-down networks may need IT to allow a few addresses: see <a href="#overseas-managed-pc" class="text-[#2E7A3A] hover:underline">staff working overseas or on a managed PC</a>.</li>
       <li><strong>Saved sign-in is per browser.</strong> Each browser, and the iPhone home-screen app, keeps its own sign-in, so you sign in once in each.</li>
     </ul>
 
@@ -616,7 +629,7 @@
 <p class="text-gray-400 font-medium">Bcom Services Pty Ltd</p>
 <p>ABN: 92 636 893 108</p>
 <p>Member of the Telecommunications Industry Ombudsman (TIO) scheme</p>
-<p class="mt-1">Click2Call is a <a class="text-gray-400 hover:text-white underline underline-offset-2 transition-colors duration-150" href="https://www.bcomservices.com/">bcom ICT</a> company &mdash; IT support and services, Gold Coast.</p>
+<p class="mt-1">Click2Call is a <a class="text-gray-400 hover:text-white underline underline-offset-2 transition-colors duration-150" href="https://www.bcomservices.com/">bcom ICT</a> company.</p>
 </div>
 </li>
 </ul>

@@ -6189,6 +6189,26 @@ On Android, open the page in Chrome, tap the **⋮** menu and choose **Add to Ho
 
 | Want to make calls from your mobile without another app | Add the Web Phone to your home screen for outgoing calls that show your business number. |
 
+### For staff working overseas or on a managed PC
+
+The Web Phone suits team members who work from another country, or on a computer their IT department controls. They open a browser tab, sign in to the line you give them, and make and take calls on your Australian number. There is nothing to install, and no admin rights are needed.
+
+- **Your customers see your Australian number.** Calls go out through your Click2Call line wherever the person is sitting, and there is no extra charge for working from overseas. Calls are billed at your normal Australian rates.
+
+- **The account stays with the business.** The Australian business holds the account, the numbers and the recordings. Create a line or extension for each person under **Voice → Line Manager** and give them that line's SIP username and password.
+
+- **It works on networks that only allow web traffic.** Sign-in and call audio both run over secure web connections on port 443, the same port every website uses. When a firewall blocks direct audio, the Web Phone switches to its relay on port 443 by itself.
+
+- **What IT needs to allow.** Usually nothing. If the network only lets listed addresses through, ask IT to allow HTTPS (port 443) to `phone.click2call.com.au`, `gw1.webphone.click2call.com.au` and `relay.webphone.click2call.com.au`. Ring me when the app is closed also uses port 8443 on `gw1.webphone.click2call.com.au`; calls work without it.
+
+- **Internet.** A call needs about 100 kbps each way, held steady. A wired connection is better than Wi-Fi. If calls sound choppy, run **Settings → Run self-test** and see [our call quality guide](https://www.click2call.com.au/help/call-quality-and-starlink).
+
+- **Headset.** Use a USB headset rather than laptop speakers, and choose it in Settings. It cuts echo and background noise in a shared office or at home.
+
+- **Plan for outages.** Turn on **Forward when Offline** (next section) to a mobile in Australia, so calls still reach someone when the power or internet drops where your team member is.
+
+- **Not for 000.** The Web Phone can't be used for emergency calls, in Australia or overseas.
+
 ### Forward calls to your mobile when the Web Phone isn't open
 
 When the Web Phone is closed, your computer is asleep, or you've lost internet, it can't ring. Set a forward so those calls go to your mobile instead of being missed:
@@ -6235,7 +6255,7 @@ Please read these before relying on the Web Phone as your only phone.
 
 - **Call quality depends on your internet.** Weak Wi-Fi or a congested connection can cause choppy audio. You'll see a Poor connection warning. A wired connection or headset helps, and [our call quality guide](https://www.click2call.com.au/help/call-quality-and-starlink) has more tips.
 
-- **Strict workplace networks.** The Web Phone uses secure web connections and switches to a relay automatically when a firewall blocks direct audio, so it works on most business networks. Very locked-down networks may need IT to allow `phone.click2call.com.au` and `gw1.webphone.click2call.com.au`.
+- **Strict workplace networks.** The Web Phone uses secure web connections and switches to a relay automatically when a firewall blocks direct audio, so it works on most business networks. Very locked-down networks may need IT to allow a few addresses: see staff working overseas or on a managed PC.
 
 - **Saved sign-in is per browser.** Each browser, and the iPhone home-screen app, keeps its own sign-in, so you sign in once in each.
 
