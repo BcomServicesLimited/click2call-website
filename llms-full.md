@@ -242,6 +242,7 @@ Click2Call provides two distinct access points depending on whether a customer i
 - **Customer Portal**: https://portal.click2call.com.au
 - **Legal Name**: Bcom Services Pty Ltd
 - **ABN**: 92 636 893 108
+- **Industry scheme**: Bcom Services Pty Ltd is a member of the Telecommunications Industry Ombudsman (TIO) scheme. Complaints go to Click2Call first (support@click2call.com.au); if a complaint is not resolved, the TIO is a free and independent dispute resolution service (tio.com.au, 1800 062 058).
 - **Coverage**: Australia-wide
 
 
