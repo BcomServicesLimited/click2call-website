@@ -8320,7 +8320,7 @@ These are the options in the **Call Recording** panel from step 2 (**Voice → L
 | Record ALL of my calls / Only record calls for the following numbers | Record everything, or only calls with the numbers you list (one per line, with the area code). |
 | Direction | Record both directions, only outgoing calls, or only incoming calls. |
 | Do NOT allow manual recording options during a call | Turns off the in-call codes below. |
-| Send a copy of all call recordings to my email address | Emails each recording soon after the call. With transcription on, the email also has the transcript and a short AI summary. Add an alternative address, or it goes to the account email. |
+| Send a copy of all call recordings to my email address | Emails each recording within about an hour of the call. With transcription on, the email also has the transcript and a short AI summary. Add an alternative address, or it goes to the account email. |
 
 For example, a mortgage broker might record every call on the sales number with the announcement on, while the owner’s direct line records nothing. A support desk that only needs to check what was promised to customers could record incoming calls only.
 
@@ -11088,7 +11088,7 @@ Several other AI tools read the same transcripts, so they only work once these s
 ### Free vs AI Premium
 
 | Feature | Free | AI Premium |
-| Recording, transcript and summary by email | Soon after each call | Soon after each call |
+| Recording, transcript and summary by email | Within about an hour | Within about an hour |
 | Sentiment, profanity, translation, alerts and custom query answers | Included; can take several hours | Priority, usually within minutes |
 | Voicemail transcripts | Included | Included |
 | Who said what (speaker identification) | Not included | Included |
@@ -11127,7 +11127,7 @@ Callers then hear a short recording notice before they are connected. Staff shou
 
 ### If something is missing
 
-- **No transcript on a call.** Check the call was recorded. If recording is per line, the line the call used may not have it on. The emailed transcript arrives soon after the call if email copies are on; in the portal, allow longer on the free tier.
+- **No transcript on a call.** Check the call was recorded. If recording is per line, the line the call used may not have it on. The emailed transcript arrives within about an hour of the call if email copies are on; in the portal, allow longer on the free tier.
 - **AI reports are empty.** Turn on **Analyse sentiment** and **Generate call summaries**.
 - **You can’t find the Premium-only settings.** They only appear after you click **Upgrade to AI Premium**.
 
@@ -11146,7 +11146,7 @@ Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Upd
 All three tools work from call transcripts, so call recording and transcription must be on. Turn them on under **AI → Settings**, or turn recording on for single lines only. See [Recording, Transcription and AI Analysis](https://www.click2call.com.au/help/ai-settings-free-vs-premium) and [Call Recording](https://www.click2call.com.au/help/how-to-view-call-recordings).
 
 - **Reports** also need **Analyse sentiment** and **Generate call summaries** ticked.
-- **Alerts** and **Custom Queries** can only run once the AI analysis of a call is done. On the free tier that can take several hours. AI Premium ($10 + GST per billing cycle) gives it priority, usually within minutes. This is separate from the emailed recording, transcript and summary, which arrive soon after the call.
+- **Alerts** and **Custom Queries** can only run once the AI analysis of a call is done. On the free tier that can take several hours. AI Premium ($10 + GST per billing cycle) gives it priority, usually within minutes. This is separate from the emailed recording, transcript and summary, which arrive within about an hour of the call.
 - A call made while recording was off has nothing to analyse, so it won’t appear in reports, alerts or query answers.
 
 ### AI call reports: charts of sentiment, categories and call length
