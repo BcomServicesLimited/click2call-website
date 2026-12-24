@@ -145,8 +145,8 @@ function updateCalc() {
     'new-1800': 'A toll-free 1800 number. $100 + GST ($110 inc GST) establishment fee once, then $10 a month plus 20c a minute for calls in. Receives calls only.',
     'keep-local': 'Your existing local number moves across for $100 + GST ($110 inc GST) once, then $10 a month. Usually 5 to 10 business days.',
     'keep-mobile': 'Your existing mobile number moves across for $100 + GST ($110 inc GST) once, then $10 a month. Once moved, its SIM card stops working.',
-    'keep-1300': 'Your existing 1300 number moves across for $100 + GST ($110 inc GST) once, then $10 a month. Can take up to 30 days.',
-    'keep-1800': 'Your existing 1800 number moves across for $100 + GST ($110 inc GST) once, then $10 a month. Can take up to 30 days.'
+    'keep-1300': 'Your existing 1300 number moves across for $100 + GST ($110 inc GST) once, then $10 a month plus 20c a minute for calls in. Can take up to 30 days.',
+    'keep-1800': 'Your existing 1800 number moves across for $100 + GST ($110 inc GST) once, then $10 a month plus 20c a minute for calls in. Can take up to 30 days.'
   };
   document.getElementById('calc-type-note').textContent = notes[calcSrc + '-' + t];
   // (team notes are static text in step 3)
