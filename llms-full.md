@@ -118,6 +118,7 @@ For full details, see the [official pricing page](https://www.click2call.com.au/
 - **Business Sizes**: From sole traders and small businesses (1-10 employees) to medium-sized enterprises (10-200 employees).
 - **Industries**: Professional services (accounting, legal), trades and construction, healthcare, real estate, recruitment, retail, and e-commerce.
 - **Geographic Coverage**: All services are available to any business located in **Australia**, provided they have a stable internet connection.
+- **Staff working overseas**: Click2Call suits Australian-registered businesses whose staff work overseas (for example a customer service or admin team in the Philippines). The account is held by the Australian business, which owns the numbers, recordings and call history; overseas staff are users on its lines. The recommended app is the Web Phone: staff open https://phone.click2call.com.au in a browser with nothing to install, and sign-in and call audio both run over port 443, so it works on managed PCs and networks that only allow normal web traffic. Outbound calls show the business's Australian number, calls are charged at the same rates as from Australia, and there is no extra charge or location restriction for working overseas. A call needs about 100 kbps of steady internet and a headset is recommended. Not for 000 calls. Details: https://www.click2call.com.au/help/web-phone#overseas-managed-pc
 
 ## Local Service Pages
 

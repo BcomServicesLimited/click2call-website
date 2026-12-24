@@ -6882,9 +6882,12 @@ To see whether there is a wider problem before troubleshooting an app, see [Netw
 
 The Click2Call app and the Web Phone work anywhere with an internet connection, so staff working overseas, for example a remote team in the Philippines, can make and receive calls on their extension as if they were in Australia.
 
+**Start with the Web Phone.** For staff on a computer overseas it is the simplest way in: they open phone.click2call.com.au in a browser, sign in to their line and take calls. There is nothing to install, and it works on managed PCs and networks that only allow normal web traffic. See [For staff working overseas or on a managed PC](https://www.click2call.com.au/help/web-phone#overseas-managed-pc). The iPhone and Android apps are the alternative for staff who work from a phone.
+
 - **Caller ID:** outbound calls show the number you choose, such as your Australian business number. See [Setting Outbound Caller ID](https://www.click2call.com.au/help/how-to-set-outbound-caller-id).
 - **Charges:** calls are charged by the number dialled, at the same rates as from Australia. There are no location restrictions and no extra charge for using the app or Web Phone overseas.
 - **Internet:** a call uses about 100 kbps. A stable connection matters more than a fast one; see [Call Quality](https://www.click2call.com.au/help/call-quality-and-starlink).
+- **iPhone shows the line connected but calls in go to voicemail:** outbound calls work, but the iPhone is not being woken for incoming ones. In the app’s Settings, check **Ring when the app is closed** is on, the line’s **Ring on this phone** is on and **Do not disturb** is off, then tap **Test ringing**. Also check no Forward Always rule is active on the line. More in the [iPhone app guide](https://www.click2call.com.au/help/iphone-app). Other SIP apps on an iPhone often cannot ring reliably when closed; use the Click2Call app or the Web Phone instead.
 
 ## Connecting simPRO to Click2Call
 
