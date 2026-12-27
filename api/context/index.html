@@ -34,7 +34,7 @@
       "url": "https://www.click2call.com.au/assets/images/click2call_header_logo_clear.webp"
     }
   },
-  "dateModified": "2026-10-26",
+  "dateModified": "2026-12-27",
   "mainEntityOfPage": "https://www.click2call.com.au/api/context/",
   "keywords": "Click2Call API, Australian VoIP API, phone system API Australia, ElevenLabs SIP integration, AI voice agent phone number Australia, LLM phone integration, webhook call events, call transcription API Australia"
 }
@@ -62,7 +62,7 @@
 <h1>Click2Call API — Developer Context &amp; Integration Reference</h1>
 <p class="meta">
   Provider: Click2Call (Bcom Services Pty Ltd, ABN: 92 636 893 108) &bull;
-  Last updated: 26 October 2026 &bull;
+  Last updated: 27 December 2026 &bull;
   <a href="https://www.click2call.com.au/api/">Marketing page</a> &bull;
   <a href="https://portal.click2call.com.au/apidocs">Full API documentation</a>
 </p>
@@ -89,7 +89,7 @@
   <tr><td>Protocol</td><td>HTTPS only</td></tr>
   <tr><td>Format</td><td>JSON (POST requests)</td></tr>
   <tr><td>Authentication</td><td>Token-based. Send the <code>Get-Token</code> request with a portal login and password to get a session token, then include it as the <code>token</code> field in the JSON body of every request. The portal recommends a separate login for the API, made under Account &gt; Logins. The method is described under API &gt; Getting Started.</td></tr>
-  <tr><td>Request structure</td><td>Every request must include a <code>context</code> parameter (e.g. <code>account</code>, <code>voice</code>, <code>ai</code>) and an <code>action</code> parameter specifying the function to call</td></tr>
+  <tr><td>Request structure</td><td>Every request must include a <code>context</code> parameter (e.g. <code>account</code>, <code>voice</code>, <code>ai</code>, <code>sms</code>) and an <code>action</code> parameter specifying the function to call</td></tr>
   <tr><td>Documentation</td><td><a href="https://portal.click2call.com.au/apidocs">https://portal.click2call.com.au/apidocs</a></td></tr>
   <tr><td>Cost</td><td>Free with every Cloud PBX account</td></tr>
   <tr><td>Trial</td><td>7-day free trial — no credit card required</td></tr>
@@ -116,6 +116,7 @@
   <tr><td>Download-Auto-Attendant-Message</td><td>Download base64 encoded auto-attendant audio file</td></tr>
   <tr><td>Download-Voicemail-Busy-Message</td><td>Download base64 encoded voicemail busy greeting</td></tr>
   <tr><td>Download-Voicemail-Unavailable-Message</td><td>Download base64 encoded voicemail unavailable greeting</td></tr>
+  <tr><td>Get-Voicemail-Status</td><td>Count the unread and read voicemail messages waiting on a number, without marking any as read</td></tr>
   <tr><td>Download-Music-On-Hold-Message</td><td>Download base64 encoded music on hold file</td></tr>
   <tr><td>Download-Queue-Announcement-Message</td><td>Download base64 encoded queue announcement file</td></tr>
   <tr><td>Download-Ring-Tones-Message</td><td>Download base64 encoded ring tones file</td></tr>
@@ -132,7 +133,7 @@
   <tr><td>Get-Audio-Transcription</td><td>Convert speech to text by passing a base64 encoded WAV or MPEG audio file</td></tr>
   <tr><td>Get-Audio-Transcription-Summary</td><td>Fetch transcription and AI analysis data for a call recording or audio file</td></tr>
   <tr><td>Get-Transcription-Count</td><td>Get the total number of transcriptions available for the account</td></tr>
-  <tr><td>Get-Agent-Pickup-From-Uniqueid</td><td>If a call was answered on a queue, retrieve the agent who answered</td></tr>
+  <tr><td>Get-Agent-Pickup-From-CDRID</td><td>If a call was answered on a queue, retrieve the agent who answered (takes the call record ID, <code>cdrid</code>)</td></tr>
   <tr><td>Get-TTS-Audio</td><td>Convert text to speech — returns a base64 encoded WAV file using a specified AI voice</td></tr>
   <tr><td>Get-Voices</td><td>Return a list of available voices for TTS conversion</td></tr>
   <tr><td>Are-Transcriptions-Disabled</td><td>Check if transcriptions are disabled on the account</td></tr>
@@ -168,6 +169,28 @@
   <tr><td>Is-Teams-Enabled</td><td>Check if Microsoft Teams integration is enabled</td></tr>
 </table>
 
+<h3>SMS Functions</h3>
+<p>Send and read text messages and manage SMS groups. These use the <code>sms</code> context and need a number on the account that can send SMS.</p>
+<table>
+  <tr><th>Function</th><th>Description</th></tr>
+  <tr><td>Is-SMS-Allowed</td><td>Check whether the account is allowed to send SMS messages</td></tr>
+  <tr><td>Get-SMS-Sender-Numbers</td><td>Get the numbers on the account that can send SMS</td></tr>
+  <tr><td>Send-SMS</td><td>Send an SMS message from a sender number to a destination number, or to an SMS group</td></tr>
+  <tr><td>Get-SMS-Sent-Messages</td><td>Get the list of sent SMS messages</td></tr>
+  <tr><td>Get-SMS-Received-Messages</td><td>Get the list of received SMS messages</td></tr>
+  <tr><td>SMS-Reply-Handling</td><td>Set what happens with SMS replies: email, forwarding and a webhook callback</td></tr>
+  <tr><td>Get-SMS-Reply-Handling-Settings</td><td>Get the saved SMS reply handling settings</td></tr>
+  <tr><td>Get-SMS-Groups</td><td>Get the list of SMS groups</td></tr>
+  <tr><td>Get-SMS-Group</td><td>Get one SMS group's details</td></tr>
+  <tr><td>Add-SMS-Group</td><td>Add a new SMS group</td></tr>
+  <tr><td>Delete-SMS-Group</td><td>Delete an SMS group</td></tr>
+  <tr><td>Get-SMS-Group-Contacts</td><td>Get the contacts in an SMS group</td></tr>
+  <tr><td>Get-SMS-Group-Contact</td><td>Get one SMS group contact's details</td></tr>
+  <tr><td>Get-SMS-Group-Contact-Count</td><td>Get the number of contacts in an SMS group</td></tr>
+  <tr><td>Edit-SMS-Group-Contact</td><td>Edit an SMS group contact</td></tr>
+  <tr><td>Remove-SMS-Group-Contact</td><td>Delete an SMS group contact</td></tr>
+</table>
+
 <h2>Webhooks</h2>
 
 <p>Webhooks allow your application to receive real-time HTTP POST notifications when call events occur. Webhooks are configured in the portal under API &gt; Webhooks. Each webhook can be scoped to all numbers or a specific phone number.</p>
@@ -200,15 +223,29 @@
 <h3>Webhook Payload Format</h3>
 <pre><code>Content-Type: application/json
 Authorization: &lt;secret-token&gt;
-Content:
+
 {
-  "event": "call.ended",
-  "direction": "inbound",
-  "number": "+61299999999",
-  "caller": "+61411111111",
-  "duration": 142,
-  "unique_id": "abc123xyz"
+  "state": "ringing|answered|ended|missed|busy|invalid|rejected|notavailable|blocked|noanswer|aianalysis",
+  "id": "unique-call-identifier",
+  "originid": "originating-call-identifier",
+  "from": "calling-number",
+  "to": "called-number",
+  "type": "dialed|received",
+  "start_time": "YYYY-MM-DD HH:MM:SS (UTC)",
+  "duration": "call-length-in-seconds",
+  "voiceuri": "url-encoded-link-to-recording",
+  "aiuri": "url-encoded-link-to-aianalysis",
+  "transcript": "call-transcript-text",
+  "callsummary": "callsummary-array"
 }</code></pre>
+<ul>
+  <li><code>type</code> is <code>received</code> for an incoming call and <code>dialed</code> for an outgoing call.</li>
+  <li><code>missed</code> is sent for an incoming call that was not picked up. <code>busy</code>, <code>invalid</code>, <code>rejected</code>, <code>notavailable</code>, <code>blocked</code> and <code>noanswer</code> are sent for an outgoing call that did not connect.</li>
+  <li><code>start_time</code> is sent only when a call ends, is missed or fails. <code>duration</code> is sent only when a connected call ends.</li>
+  <li><code>voiceuri</code> is sent only when call recording is on.</li>
+  <li><code>aiuri</code>, <code>transcript</code> and <code>callsummary</code> are sent only with the <code>aianalysis</code> state, when AI transcription is on. <code>callsummary</code> holds the summary, categories, names mentioned and the call scores.</li>
+  <li><code>id</code> identifies the call. <code>originid</code> is the call it came from, and equals <code>id</code> for the first call in a sequence.</li>
+</ul>
 
 <h2>ElevenLabs Native Integration</h2>
 
