@@ -554,8 +554,8 @@ var HELP_ARTICLES = [
   {
     url:      "/help/how-to-make-your-first-call",
     title:    "Making Your First Call",
-    desc:     "How to add a phone number, register a device (softphone, desk phone, or mobile divert), and make your first outbound call.",
-    tags:     "first call outbound call softphone desk phone mobile divert register device caller id test call outbound",
+    desc:     "Four steps to a working call: add a number, set its password, open the Web Phone in your browser and call your mobile. Then pick what to set up next.",
+    tags:     "first call outbound call web phone softphone desk phone mobile divert register device caller id test call outbound get started set up start",
     category: "getting-started",
     readTime: "5 min read",
     featured: true,

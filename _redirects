@@ -9,6 +9,11 @@
 # dashboard (see docs/non-www-redirect.md). Kept for documentation only.
 # https://click2call.com.au/*  https://www.click2call.com.au/:splat  301
 
+# --- Short link for new customers (27 Dec 2026): the set-up page is the first-call guide ---
+# 302 so the address can point somewhere else later. In the first-call email and on the sign-up form.
+/start   /help/how-to-make-your-first-call  302
+/start/  /help/how-to-make-your-first-call  302
+
 # --- Old Gold Coast pages ---
 /cloud-pbx-gold-coast          /voip-gold-coast/  301
 /cloud-pbx-gold-coast.html     /voip-gold-coast/  301

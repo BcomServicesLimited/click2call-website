@@ -475,79 +475,100 @@ Getting Started
 
 ## How to Make Your First Call
 
-Before you can make an outbound call with Click2Call, you need two things: a **phone number** on your account (so you have a caller ID to display) and a **registered device** to dial from. This guide walks you through both steps and covers all three ways to make calls — softphone app, SIP desk phone, or diverting to your mobile.
+Four steps, about five minutes, and nothing to install. You add a **phone number**, set its password, open the **Web Phone** in your browser and call your mobile. After that, pick what you want to set up next: your team, the AI agent, your own phone or your existing number.
 
 Reviewed by [Royce Clark](https://www.click2call.com.au/about/), Director · Updated December 2026
 
-Your 7-day trial includes $11 + GST credit and 10 test calls
+Your 7-day trial comes with an $11 credit
 
-New accounts are loaded with $11 + GST ($12.10) credit automatically — enough to make your first test calls without adding a payment method. Outbound calls to Australian mobiles and landlines are charged at standard per-minute rates.
-
-### What you need before making a call
+It covers a phone number, plus $1 of outbound calls. Inbound calls are unlimited, and you don’t need a payment method to start.
 
 1
 
-#### A phone number
+### Add your number
 
-A local Australian number (02, 03, 07, or 08) or a 1300 number on your account. This is your outbound caller ID — what the person you call will see on their screen.
-
-2
-
-#### A registered device
-
-A softphone app on your phone or computer, a SIP desk phone, or a mobile divert. You cannot make outbound calls without at least one registered device or divert.
-
-1
-
-### Add a phone number to your account
-
-If you have not added a number yet, log in to the portal and go to **Account → Numbers**. In the **Add a new number** card, select **Australia** as the country, type your city or town into **Area**, pick a number and press **Reserve**. Leave the line type on **Voice**, choose a plan, press **Select Plan**, then **Add number**. A city or regional number costs $10/month ex GST with no establishment fee.
+Log in to the portal and go to **Account → Numbers**. In the **Add a new number** card, select **Australia** as the country, type your city or town into **Area**, pick a number and press **Reserve**. Leave the line type on **Voice**, choose a plan, press **Select Plan**, then **Add number**. A city or regional number costs $10/month ex GST with no establishment fee, and your trial credit covers it.
 
 For a full walkthrough of every field, see the [Adding a Phone Number](https://www.click2call.com.au/help/how-to-add-phone-number) guide.
 
 2
 
-### Choose how you will make calls
+### Set a password for your number
 
-Click2Call supports three ways to make and receive calls. Choose the option that best suits your setup — you can use more than one at the same time.
+Go to **Voice → Line Manager**. On your number’s row, type a password into the **Password** box and click **Save Changes**. This is the **line password** your phone signs in with. It is separate from the password you use to log in to the portal.
 
-#### Option A — Softphone app
+Not sure which password is which? See [Your Portal Password and Your Phone Passwords](https://www.click2call.com.au/help/account-and-line-passwords).
+
+3
+
+### Open the Web Phone
+
+On your computer, open phone.click2call.com.au in your browser and sign in with your **phone number** and the **line password** from step 2 (or scan the line’s QR code in **Voice → Line Manager**). Allow the browser to use your microphone when it asks. Nothing to download, no extra charge.
+
+More on what it can do in the [Web Phone](https://www.click2call.com.au/help/web-phone) guide.
+
+4
+
+### Call your mobile
+
+Dial your own mobile number and press **Call**. When it rings, your phone system is working, and the number on your mobile’s screen is your new Click2Call number. Then ring that number from your mobile to check calls come in too.
+
+It didn’t ring? See troubleshooting below.
+
+### What do you want to do next?
+
+Calls working? Pick the one that fits. Each takes you to its guide.
+
+[#### Add my team
+
+Extensions and staff logins](https://www.click2call.com.au/help/how-to-add-user)
+[#### Try the AI agent
+
+Answers calls and takes messages](https://www.click2call.com.au/help/how-to-set-up-ai-agents)
+[#### Connect ElevenLabs
+
+Use your own voice agent](https://www.click2call.com.au/help/how-to-connect-elevenlabs)
+
+#### Use my own phone
+
+Mobile app first, then desk phones
+
+[#### Keep my existing number
+
+Move it across to Click2Call](https://www.click2call.com.au/help/how-to-port-number)
+[#### Ring my mobile when I’m out
+
+Forward calls you can’t answer](https://www.click2call.com.au/help/how-to-forward-calls-to-mobile)
+
+Keeping it after the trial? [Add a card and credit](https://www.click2call.com.au/help/how-to-add-account-credit) before the trial ends so your account stays open and outbound calls keep working.
+
+### Use your own phone
+
+The Web Phone is the quickest start, and you can add other ways to make and receive calls at any time. You can use more than one at once.
+
+#### Click2Call app on your mobile
 
 Recommended
 
-A softphone app turns your smartphone or computer into a business phone. Calls go over your internet connection — no extra hardware needed. On a Windows PC or Mac, the quickest start is the [Web Phone](https://www.click2call.com.au/help/web-phone): open phone.click2call.com.au in your browser, sign in with the number and password from **Voice → Line Manager** (or scan the line’s QR code), and make your first call. Nothing to download, no extra charge. On iPhone and Android, use the free [Click2Call app](https://www.click2call.com.au/help/how-to-set-up-softphone).
+The free Click2Call app puts your business number on your iPhone or Android phone. Calls go over your internet connection, with no extra hardware. Get it from the App Store or Google Play, then sign in by scanning the QR code on the line’s page in **Voice → Line Manager**.
 
-Get it from the App Store or Google Play, then sign in by scanning the QR code on the line’s page in **Voice → Line Manager**.
+Step by step: the [iPhone app](https://www.click2call.com.au/help/iphone-app) and [Android app](https://www.click2call.com.au/help/android-app) guides, or [Setting Up a Softphone](https://www.click2call.com.au/help/how-to-set-up-softphone) for both.
 
-#### Option B — SIP desk phone
+#### SIP desk phone
 
 A SIP-compatible desk phone (such as a Yealink, Grandstream, or Cisco) connects directly to your internet router and registers with Click2Call using your SIP credentials. You configure the phone via its built-in web interface by entering your SIP server, username, and password.
 
 For a full step-by-step walkthrough including SIP server details, see the [Registering a SIP Desk Phone](https://www.click2call.com.au/help/how-to-add-desk-phone) guide.
 
-#### Option C — Divert to mobile
+#### Divert to your mobile
 
 If you do not want to install an app or configure a desk phone, you can divert inbound calls to your existing mobile number. Inbound calls to your Click2Call number will ring your mobile, and you can answer them normally.
 
-**Note:** Diverting to mobile handles inbound calls only. To make outbound calls displaying your Click2Call number as the caller ID, you will need a softphone app or desk phone registered to your account.
+**Note:** Diverting to mobile handles inbound calls only. To make outbound calls displaying your Click2Call number as the caller ID, use the Web Phone, the app or a desk phone.
 
-To set up a divert, log in to the portal, go to **Extensions → Edit** for your extension, and enter your mobile number in the **Call Forwarding** field. You can also set up a call flow to ring your extension first, then divert to mobile if unanswered.
+To set up a divert, log in to the portal, go to **Extensions → Edit** for your extension, and enter your mobile number in the **Call Forwarding** field. The [divert guide](https://www.click2call.com.au/help/how-to-forward-calls-to-mobile) covers business hours and voicemail after hours.
 
-3
-
-### Confirm your outbound caller ID
-
-Before making your first call, confirm that your outbound caller ID is set correctly. In the portal, navigate to **Voice → Numbers** and check that your number is listed and active. You can also set the outbound caller ID per-extension by going to **Extensions → Edit** and selecting the number from the **Outbound Caller ID** dropdown.
-
-For more detail on caller ID configuration, see the [Setting Your Outbound Caller ID](https://www.click2call.com.au/help/how-to-set-outbound-caller-id) guide.
-
-4
-
-### Make your first call
-
-Open your softphone app or pick up your desk phone. Dial any Australian number — mobile or landline — and press **Call**. Your Click2Call number will appear as the caller ID on the recipient's screen.
-
-#### Dialling format
+### Dialling format
 
 | Destination | Format to dial | Example |
 
@@ -559,7 +580,7 @@ Open your softphone app or pick up your desk phone. Dial any Australian number �
 
 | International | + [country code] [number] | +64 9 000 0000 |
 
-**Tip:** Your trial account includes $11 + GST ($12.10) credit. A call to an Australian mobile costs approximately $0.09/min, so you have around 120 minutes of test calls available. Check your balance at any time in the portal under **Account → Summary**.
+Check your balance at any time in the portal under **Account → Summary**.
 
 ### Troubleshooting
 
@@ -582,23 +603,6 @@ On desktop, check that the correct audio input and output devices are selected i
 My call failed with “Insufficient credit”
 
 Your account balance has run out. Log in to the portal, go to **Account → Payments**, and add credit. We recommend enabling **auto top-up** so your balance is topped up automatically when it falls below a threshold you set. See the [Adding Account Credit](https://www.click2call.com.au/help/how-to-add-account-credit) guide for details.
-
-### What to do next
-
-Calls working? Here’s how to make it your business line.
-
-[#### Ring your mobile when you’re out
-
-Business hours to your mobile, voicemail to email after hours](https://www.click2call.com.au/help/how-to-forward-calls-to-mobile)
-[#### Keep your existing number
-
-Bring it across for $100 + GST ($110 inc GST). It keeps working until it moves.](https://www.click2call.com.au/help/how-to-port-number)
-[#### Add your team
-
-$25 a line a month ex GST, each with their own number and 300 outbound minutes](https://www.click2call.com.au/help/how-to-add-user)
-[#### Keep it after the trial
-
-Add a card and credit before the trial ends so your account stays open and outbound calls keep working](https://www.click2call.com.au/help/how-to-add-account-credit)
 
 ## Adding Credit: Top-ups and Automatic Payments
 
