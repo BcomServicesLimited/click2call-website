@@ -109,7 +109,7 @@ Click2Call uses flat-rate, prepaid billing. Customers load credit onto their acc
 - Prepaid billing — load credit, enable auto top-up, fees deducted monthly
 - No lock-in contracts — cancel any time
 - No setup fees on standard accounts
-- 7-day free trial on Cloud PBX — no credit card required. Includes $11 credit and 10 test calls.
+- 7-day free trial on Cloud PBX — no credit card required. Includes $11 credit: a phone number plus $1 of outbound calls, with unlimited inbound calls.
 
 For full details, see the [official pricing page](https://www.click2call.com.au/pricing/).
 
@@ -182,7 +182,7 @@ The `/compare` page (https://www.click2call.com.au/compare/) is a step-by-step g
 4.  **Is there a setup fee?** Self-setup is free and guided by the Help Centre. Optional done-for-you (managed) set-up, where the Click2Call team configures everything remotely, is a one-off $300 ex GST, whatever the size of your team (Teams connection included).
 5.  **Are there lock-in contracts?** No. Click2Call operates on a prepaid credit model with no lock-in contracts, no minimum monthly spend, and no cancellation fees. Add or remove services and cancel any time.
 6.  **Are prices shown ex GST?** Yes. All prices on the website are shown exclusive of GST; a 10% GST is added at billing.
-7.  **Does Click2Call offer a free trial?** Yes — a 7-day free trial with $11 credit and up to 10 test calls, no credit card required. The Teams Line is not covered by the trial credit and must be purchased separately.
+7.  **Does Click2Call offer a free trial?** Yes — a 7-day free trial with $11 credit (a phone number plus $1 of outbound calls; inbound calls are unlimited), no credit card required. The Teams Line is not covered by the trial credit and must be purchased separately.
 
 **Getting started & switching**
 
