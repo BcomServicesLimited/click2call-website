@@ -112,7 +112,7 @@ Click2Call uses flat-rate, prepaid billing. Customers load credit onto their acc
 - 7-day free trial on Cloud PBX — no credit card required. Includes $11 credit: a phone number plus $1 of outbound calls, with unlimited inbound calls.
 
 For full details, see the [official pricing page](https://www.click2call.com.au/pricing/).
-- Month one, including GST (prices as of 1 January 2027): one new local number on a Business Number $11; one Business Line with 300 minutes $27.50; keeping an existing number $121 (the $10 plan plus the one-off $100 move), then $11 a month; a new 1300 or 1800 number $121, then $11 a month; an office of five with a Business Line each $137.50. Source: https://www.click2call.com.au/pricing/#month-one
+- Month one, including GST (prices as of 1 January 2027): one new local number on a Business Number $11; one Business Line with 300 minutes $27.50; keeping an existing number $121 (the $10 plan plus the one-off $100 move), then $11 a month; a new 1300 or 1800 number $121, then $11 a month; an office of five with a main number and a Business Line each $148.50 ($258.50 in month one if the main number is moved across from another provider). Source: https://www.click2call.com.au/pricing/#month-one
 
 ## Who Click2Call Serves
 
