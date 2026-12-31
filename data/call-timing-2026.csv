@@ -1,0 +1,21 @@
+# Click2Call: when incoming business calls arrive. 13136 incoming calls to 177 Click2Call business accounts, 1 May to 31 December 2026.
+# Times are Australian Eastern Standard Time (UTC+10, no daylight saving). Counts only; account and phone numbers were removed before counting.
+# Source and method: https://www.click2call.com.au/ai-receptionist/#when-calls-arrive  Counted 1 January 2027. Free to quote with a link to that page.
+hour_band_aest,weekday_calls,weekend_calls
+00:00-05:59,113,54
+06:00-06:59,91,60
+07:00-07:59,250,51
+08:00-08:59,608,57
+09:00-09:59,816,81
+10:00-10:59,1020,88
+11:00-11:59,1104,89
+12:00-12:59,972,88
+13:00-13:59,1091,87
+14:00-14:59,1010,55
+15:00-15:59,1114,114
+16:00-16:59,1007,187
+17:00-17:59,840,279
+18:00-18:59,566,164
+19:00-19:59,298,103
+20:00-20:59,232,100
+21:00-23:59,265,82
